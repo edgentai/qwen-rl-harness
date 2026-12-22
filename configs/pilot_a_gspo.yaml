@@ -1,0 +1,104 @@
+# Version A: GSPO-only baseline (Section 5.5, 6.7, 17 of RL_FINETUNING_GUIDE.md)
+name: pilot_a_gspo
+variant: A
+seed: 42
+
+model:
+  id: mlx-community/Qwen4-35B-A3B-4bit
+  reasoning_effort: high        # off | low | high | xhigh
+  thinking_budget_tokens: 6000
+  max_new_tokens: 8000
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+
+lora:
+  rank: 16
+  alpha: 32.0
+  dropout: 0.0
+  # Freeze 4-bit base weights, 20.5B n-gram lookup table, and MoE router.
+  freeze_ngram_table: true
+  freeze_router: true
+  # Set upper_layers_only (e.g. 20) only if Stage 0 memory test requires it.
+  upper_layers_only: null
+  target_keys:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+    - linear_attn.in_proj_qkv
+    - linear_attn.in_proj_z
+    - linear_attn.out_proj
+    - mlp.shared_expert.gate_proj
+    - mlp.shared_expert.up_proj
+    - mlp.shared_expert.down_proj
+
+rl:
+  rollouts_per_task: 4          # K = 4
+  tasks_per_round: 12           # 48 attempts per round (32-64 on-policy)
+  updates_per_round: 1          # strictly on-policy
+  clip_eps: 0.2                 # GSPO clipping range epsilon
+  guidance_lambda: 0.0          # Version A: GRPO/GSPO only
+  guidance_top_k: 20            # Top-K + tail KL fallback when lambda > 0
+  use_process_rewards: false    # Version C only
+  piece_size: 1024              # use the largest size that passed `qwen-rl memory-test`
+  grad_checkpointing: true
+  learning_rate: 1.0e-5
+  warmup_rounds: 5
+  grad_clip_norm: 1.0
+  max_rounds: 60
+
+rewards:
+  efficiency_cap: 0.1
+  process_cap: 0.05
+  student_model_id: null        # Open model from non-Qwen family (set before enabling S)
+  judge_model_id: null          # open, non-Qwen. Without it, tasks that code cannot reward are left out
+  judge_calibration_path: null  # results/judge_calibration.json from `qwen-rl calibrate-judge`
+  family_weights:
+    core_skills:      { code: 1.0, student: 0.0,  judge: 0.0  }
+    surgical_edit:    { code: 0.9, student: 0.0,  judge: 0.1  }
+    chapter_check:    { code: 0.9, student: 0.0,  judge: 0.1  }
+    toc:              { code: 0.6, student: 0.0,  judge: 0.4  }
+    analysis_plan:    { code: 0.6, student: 0.0,  judge: 0.4  }
+    derivation:       { code: 0.6, student: 0.25, judge: 0.15 }
+    explanation:      { code: 0.3, student: 0.4,  judge: 0.3  }
+    rewrite:          { code: 0.3, student: 0.4,  judge: 0.3  }
+    teaching_chat:    { code: 0.3, student: 0.4,  judge: 0.3  }
+    narration:        { code: 0.5, student: 0.2,  judge: 0.3  }
+    widget:           { code: 0.6, student: 0.0,  judge: 0.4  }
+    film_plan:        { code: 0.6, student: 0.0,  judge: 0.4  }
+    film_code:        { code: 0.6, student: 0.0,  judge: 0.4  }
+
+data:
+  tasks_path: tasks/pilot_open_v1_scored.jsonl      # written by `qwen-rl baseline`
+  baseline_answers_path: results/stage1_baseline_rollouts.jsonl
+  allowed_families:
+    - explanation
+    - narration
+    - widget
+    - film_plan
+    - film_code
+    - teaching_chat
+    - core_skills
+    - rewrite
+    - surgical_edit
+    - analysis_plan
+    - derivation
+    - toc
+    - chapter_check
+  pass_rate_band: [0.2, 0.8]    # Filter after Stage 1 baseline measurement
+
+ops:
+  checkpoint_dir: checkpoints/pilot_a_gspo
+  results_dir: results/pilot_a_gspo
+  save_every_round: true
+  eval_every_rounds: 5
+  sample_inspect_count: 5
+  # Remote Mac Studio safety rails (never override iogpu.wired_limit_mb!)
+  max_metal_gb: 68.0            # Safely below ~77.8 GiB default Metal cap
+  max_swap_growth_mb: 1024.0
+  max_kl_from_base: 0.50
+  min_answer_diversity: 0.15
+  tts_health_url: null          # optional health URL of a service that shares this Mac
+  tts_launchd_label: null       # Optional launchd label if stopping TTS during training window
+  training_window: null         # e.g. "01:00-07:00" local time, or null for anytime

@@ -1,0 +1,30 @@
+# Python / venv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Large downloaded sources, generated tasks, model weights, checkpoints, raw rollouts
+sources/
+tasks/*.jsonl
+!tasks/sample_*.jsonl
+checkpoints/
+runs/
+.data/
+*.safetensors
+*.npz
+*.wav
+*.mp3
+*.mp4
+
+# Node / browser
+vendor/pagelab/node_modules/
+
+# Secrets & OS
+.env
+.env.*
+.DS_Store
+*.log

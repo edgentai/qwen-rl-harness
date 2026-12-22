@@ -1,0 +1,236 @@
+# Pinned GREEN open sources only (Section 9 & 10 of RL_FINETUNING_GUIDE.md).
+# Explicitly excluded:
+# - sources/mentor/ (not cleared; potential Claude/Gemini draft provenance)
+# - scaling-book (on hold; MIT repo licence does not explicitly cover prose)
+# - OpenStax, CK-12, NCERT, CC BY-SA/GFDL, NC/ND, default arXiv licence
+# - Student transcripts (never used in training)
+
+arxiv_delay_seconds: 15   # arXiv polite rate-limit rule
+
+git_repos:
+  - id: selinger-linear-algebra
+    title: "Matrix Theory and Linear Algebra"
+    author: "Peter Selinger, after Kuttler"
+    url: "https://github.com/selinger/linear-algebra.git"
+    commit: "c10c593"
+    licence: "CC BY 4.0"
+    subject: "linear algebra"
+    level: "undergraduate"
+    include_globs: ["**/*.tex"]
+  - id: maths-in-lean
+    title: "Mathematics in Lean"
+    author: "Lean community"
+    url: "https://github.com/leanprover-community/mathematics_in_lean.git"
+    commit: "cff0128"
+    licence: "Apache 2.0"
+    subject: "formal proofs"
+    level: "graduate"
+    include_globs: ["**/*.lean", "**/*.rst", "**/*.md"]
+  - id: open-data-structures
+    title: "Open Data Structures"
+    author: "Pat Morin"
+    url: "https://github.com/patmorin/ods.git"
+    commit: "9d22c44"
+    licence: "CC BY 4.0"
+    subject: "computer science"
+    level: "undergraduate"
+    include_globs: ["**/*.tex"]
+  - id: whirlwind-python
+    title: "A Whirlwind Tour of Python"
+    author: "Jake VanderPlas"
+    url: "https://github.com/jakevdp/WhirlwindTourOfPython.git"
+    commit: "6f1daf7"
+    licence: "CC0"
+    subject: "python"
+    level: "undergraduate"
+    include_globs: ["**/*.ipynb", "**/*.md"]
+  - id: rust-book
+    title: "The Rust Programming Language"
+    author: "Klabnik, Nichols, community"
+    url: "https://github.com/rust-lang/book.git"
+    commit: "0dc9b6b"
+    licence: "MIT OR Apache-2.0"
+    subject: "systems programming"
+    level: "undergraduate"
+    include_globs: ["src/**/*.md"]
+  - id: sklearn-mooc
+    title: "scikit-learn MOOC"
+    author: "Inria"
+    url: "https://github.com/INRIA/scikit-learn-mooc.git"
+    commit: "3335e11"
+    licence: "CC BY 4.0"
+    subject: "machine learning"
+    level: "undergraduate"
+    include_globs: ["**/*.md", "**/*.ipynb", "**/*.py"]
+  - id: hf-audio-course
+    title: "Hugging Face Audio Course"
+    author: "Hugging Face"
+    url: "https://github.com/huggingface/audio-transformers-course.git"
+    commit: "56b6e83"
+    licence: "Apache 2.0"
+    subject: "speech and audio"
+    level: "graduate"
+    include_globs: ["chapters/en/**/*.mdx", "chapters/en/**/*.md"]
+  - id: qiskit-textbook
+    title: "Qiskit Textbook"
+    author: "IBM / Qiskit"
+    url: "https://github.com/Qiskit/textbook.git"
+    commit: "aebdd2b"
+    licence: "Apache 2.0"
+    subject: "quantum computing"
+    level: "undergraduate"
+    include_globs: ["notebooks/**/*.ipynb", "**/*.md"]
+    notes: "Legacy Qiskit API; execute code before using as code-output truth."
+  - id: popgen-notes
+    title: "Population and Quantitative Genetics"
+    author: "Graham Coop"
+    url: "https://github.com/cooplab/popgen-notes.git"
+    commit: "8c1f59f"
+    licence: "CC BY 3.0"
+    subject: "biology"
+    level: "graduate"
+    include_globs: ["**/*.tex"]
+  - id: raft-thesis
+    title: "Consensus: Bridging Theory and Practice (Raft)"
+    author: "Diego Ongaro"
+    url: "https://github.com/ongardie/dissertation.git"
+    commit: "0c10ea1"
+    licence: "CC BY 4.0"
+    subject: "distributed systems"
+    level: "phd"
+    include_globs: ["**/*.tex"]
+
+arxiv_cc_by:
+  - { id: "2310.19244", subject: "statistics", level: "graduate", title: "High-Dimensional Statistics" }
+  - { id: "2404.17197", subject: "probability", level: "phd", title: "Lecture notes on martingale inequalities" }
+  - { id: "1803.05316", subject: "category theory", level: "graduate", title: "Seven Sketches in Compositionality" }
+  - { id: "2308.10825", subject: "mathematics", level: "graduate", title: "Algebraic Topology for Data Scientists" }
+  - { id: "2412.05265", subject: "reinforcement learning", level: "graduate", title: "Reinforcement Learning: An Overview" }
+  - { id: "2401.13662", subject: "reinforcement learning", level: "graduate", title: "The Definitive Guide to Policy Gradients" }
+  - { id: "2304.00803", subject: "reinforcement learning", level: "graduate", title: "A Tutorial Introduction to Reinforcement Learning" }
+  - { id: "2501.09223", subject: "llms", level: "graduate", title: "Foundations of Large Language Models" }
+  - { id: "2207.09238", subject: "llms", level: "graduate", title: "Formal Algorithms for Transformers" }
+  - { id: "2304.10557", subject: "llms", level: "graduate", title: "An Introduction to Transformers" }
+  - { id: "2403.18103", subject: "diffusion models", level: "graduate", title: "Tutorial on Diffusion Models for Imaging and Vision" }
+  - { id: "2208.11970", subject: "diffusion models", level: "graduate", title: "Understanding Diffusion Models: A Unified Perspective" }
+  - { id: "2607.01693", subject: "diffusion models", level: "phd", title: "A Mathematical Introduction to Diffusion Models" }
+  - { id: "2105.06337", subject: "speech and audio", level: "phd", title: "Grad-TTS" }
+  - { id: "2410.06885", subject: "speech and audio", level: "phd", title: "F5-TTS" }
+  - { id: "2303.03329", subject: "speech and audio", level: "phd", title: "End-to-End Speech Recognition: A Survey" }
+  - { id: "2111.01690", subject: "speech and audio", level: "phd", title: "Recent Advances in End-to-End ASR" }
+  - { id: "2109.06444", subject: "quantum mechanics", level: "graduate", title: "Matrix mechanics in multi-qudit systems" }
+  - { id: "2111.08894", subject: "quantum computing", level: "graduate", title: "Introduction to Quantum Error Correction" }
+  - { id: "2504.00995", subject: "quantum computing", level: "graduate", title: "A Minimal Introduction to Quantum Computing" }
+  - { id: "2502.01146", subject: "quantum computing", level: "graduate", title: "Quantum Machine Learning: A Hands-on Tutorial" }
+  - { id: "2207.02243", subject: "physics", level: "phd", title: "Lectures on Quantum Field Theory" }
+  - { id: "2412.08026", subject: "physics", level: "graduate", title: "A Lean and Mean Introduction to General Relativity" }
+  - { id: "2408.02650", subject: "biology", level: "graduate", title: "Population genetics for physicists" }
+  - { id: "2101.00650", subject: "biology", level: "phd", title: "Mathematical Model of Single Cell Variational Inference" }
+  - { id: "2506.12959", subject: "distributed systems", level: "graduate", title: "Distributed Computing From First Principles" }
+  - { id: "2206.13446", subject: "machine learning", level: "graduate", title: "Pen and Paper Exercises in Machine Learning" }
+
+school_and_public_domain:
+  - id: gutenberg-calculus-made-easy
+    title: "Calculus Made Easy"
+    author: "Silvanus P. Thompson (d. 1916)"
+    url: "https://www.gutenberg.org/cache/epub/33283/pg33283.txt"
+    licence: "Public Domain"
+    subject: "school maths"
+    level: "class 12"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-chemical-history-candle
+    title: "The Chemical History of a Candle"
+    author: "Michael Faraday (d. 1867)"
+    url: "https://www.gutenberg.org/cache/epub/14474/pg14474.txt"
+    licence: "Public Domain"
+    subject: "school science"
+    level: "class 8"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-elements-of-style
+    title: "The Elements of Style (1918)"
+    author: "William Strunk Jr. (d. 1946)"
+    url: "https://www.gutenberg.org/cache/epub/37134/pg37134.txt"
+    licence: "Public Domain"
+    subject: "writing"
+    level: "class 12"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-supply-and-demand
+    title: "Supply and Demand (1922)"
+    author: "Hubert Henderson (d. 1952)"
+    url: "https://www.gutenberg.org/cache/epub/10612/pg10612.txt"
+    licence: "Public Domain"
+    subject: "economics"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: siyavula-grade10-maths
+    title: "Everything Maths, Grade 10 (web text)"
+    author: "Siyavula"
+    url: "https://www.siyavula.com/read/za/mathematics/grade-10"
+    licence: "CC BY 3.0"
+    subject: "school maths"
+    level: "class 10"
+    notes: "Use web text only (branded PDFs are CC BY-ND)."
+  - id: siyavula-grade10-science
+    title: "Everything Science (Physical Sciences), Grade 10 (web text)"
+    author: "Siyavula"
+    url: "https://www.siyavula.com/read/za/physical-sciences/grade-10"
+    licence: "CC BY 3.0"
+    subject: "school science"
+    level: "class 10"
+    notes: "Use web text only (branded PDFs are CC BY-ND)."
+  - id: siyavula-grade8-natsci
+    title: "Natural Sciences, Grade 8 (web text)"
+    author: "Siyavula"
+    url: "https://www.siyavula.com/read/za/natural-sciences/grade-8"
+    licence: "CC BY 3.0"
+    subject: "school science"
+    level: "class 8"
+    notes: "Use web text only."
+  - id: gutenberg-origin-of-species
+    title: "On the Origin of Species (6th ed.)"
+    author: "Charles Darwin (d. 1882)"
+    url: "https://www.gutenberg.org/cache/epub/2009/pg2009.txt"
+    licence: "Public Domain"
+    subject: "biology"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-einstein-relativity
+    title: "Relativity: The Special and General Theory"
+    author: "Albert Einstein"
+    url: "https://www.gutenberg.org/cache/epub/36114/pg36114.txt"
+    licence: "Public Domain"
+    subject: "physics"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-talks-to-teachers-psychology
+    title: "Talks to Teachers on Psychology"
+    author: "William James (d. 1910)"
+    url: "https://www.gutenberg.org/cache/epub/16287/pg16287.txt"
+    licence: "Public Domain"
+    subject: "psychology_social_science"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-federalist-papers
+    title: "The Federalist Papers"
+    author: "Hamilton, Madison, Jay"
+    url: "https://www.gutenberg.org/cache/epub/18/pg18.txt"
+    licence: "Public Domain"
+    subject: "history_politics"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-on-liberty
+    title: "On Liberty"
+    author: "John Stuart Mill (d. 1873)"
+    url: "https://www.gutenberg.org/cache/epub/34901/pg34901.txt"
+    licence: "Public Domain"
+    subject: "law_ethics"
+    level: "undergraduate"
+    strip_gutenberg_trademark: true
+  - id: gutenberg-how-to-listen-to-music
+    title: "How to Listen to Music"
+    author: "Henry Edward Krehbiel (d. 1923)"
+    url: "https://www.gutenberg.org/cache/epub/17474/pg17474.txt"
+    licence: "Public Domain"
+    subject: "art_music_design"
+    level: "curious adult"
+    strip_gutenberg_trademark: true

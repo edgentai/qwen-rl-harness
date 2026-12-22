@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwen-rl"
+version = "0.1.0"
+description = "On-policy GSPO + Targeted Guidance RL fine-tuning harness for Qwen4-35B-A3B on Apple Silicon (MLX)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "pyyaml>=6.0",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+]
+
+[project.optional-dependencies]
+studio = [
+    "mlx>=0.32.3",
+    # Qwen4 is not in a release yet: this is the tested commit of mlx-lm pull request 2141.
+    "mlx-lm @ git+https://github.com/ml-explore/mlx-lm.git@e3ddb0ae8692f87b9be319845b59aba692bbd373",
+    "transformers>=5.7",
+    "sympy>=1.13",
+]
+manim = [
+    "manim>=0.19",
+]
+dev = [
+    "sympy>=1.13",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+qwen-rl = "qwen_rl.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["qwen_rl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

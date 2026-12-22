@@ -1,0 +1,521 @@
+/* The house chapter theme.
+ *
+ * The marking stage puts the house CLASSES on the document — .formula-block,
+ * .table-wrapper, .code-block-wrapper, .visualization-container — and inlines
+ * this sheet next to them. It has to travel with them or every one of those
+ * renders as an unstyled div.
+ *
+ * This is the only copy. A second one lived in the browser agent that has since
+ * been deleted, and the two did drift: `.deriv-step` was added here and not
+ * there. tests/pagelab/test_theme_and_measure_match.py now checks the sheet
+ * against the classes the pipeline actually emits, which is the thing that
+ * matters rather than agreement with a second file.
+ */
+
+:root{
+  --bg-page:#f0f4f8; --bg-card:#fff; --bg-dark:#1a1a2e; --bg-dark-alt:#16213e;
+  --text-primary:#1e293b; --text-secondary:#475569; --text-muted:#94a3b8;
+  --accent-blue:#3b82f6; --accent-indigo:#6366f1; --accent-emerald:#10b981;
+  --accent-amber:#f59e0b; --accent-rose:#f43f5e;
+  --border:rgba(0,0,0,.08);
+  --shadow-sm:0 1px 3px rgba(0,0,0,.08); --shadow-md:0 4px 16px rgba(0,0,0,.10);
+  --radius:12px; --radius-sm:8px;
+}
+
+*{box-sizing:border-box;}
+html{ -webkit-text-size-adjust:100%; }
+body{
+  margin:0; padding:0 20px 120px;
+  background:var(--bg-page);
+  color:var(--text-primary);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:17px; line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+.chapter-body{ max-width:860px; margin:0 auto; }
+
+/* ---------- Hero ---------- */
+.chapter-hero{
+  position:relative; overflow:hidden;
+  margin:0 -20px 44px; padding:72px 24px 64px;
+  background:linear-gradient(135deg,var(--bg-dark) 0%,var(--bg-dark-alt) 60%,#1f2a52 100%);
+  color:#fff;
+}
+/* inset:0, not negative offsets. The overlay used to be sized with inset:-40% -20% auto -20% plus height:160%, which over-constrains the box: its right edge landed INSIDE the hero and showed as a hard vertical seam where the tint stopped. Measured at x=785 in an 850px hero. Sizing the gradients explicitly gives the same glow with no edge to find. */
+.chapter-hero::before{
+  content:""; position:absolute; inset:0;
+  background:radial-gradient(120% 150% at 22% 0%,rgba(99,102,241,.42),transparent 62%),
+             radial-gradient(100% 130% at 88% 45%,rgba(59,130,246,.32),transparent 62%);
+  pointer-events:none;
+}
+.chapter-hero-inner{ position:relative; max-width:860px; margin:0 auto; }
+.chapter-badge{
+  display:inline-block; font-size:12px; font-weight:600; letter-spacing:.14em;
+  text-transform:uppercase; padding:6px 14px; border-radius:999px;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22);
+  color:#c7d2fe; margin-bottom:22px;
+}
+.chapter-title{
+  margin:0 0 16px; font-size:40px; line-height:1.18; font-weight:700; letter-spacing:-.02em;
+}
+.chapter-subtitle{ margin:0; font-size:18px; line-height:1.6; color:#c3cbe4; font-weight:300; max-width:70ch; }
+
+/* ---------- Typography ---------- */
+h2{
+  position:relative; margin:64px 0 22px; padding-bottom:12px;
+  font-size:28px; font-weight:700; letter-spacing:-.015em; line-height:1.3;
+}
+h2::after{
+  content:""; position:absolute; left:0; bottom:0; width:64px; height:4px; border-radius:2px;
+  background:linear-gradient(90deg,var(--accent-indigo),var(--accent-blue));
+}
+h3{ margin:44px 0 14px; font-size:21px; font-weight:600; letter-spacing:-.01em; color:#243044; }
+h4{ margin:32px 0 10px; font-size:17px; font-weight:600; color:var(--text-secondary); letter-spacing:.005em; }
+p{ margin:0 0 18px; }
+a{ color:var(--accent-blue); }
+strong{ font-weight:600; color:#111a2b; }
+ul,ol{ margin:0 0 20px; padding-left:26px; }
+li{ margin:0 0 10px; }
+li::marker{ color:var(--accent-indigo); }
+hr{ border:none; height:1px; background:var(--border); margin:48px 0; }
+
+:not(pre) > code{
+  font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  font-size:.86em; padding:2px 6px; border-radius:5px;
+  background:#e7edf6; color:#334669; border:1px solid rgba(0,0,0,.05);
+}
+
+/* ---------- Blockquote ---------- */
+blockquote,.styled-blockquote{
+  margin:26px 0; padding:18px 22px;
+  background:var(--bg-card); border-left:4px solid var(--accent-indigo);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0; box-shadow:var(--shadow-sm);
+  color:var(--text-secondary);
+}
+blockquote p:last-child{ margin-bottom:0; }
+blockquote cite{ display:block; margin-top:10px; font-size:14px; color:var(--text-muted); font-style:normal; }
+
+/* ---------- Flow diagrams ---------- */
+.dg-holder{ width:100%; overflow-x:auto; }
+.dg-svg{ width:100%; height:auto; display:block; min-width:640px; }
+.dg-box{ fill:#12203c; stroke:rgba(148,163,184,.45); stroke-width:1.2; }
+.dg-emph{ fill:#1e2f56; stroke:#818cf8; stroke-width:2; }
+.dg-label{ fill:#e2e8f0; font-family:Inter,system-ui,sans-serif; font-size:13.5px; font-weight:500; text-anchor:middle; }
+.dg-shape{ fill:#a5b4fc; font-family:'JetBrains Mono',monospace; font-size:11px; text-anchor:end; }
+.dg-note{ fill:#94a3b8; font-family:Inter,system-ui,sans-serif; font-size:11.5px; font-style:italic; }
+.dg-arrow{ stroke:rgba(148,163,184,.7); stroke-width:1.6; fill:none; }
+.dg-ahfill{ fill:rgba(148,163,184,.85); }
+.dg-skip{ stroke:#818cf8; stroke-width:1.5; fill:none; stroke-dasharray:5 4; }
+.dg-skip-label{ fill:#a5b4fc; font-family:Inter,system-ui,sans-serif; font-size:11px; }
+.dg-group{ fill:rgba(129,140,248,.06); stroke:rgba(129,140,248,.35); stroke-width:1.2; stroke-dasharray:6 4; }
+.dg-group-label{ fill:#a5b4fc; font-family:Inter,system-ui,sans-serif; font-size:11.5px; font-weight:600; letter-spacing:.04em; }
+/* ---------- Callouts ---------- */
+.callout{
+  display:flex; gap:14px; align-items:flex-start;
+  margin:26px 0; padding:16px 20px; border-radius:var(--radius-sm);
+  box-shadow:var(--shadow-sm); border-left:4px solid var(--accent-blue);
+  background:#eef4ff;
+}
+.callout-icon{ font-size:19px; line-height:1.5; flex:none; }
+.callout-body{ flex:1; min-width:0; }
+.callout-body > strong{
+  display:block; margin-bottom:5px; font-size:13px; letter-spacing:.08em;
+  text-transform:uppercase; font-weight:700;
+}
+.callout-body p:last-child{ margin-bottom:0; }
+.callout-info{ background:#eef4ff; border-left-color:var(--accent-blue); }
+.callout-info .callout-body > strong{ color:#1d4ed8; }
+.callout-insight{ background:#fff8e8; border-left-color:var(--accent-amber); }
+.callout-insight .callout-body > strong{ color:#b45309; }
+.callout-warning{ background:#fff0f3; border-left-color:var(--accent-rose); }
+.callout-warning .callout-body > strong{ color:#be123c; }
+.callout-success{ background:#eafaf3; border-left-color:var(--accent-emerald); }
+.callout-success .callout-body > strong{ color:#047857; }
+
+/* ---------- Code blocks ---------- */
+.code-block-wrapper{
+  margin:28px 0; border-radius:var(--radius); overflow:hidden;
+  box-shadow:var(--shadow-md); background:#0f172a;
+}
+.code-block-header{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:12px 18px; background:#111d36; border-bottom:1px solid rgba(255,255,255,.08);
+}
+.code-block-header h4{ margin:0; font-size:14px; font-weight:600; color:#dbe6ff; letter-spacing:.01em; }
+.code-lang-badge{
+  flex:none; font-size:11px; font-weight:600; letter-spacing:.1em; text-transform:uppercase;
+  color:#dbeafe; background:rgba(30,58,138,.55); border:1px solid rgba(147,197,253,.35);
+  padding:3px 9px; border-radius:999px;
+}
+pre.code-block{
+  margin:0; padding:18px; overflow-x:auto; background:#0f172a;
+  color:#dbe4f5; font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  font-size:12.5px; line-height:1.55; white-space:pre;
+}
+pre.code-block code{ background:none; border:none; padding:0; color:inherit; font-size:inherit; }
+
+/* ---------- Output block ---------- */
+.output-block{
+  margin:24px 0; padding:14px 18px; border-radius:var(--radius-sm);
+  background:#111d36; color:#cbd5e1; box-shadow:var(--shadow-sm);
+}
+.output-label{
+  display:inline-block; font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+  color:#94a3b8; margin-bottom:8px;
+}
+.output-block pre{ margin:0; overflow-x:auto; font-family:'JetBrains Mono',monospace; font-size:13px; }
+
+/* ---------- Derivation chain ---------- */
+/* One line of a chain, paired with the sentence that explains it. Every line
+   stays on screen; the narrator highlights the one it is speaking and scrolls
+   to it, which is the whole point — a board, not a slideshow. So the resting
+   style is deliberately quiet: the indigo `.narrating-active` outline has to
+   read clearly on top of it. */
+.deriv-step{
+  margin:0; padding:10px 0 10px 16px;
+  border-left:2px solid var(--border-soft, #e2e8f0);
+}
+.deriv-step + .deriv-step{ border-top:1px solid var(--border-soft, #e2e8f0); }
+.deriv-step > p{
+  margin:8px 0 0; font-size:15px; line-height:1.6;
+  color:var(--text-secondary, #475569);
+}
+/* The equation keeps its own spacing inside the step rather than the margins it
+   would have as a standalone block. */
+.deriv-step > .katex-display,
+.deriv-step > p:first-child{ margin-top:0; }
+
+/* ---------- Walkthrough ---------- */
+.code-walkthrough{
+  margin:20px 0 30px; padding:16px 20px;
+  background:var(--bg-card); border-left:4px solid var(--accent-emerald);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0; box-shadow:var(--shadow-sm);
+}
+.code-walkthrough h4{
+  margin:0 0 8px; font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  color:#047857; font-weight:700;
+}
+.code-walkthrough p:last-child{ margin-bottom:0; }
+
+/* ---------- Equations ---------- */
+.eq-block{
+  margin:22px 0; padding:14px 18px; overflow-x:auto; overflow-y:hidden;
+  background:var(--bg-card); border:1px solid var(--border);
+  border-radius:var(--radius-sm); box-shadow:var(--shadow-sm);
+}
+.eq-block .katex-display{ margin:0; }
+.formula-block{
+  margin:28px 0; padding:22px 20px 16px; border-radius:var(--radius);
+  background:linear-gradient(135deg,#312e81 0%,#3730a3 55%,#1e3a8a 100%);
+  box-shadow:var(--shadow-md); color:#e0e7ff; overflow-x:auto;
+}
+.formula-display{ overflow-x:auto; overflow-y:hidden; }
+.formula-block .katex,.formula-block .katex *{ color:#eef2ff !important; }
+.formula-block .katex-display{ margin:0; }
+.formula-label{
+  margin-top:14px; padding-top:10px; border-top:1px solid rgba(255,255,255,.16);
+  font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#c7d2fe; font-weight:600;
+}
+
+/* ---------- Surfaces a widget cannot make unreadable ---------- */
+/* Thirteen of seventeen rejected widgets on the first reviewed course were
+   rejected for contrast, and eight for nothing else — the widget worked, it
+   simply could not be read. Three of them drew text in exactly the colour of
+   its own background (#38bdf8 on #38bdf8). The loop could not converge on it
+   either: told "#111a2b on #0f172a is 1.0:1", the next attempt answered
+   "#f8fafc on #fafafa", and the one after that went back to dark on dark.
+
+   Contrast is a numeric property being guessed at, so the fix is to stop
+   asking. A widget picks a SURFACE; the surface carries its own text colour and
+   every child inherits it. Every pair below is measured: none is under 5.8:1,
+   most are over 7:1. Setting a colour on text inside one of these is the only
+   way to break it, and the contract says not to. */
+.vis-surface-dark{
+  background:linear-gradient(135deg,var(--bg-dark),var(--bg-dark-alt));
+  color:#f1f5fb; border-radius:var(--radius-sm); padding:16px 18px;
+}
+.vis-surface-dark .vis-muted{ color:#a8b3c7; }      /* 8.1:1 */
+.vis-surface-dark .vis-strong{ color:#ffffff; }
+.vis-surface-light{
+  background:#f4f7fc; color:#16202e;
+  border-radius:var(--radius-sm); padding:16px 18px;
+}
+.vis-surface-light .vis-muted{ color:#475569; }     /* 7.1:1 */
+.vis-surface-light .vis-strong{ color:#000000; }
+.vis-surface-card{
+  background:var(--bg-card); color:#16202e; border:1px solid var(--border);
+  border-radius:var(--radius-sm); padding:16px 18px;
+}
+.vis-surface-card .vis-muted{ color:#475569; }      /* 7.6:1 */
+
+/* A number the reader is meant to read. Never muted — a value is content. */
+.vis-value{ font-variant-numeric:tabular-nums; font-weight:600; color:inherit; }
+
+/* Status, with the text colour welded to the fill so the two cannot drift. */
+.vis-chip{
+  display:inline-block; padding:2px 9px; border-radius:999px;
+  font-size:12px; font-weight:650; letter-spacing:.01em;
+}
+.vis-chip-good{ background:#065f46; color:#d1fae5; }   /* 6.8:1 */
+.vis-chip-warn{ background:#854d0e; color:#fef3c7; }   /* 6.2:1 */
+.vis-chip-bad{  background:#7f1d1d; color:#fee2e2; }   /* 8.2:1 */
+.vis-chip-info{ background:#1e3a8a; color:#dbeafe; }   /* 8.5:1 */
+
+/* `strong`, `em` and inline `code` carry a hardcoded dark colour from the base
+   typography, and it applies wherever they land — including inside a dark table
+   header, a formula block or a dark surface, where it is 1.0:1. Measured on the
+   shipped course: a bolded "total" in a table head, invisible. Anywhere the
+   ground is dark, these inherit instead. */
+.vis-surface-dark strong, .vis-surface-dark em, .vis-surface-dark code,
+.vis-math-panel strong, .vis-math-panel em, .vis-math-panel code,
+.formula-block strong, .formula-block em, .formula-block code,
+.chapter-hero strong, .chapter-hero em,
+.code-block-wrapper strong, .code-block-header strong,
+.output-block strong, .output-block code,
+.table-wrapper thead th strong, .table-wrapper thead th em,
+.table-wrapper thead th code{ color:inherit; background:none; border:none; }
+
+/* ---------- Tables ---------- */
+.table-wrapper{
+  margin:28px 0; overflow-x:auto; background:var(--bg-card);
+  border-radius:var(--radius); box-shadow:var(--shadow-md);
+}
+/* display:table is not redundant. markdown exporters commonly ship `table{display:block;overflow:auto}` to get horizontal scrolling, and that turns off table layout: the box stretches to 100% while the actual grid shrinks to its content and sits left, so a full-width heading bar hangs over a half-width table. This wrapper already provides the scrolling. */
+.table-wrapper table{ display:table; border-collapse:collapse; width:100%; font-size:15px; }
+.table-wrapper thead th{
+  background:linear-gradient(135deg,var(--bg-dark),var(--bg-dark-alt));
+  color:#e8edf9; text-align:left; font-weight:600; font-size:13.5px;
+  letter-spacing:.02em; padding:13px 16px; white-space:nowrap;
+}
+.table-wrapper tbody td{ padding:11px 16px; border-top:1px solid var(--border); vertical-align:top; }
+.table-wrapper tbody tr:hover{ background:#f5f8fd; }
+.table-wrapper .katex{ font-size:1em; }
+/* Every `visual` must contain a heading naming it, and a table is the most common visual — so the theme has to style that heading or every run invents its own. One run wrote three conflicting .table-wrapper h4 rules. */
+.table-wrapper h4{
+  margin:0; padding:13px 16px; font-size:14px; font-weight:600; letter-spacing:.01em;
+  color:#e8edf9; background:linear-gradient(135deg,var(--bg-dark),var(--bg-dark-alt));
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+/* Any table that ends up on the dark panel. The marking can put one there and
+   the sheet only lightened KaTeX inside it, so the cells kept the page's
+   near-black text: 1.0:1, measured on the shipped course. */
+.vis-math-panel table, .vis-math-panel th, .vis-math-panel td,
+.formula-block table, .formula-block th, .formula-block td{ color:#f1f5fb; }
+.vis-math-panel td{ border-bottom-color:rgba(255,255,255,.10); }
+
+/* a table the plan demoted to silent: still fully rendered, just not a stop */
+.table-silent{ box-shadow:none; border:1px solid var(--border); }
+.table-silent thead th{ background:#31405c; }
+
+/* ---------- Accordion ---------- */
+.detail-expand{
+  margin:24px 0; padding:0; background:var(--bg-card);
+  border:1px solid var(--border); border-radius:var(--radius-sm); box-shadow:var(--shadow-sm);
+}
+.detail-expand summary{
+  cursor:pointer; padding:14px 18px; font-size:15px; color:var(--text-secondary);
+  list-style:none; display:flex; align-items:center; gap:10px;
+}
+.detail-expand summary::-webkit-details-marker{ display:none; }
+.detail-expand summary::before{ content:"▸"; color:var(--accent-indigo); font-size:13px; }
+.detail-expand[open] summary::before{ content:"▾"; }
+.detail-expand summary strong{ font-weight:600; }
+.detail-body{ padding:0 18px 14px; color:var(--text-secondary); }
+.detail-body p:last-child{ margin-bottom:0; }
+
+/* ---------- Film slots ---------- */
+/* Where an animation goes. Deliberately conspicuous while empty: an
+   unfilled slot that looks like ordinary prose is one that ships. */
+.video-slot{
+  margin:34px 0; padding:20px 22px; border-radius:var(--radius);
+  background:var(--bg-card); border:1px solid var(--border); box-shadow:var(--shadow-md);
+}
+.video-slot > h4{
+  margin:0 0 8px; font-size:15px; font-weight:600; color:#243044;
+  display:flex; align-items:center; gap:8px;
+}
+.video-slot > h4::before{ content:"\25b6"; color:var(--accent-indigo); font-size:12px; }
+.video-slot > p{ margin:0 0 14px; color:var(--text-secondary); font-size:15.5px; }
+.video-slot video{ width:100%; display:block; border-radius:var(--radius-sm); background:#000; }
+.video-slot-empty{
+  display:flex; align-items:center; justify-content:center; min-height:150px;
+  border:2px dashed rgba(99,102,241,.45); border-radius:var(--radius-sm);
+  background:repeating-linear-gradient(45deg,#f4f7fc,#f4f7fc 10px,#eef2fa 10px,#eef2fa 20px);
+  color:var(--text-muted); font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+}
+
+/* ---------- Visualization containers ---------- */
+.visualization-container{
+  margin:34px 0 8px; padding:22px; border-radius:var(--radius);
+  background:var(--bg-card); border:1px solid var(--border); box-shadow:var(--shadow-md);
+}
+.visualization-container > h3{
+  margin:0 0 16px; font-size:17px; font-weight:600; color:#243044;
+  padding-bottom:10px; border-bottom:1px solid var(--border);
+}
+.vis-dashboard{ margin-bottom:16px; }
+.vis-btn-primary,.vis-btn-secondary{
+  font-family:inherit; font-size:14px; font-weight:600; cursor:pointer;
+  padding:8px 16px; border-radius:var(--radius-sm); border:1px solid transparent; transition:.15s;
+}
+.vis-btn-primary{ background:var(--accent-indigo); color:#fff; }
+.vis-btn-primary:hover:not(:disabled){ background:#4f46e5; }
+.vis-btn-primary:disabled{ opacity:.4; cursor:default; }
+.vis-btn-secondary{ background:#eef2f8; color:var(--text-secondary); border-color:var(--border); }
+.vis-btn-secondary:hover{ background:#e2e8f2; }
+.vis-counter{ font-size:13px; color:var(--text-secondary); font-weight:600; letter-spacing:.04em; }
+.vis-workspace{ display:flex; flex-direction:column; gap:14px; }
+.vis-text-panel{
+  padding:14px 16px; background:#f4f7fc; border-radius:var(--radius-sm);
+  border-left:3px solid var(--accent-indigo);
+}
+.vis-text-panel .label{
+  display:block; font-size:11px; letter-spacing:.12em; text-transform:uppercase;
+  color:var(--text-secondary); margin-bottom:6px;
+}
+.vis-text-panel .message{ font-size:15.5px; line-height:1.65; color:var(--text-primary); }
+.vis-math-panel{
+  padding:18px 16px; border-radius:var(--radius-sm); overflow-x:auto;
+  background:linear-gradient(135deg,var(--bg-dark),var(--bg-dark-alt));
+  min-height:96px; display:flex; align-items:center; justify-content:center;
+}
+.vis-math-panel .katex,.vis-math-panel .katex *{ color:#e8edff !important; }
+.vis-math-panel .katex-display{ margin:0; }
+.vis-math-panel table{ color:#dbe4f5; border-collapse:collapse; font-size:14px; }
+.vis-math-panel th{ text-align:left; padding:6px 12px; color:#a5b4fc; border-bottom:1px solid rgba(255,255,255,.15); }
+.vis-math-panel td{ padding:5px 12px; border-bottom:1px solid rgba(255,255,255,.06); }
+.vis-math-panel pre{
+  margin:0; color:#dbe4f5; font-family:'JetBrains Mono',monospace;
+  font-size:12.5px; line-height:1.5; white-space:pre; overflow-x:auto;
+}
+.vis-frame-stack > [data-frame] > p{ color:#c7d2fe; margin:10px 0 0; font-size:14px; }
+.vis-shape{
+  display:inline-block; margin-top:10px; font-family:'JetBrains Mono',monospace;
+  font-size:12px; color:#a5b4fc; letter-spacing:.04em;
+}
+.vis-caption{ margin:12px 0 0; font-size:13px; color:var(--text-secondary); }
+.vis-chart-holder{ position:relative; }
+
+/* mask grid */
+.mask-grid{ display:flex; gap:32px; flex-wrap:wrap; justify-content:center; }
+.mask-unit{ text-align:center; }
+.mask-unit h5{ margin:0 0 10px; font-size:13px; font-weight:600; color:#a5b4fc; letter-spacing:.06em; text-transform:uppercase; }
+.mask-row{ display:flex; }
+.mask-cell{
+  width:62px; height:44px; display:flex; align-items:center; justify-content:center;
+  font-family:'JetBrains Mono',monospace; font-size:13px; border:1px solid rgba(255,255,255,.10);
+  color:#e8edff; transition:background .25s ease;
+}
+.mask-on{ background:rgba(16,185,129,.30); }
+.mask-off{ background:rgba(244,63,94,.16); color:#fda4af; }
+.mask-new{ background:rgba(245,158,11,.42); color:#fff; font-weight:700; }
+.mask-axis{ font-size:11px; color:#94a3b8; margin-top:6px; letter-spacing:.06em; }
+/* a grid whose cells hold sentences, not digits: a real table, sized to content */
+.grid-table{ border-collapse:collapse; margin:0 auto; font-size:13.5px; text-align:left; }
+.grid-table td{ padding:8px 14px; border-bottom:1px solid rgba(255,255,255,.10);
+  color:#e2e8f0; vertical-align:top; max-width:38ch; }
+.grid-table tr:last-child td{ border-bottom:none; }
+.grid-table td.gt-on{ color:#e2e8f0; }
+.grid-table td.gt-off{ color:#fda4af; }
+.grid-table td.gt-new{ color:#fff; font-weight:600; background:rgba(245,158,11,.28); }
+.grid-table td:first-child{ color:#a5b4fc; }
+
+@media (max-width:640px){
+  body{ font-size:16px; padding:0 14px 90px; }
+  .chapter-hero{ margin:0 -14px 34px; padding:52px 18px 46px; }
+  .chapter-title{ font-size:30px; }
+  h2{ font-size:24px; margin-top:48px; }
+  .visualization-container{ padding:16px; }
+  .mask-cell{ width:48px; height:38px; font-size:12px; }
+}
+
+/* ---------- KaTeX: hide the MathML twin ---------- */
+/* KaTeX puts every expression in the DOM three times: a MathML tree, a \tex
+   annotation, and the visible glyph spans. katex.min.css hides the first. When
+   that stylesheet does not load — offline, CSP, a dead CDN, a file:// link to
+   someone else's machine — the MathML becomes visible and EVERY expression
+   renders twice ("With probability dd the walker..."). Inlining the one rule
+   that matters makes the chapter survive without the CDN. */
+.katex-mathml{ position:absolute; clip:rect(1px,1px,1px,1px); padding:0; border:0; height:1px; width:1px; overflow:hidden; }
+/* …and anchored to its own formula. Absolutely positioned with no positioned
+   ancestor, the hidden MathML inside a table that scrolls sideways took the
+   page as its containing block and stood where the formula would be if the
+   table were not scrolled — past the right edge. On a 400px phone that made a
+   whole chapter scroll sideways (573px wide; report 001, H-23). Measured: no
+   change to any formula's width at 400 or 900px. */
+.katex{ position:relative; }
+
+/* ---------- Syntax highlighting ---------- */
+/* These class names are not ours — the exporter (Prism, via markdown-preview)
+   emits them inside the source's own <pre>. Without rules the code block renders
+   as flat monochrome text AND every class trips `unstyled-class`, which the
+   repair loop cannot fix because no op writes CSS. Styling them here fixes both
+   at once, and costs nothing when a chapter has no code. */
+pre.code-block .token,
+pre.code-block .hljs-name{ color:#dbe4f5; }
+pre.code-block .comment,
+pre.code-block .token.comment,
+pre.code-block .prolog,
+pre.code-block .doctype,
+pre.code-block .cdata{ color:#64748b; font-style:italic; }
+pre.code-block .punctuation,
+pre.code-block .token.punctuation{ color:#94a3b8; }
+pre.code-block .string,
+pre.code-block .triple-quoted-string,
+pre.code-block .char,
+pre.code-block .attr-value,
+pre.code-block .token.string{ color:#86efac; }
+pre.code-block .number,
+pre.code-block .boolean,
+pre.code-block .constant,
+pre.code-block .token.number{ color:#fbbf24; }
+pre.code-block .operator,
+pre.code-block .token.operator{ color:#f0abfc; }
+pre.code-block .keyword,
+pre.code-block [class*="keyword-"],
+pre.code-block .token.keyword{ color:#c4b5fd; font-weight:500; }
+pre.code-block .builtin,
+pre.code-block .class-name,
+pre.code-block .token.builtin{ color:#7dd3fc; }
+pre.code-block .function,
+pre.code-block .token.function{ color:#93c5fd; }
+pre.code-block .decorator,
+pre.code-block .annotation{ color:#fca5a5; }
+pre.code-block .variable,
+pre.code-block .parameter,
+pre.code-block .property{ color:#e2e8f0; }
+pre.code-block .python,
+pre.code-block .language-python{ color:inherit; }
+/* highlight.js. The chapter shell runs hljs (chapter_shell.py), not Prism, and
+   loads github.min.css — a LIGHT theme. Unmapped, its colours land on this navy
+   block: strings #032f62 (about 1.3:1, invisible), f-string interiors #24292e,
+   function names #6f42c1. Every print("…") in a real course was unreadable
+   (report 001, H-03). Same palette as the Prism rules above; comments one step
+   lighter than Prism's, because hljs comments are not italicised by the theme
+   and #64748b is under 4:1 here. */
+pre.code-block .hljs-string,
+pre.code-block .hljs-regexp,
+pre.code-block .hljs-char{ color:#86efac; }
+pre.code-block .hljs-number,
+pre.code-block .hljs-literal,
+pre.code-block .hljs-symbol{ color:#fbbf24; }
+pre.code-block .hljs-keyword,
+pre.code-block .hljs-selector-tag{ color:#c4b5fd; font-weight:500; }
+pre.code-block .hljs-built_in,
+pre.code-block .hljs-type,
+pre.code-block .hljs-class .hljs-title{ color:#7dd3fc; }
+pre.code-block .hljs-title,
+pre.code-block .hljs-title.function_,
+pre.code-block .hljs-section{ color:#93c5fd; }
+pre.code-block .hljs-comment,
+pre.code-block .hljs-quote{ color:#94a3b8; font-style:italic; }
+pre.code-block .hljs-meta,
+pre.code-block .hljs-doctag{ color:#fca5a5; }
+pre.code-block .hljs-operator{ color:#f0abfc; }
+pre.code-block .hljs-params,
+pre.code-block .hljs-subst,
+pre.code-block .hljs-attr,
+pre.code-block .hljs-attribute,
+pre.code-block .hljs-variable,
+pre.code-block .hljs-property{ color:#e2e8f0; }
+
