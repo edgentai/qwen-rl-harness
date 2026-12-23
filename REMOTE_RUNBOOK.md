@@ -37,6 +37,14 @@ for estimating how long training takes.
 
 ## 3. Sources and tasks (no model needed)
 
+The quick way is to download the ready-made files, `tasks/open_wide_v1.jsonl` and the small `tasks/pilot_open_v1.jsonl`:
+
+```bash
+./get_tasks.sh
+```
+
+Then only the audit below is needed. The rest of this section is for making new files.
+
 ```bash
 caffeinate -i .venv/bin/qwen-rl fetch-sources --out sources/ 2>&1 | tee fetch.log
 ```

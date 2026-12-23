@@ -4,7 +4,9 @@ Trains a small adapter (QLoRA) for `mlx-community/Qwen4-35B-A3B-4bit` on one App
 learning: the model answers a task several times, the answers are scored, and the better ones are made more likely.
 It is meant for teaching material: explanations, narration and HTML tagging, widgets, Manim films, whiteboards.
 
-Setup and every command are in [REMOTE_RUNBOOK.md](REMOTE_RUNBOOK.md).
+Setup and every command are in [REMOTE_RUNBOOK.md](REMOTE_RUNBOOK.md). What is left to do, in order, is in
+[HANDOVER.md](HANDOVER.md). `./get_tasks.sh` downloads the ready-made tasks from the
+[release](https://github.com/edgentai/qwen-rl-harness/releases/tag/tasks-v1).
 
 ## The one rule about rewards
 
