@@ -8,7 +8,8 @@ dist/
 build/
 
 # Large downloaded sources, generated tasks, model weights, checkpoints, raw rollouts
-sources/
+/sources/
+/sources-*/
 tasks/*.jsonl
 !tasks/sample_*.jsonl
 checkpoints/

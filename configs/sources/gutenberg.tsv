@@ -1,0 +1,148 @@
+id	subject	level	year	title	author
+16713	arithmetic_school_maths	school	1917	Amusements in Mathematics	Dudeney, Henry Ernest
+29042	arithmetic_school_maths	school	1885	A Tangled Tale	Carroll, Lewis
+26839	arithmetic_school_maths	undergraduate	1892	Mathematical Recreations and Essays	Ball, W. W. Rouse (Walter William Rouse)
+33283	calculus_analysis	undergraduate	1914	Calculus Made Easy	Thompson, Silvanus P. (Silvanus Phillips)
+39041	calculus_analysis	undergraduate	1842	Elementary Illustrations of the Differential and Integral Calculus	De Morgan, Augustus
+28696	proof_discrete_maths	undergraduate	1896	Symbolic Logic	Carroll, Lewis
+4763	proof_discrete_maths	school	1886	The Game of Logic	Carroll, Lewis
+97	proof_discrete_maths	school	1884	Flatland	Abbott, Edwin Abbott
+31246	proof_discrete_maths	undergraduate	1888	A Short Account of the History of Mathematics	Ball, W. W. Rouse (Walter William Rouse)
+58881	probability_statistics	undergraduate	1814	A Philosophical Essay on Probabilities	Laplace, Pierre Simon, marquis de
+57359	probability_statistics	undergraduate	1888	The Logic of Chance, 3rd edition	Venn, John
+13609	linear_algebra	undergraduate	1906	Vector Analysis and Quaternions	Macfarlane, Alexander
+33504	physics	undergraduate	1704	Opticks	Newton, Isaac
+14000	physics	undergraduate	1873	Six Lectures on Light	Tyndall, John
+54969	physics	undergraduate	1867	Sound	Tyndall, John
+33370	physics	school	1890	Soap-Bubbles and the Forces Which Mould Them	Boys, C. V. (Charles Vernon)
+40175	physics	school	1920	Physics	Tower, Willis E. (Willis Eugene)
+61622	chemistry	undergraduate	1921	The Discovery of Radium	Curie, Marie
+30775	chemistry	undergraduate	1790	Elements of Chemistry,: In a New Systematic Order, Containing all the Modern Discoveries	Lavoisier, Antoine Laurent
+79181	chemistry	school	1888	Chemistry	Appleton, John Howard
+944	biology	undergraduate	1839	The Voyage of the Beagle	Darwin, Charles
+2355	biology	undergraduate	1881	The Formation of Vegetable Mould Through the Action of Worms	Darwin, Charles
+12439	medicine_health	undergraduate	1859	Notes on Nursing	Nightingale, Florence
+20294	medicine_health	school	1911	A Handbook of Health	Hutchinson, Woods
+1566	medicine_health	undergraduate	1913	The Evolution of Modern Medicine	Osler, William, Sir
+35477	medicine_health	undergraduate	1907	Makers of Modern Medicine	Walsh, James J. (James Joseph)
+35317	earth_environment	school	1879	Geology	Geikie, James
+10251	earth_environment	undergraduate	1872	Town Geology	Kingsley, Charles
+47059	earth_environment	undergraduate	1922	Meteorology	Talman, Charles Fitzhugh
+4204	earth_environment	undergraduate	1905	The Elements of Geology	Norton, William Harmon
+37957	earth_environment	undergraduate	1864	Man and Nature; Or, Physical Geography as Modified by Human Action	Marsh, George P. (George Perkins)
+77516	astronomy_space	undergraduate	1898	Astronomy	Clerke, Agnes M. (Agnes Mary)
+35261	astronomy_space	undergraduate	1897	A New Astronomy	Todd, David P. (David Peck)
+28613	astronomy_space	undergraduate	1893	Pioneers of Science	Lodge, Oliver, Sir
+27378	astronomy_space	undergraduate	1885	The Story of the Heavens	Ball, Robert S. (Robert Stawell)
+60318	astronomy_space	school	1889	Star-land	Ball, Robert S. (Robert Stawell)
+6630	astronomy_space	undergraduate	1909	Curiosities of the Sky	Serviss, Garrett Putman
+28553	engineering_physical	school	1906	How it Works	Williams, Archibald
+34701	engineering_physical	undergraduate	1840	Steam Engines	Anonymous
+72062	engineering_physical	undergraduate	1915	Electricity	McCormick, W. H. (William Henry)
+22766	engineering_physical	school	1914	Electricity for Boys	Zerbe, James Slough
+40975	engineering_physical	undergraduate	1915	Life in a Railway Factory	Williams, Alfred
+3300	economics_finance	undergraduate	1776	An Inquiry into the Nature and Causes of the Wealth of Nations	Smith, Adam
+30107	economics_finance	undergraduate	1848	Principles of Political Economy	Mill, John Stuart
+12004	economics_finance	undergraduate	1844	Essays on some unsettled Questions of Political Economy	Mill, John Stuart
+4359	economics_finance	undergraduate	1873	Lombard Street	Bagehot, Walter
+15776	economics_finance	undergraduate	1919	The Economic Consequences of the Peace	Keynes, John Maynard
+40077	economics_finance	undergraduate	1904	The Principles of Economics, with Applications to Practical Problems	Fetter, Frank A. (Frank Albert)
+6435	business_accounting	undergraduate	1911	The Principles of Scientific Management	Taylor, Frederick Winslow
+70367	business_accounting	undergraduate	1917	Accounting theory and practice, Volume 1 (of 3)	Kester, Roy B. (Roy Bernard)
+70556	business_accounting	undergraduate	1918	Accounting theory and practice, Volume 2 (of 3)	Kester, Roy B. (Roy Bernard)
+29562	business_accounting	undergraduate	1908	The clock that had no hands, and nineteen other essays about advertising	Kaufman, Herbert
+41510	business_accounting	undergraduate	1912	The Psychology of Salesmanship	Atkinson, William Walker
+4238	business_accounting	undergraduate	1832	On the Economy of Machinery and Manufactures	Babbage, Charles
+20531	business_accounting	undergraduate	1900	Up To Date Business	Eaton, Seymour
+71042	business_accounting	undergraduate	1910	Poster advertising	Hawkins, George Henry Edward
+7142	history_politics	undergraduate	-411	The History of the Peloponnesian War	Thucydides
+1232	history_politics	undergraduate	1532	The Prince	Machiavelli, Niccolò
+815	history_politics	undergraduate	1835	Democracy in America — Volume 1	Tocqueville, Alexis de
+816	history_politics	undergraduate	1840	Democracy in America — Volume 2	Tocqueville, Alexis de
+20203	history_politics	undergraduate	1791	Autobiography of Benjamin Franklin	Franklin, Benjamin
+23	history_politics	undergraduate	1845	Narrative of the Life of Frederick Douglass, an American Slave	Douglass, Frederick
+2376	history_politics	undergraduate	1901	Up from Slavery	Washington, Booker T.
+71551	history_politics	undergraduate	1893	The French Revolution	Mallet, Charles Edward, Sir
+16667	history_politics	school	1878	Young Folks' History of Rome	Yonge, Charlotte M. (Charlotte Mary)
+147	history_politics	undergraduate	1776	Common Sense	Paine, Thomas
+3742	history_politics	undergraduate	1791	The Writings of Thomas Paine — Volume 2 (1779-1792): The Rights of Man	Paine, Thomas
+45631	history_politics	undergraduate	1853	Twelve Years a Slave	Northup, Solomon
+11030	history_politics	undergraduate	1861	Incidents in the Life of a Slave Girl, Written by Herself	Jacobs, Harriet A. (Harriet Ann)
+12820	history_politics	undergraduate	1917	The Case for India	Besant, Annie
+24461	history_politics	undergraduate	1917	Third class in Indian railways	Gandhi, Mahatma
+2449	law_ethics	undergraduate	1881	The Common Law	Holmes, Oliver Wendell
+10000	law_ethics	undergraduate	1215	The Magna Carta	Anonymous
+8438	law_ethics	undergraduate	-340	The Nicomachean ethics of Aristotle	Aristotle
+5682	law_ethics	undergraduate	1785	Fundamental Principles of the Metaphysic of Morals	Kant, Immanuel
+11224	law_ethics	undergraduate	1863	Utilitarianism	Mill, John Stuart
+71297	law_ethics	undergraduate	1902	Jurisprudence	Salmond, John W. (John William), Sir
+41046	law_ethics	undergraduate	1912	International Law. A Treatise. Volume 1 (of 2): Peace. Second Edition	Oppenheim, L. (Lassa)
+33302	law_ethics	undergraduate	1911	The Future of International Law	Oppenheim, L. (Lassa)
+78300	law_ethics	undergraduate	1901	Studies in history and jurisprudence, volume 1 (of 2)	Bryce, James Bryce, Viscount
+5	law_ethics	undergraduate	1787	The United States Constitution	United States
+2	law_ethics	undergraduate	1791	The United States Bill of Rights	United States
+3420	law_ethics	undergraduate	1792	A Vindication of the Rights of Woman	Wollstonecraft, Mary
+150	philosophy_reasoning	undergraduate	-375	The Republic	Plato
+1656	philosophy_reasoning	undergraduate	-390	Apology	Plato
+2680	philosophy_reasoning	undergraduate	180	Meditations	Marcus Aurelius, Emperor of Rome
+9662	philosophy_reasoning	undergraduate	1748	An Enquiry Concerning Human Understanding	Hume, David
+59	philosophy_reasoning	undergraduate	1637	Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences	Descartes, René
+37423	philosophy_reasoning	undergraduate	1910	How We Think	Dewey, John
+27942	philosophy_reasoning	undergraduate	1843	A System of Logic, Ratiocinative and Inductive	Mill, John Stuart
+5116	philosophy_reasoning	undergraduate	1907	Pragmatism	James, William
+3600	philosophy_reasoning	undergraduate	1580	Essays of Michel de Montaigne — Complete	Montaigne, Michel de
+16643	philosophy_reasoning	undergraduate	1841	Essays by Ralph Waldo Emerson	Emerson, Ralph Waldo
+575	philosophy_reasoning	undergraduate	1625	The Essays or Counsels, Civil and Moral	Bacon, Francis
+6842	philosophy_reasoning	undergraduate	1913	Sadhana : the realisation of life	Tagore, Rabindranath
+205	philosophy_reasoning	undergraduate	1854	Walden, and On The Duty Of Civil Disobedience	Thoreau, Henry David
+14006	language_literature_writing	undergraduate	1895	An English Grammar	Baskervill, William Malone
+12088	language_literature_writing	undergraduate	1911	Composition-Rhetoric	Brooks, Stratton D. (Stratton Duluth)
+1342	language_literature_writing	undergraduate	1813	Pride and Prejudice	Austen, Jane
+1661	language_literature_writing	undergraduate	1892	The Adventures of Sherlock Holmes	Doyle, Arthur Conan
+2518	language_literature_writing	undergraduate	1916	The Hungry Stones, and Other Stories	Tagore, Rabindranath
+11339	language_literature_writing	school	1912	Aesop's Fables; a new translation	Aesop
+1974	language_literature_writing	undergraduate	-335	The Poetics of Aristotle	Aristotle
+11	language_literature_writing	school	1865	Alice's Adventures in Wonderland	Carroll, Lewis
+16317	language_literature_writing	undergraduate	1915	The Art of Public Speaking	Esenwein, J. Berg (Joseph Berg)
+8221	language_literature_writing	undergraduate	1920	A Study of Poetry	Perry, Bliss
+57628	psychology_social_science	undergraduate	1890	The Principles of Psychology, Volume 1 (of 2)	James, William
+31382	psychology_social_science	undergraduate	1921	Psychology	Woodworth, Robert Sessions
+852	psychology_social_science	undergraduate	1916	Democracy and Education	Dewey, John
+408	psychology_social_science	undergraduate	1903	The Souls of Black Folk	Du Bois, W. E. B. (William Edward Burghardt)
+833	psychology_social_science	undergraduate	1899	The Theory of the Leisure Class	Veblen, Thorstein
+14264	art_music_design	undergraduate	1913	The Practice and Science of Drawing	Speed, Harold
+30325	art_music_design	undergraduate	1857	The Elements of Drawing, in Three Letters to Beginners	Ruskin, John
+50572	art_music_design	undergraduate	1810	Goethe's Theory of Colours	Goethe, Johann Wolfgang von
+20165	art_music_design	undergraduate	1910	The Theory and Practice of Perspective	Storey, G. A. (George Adolphus)
+33589	art_music_design	undergraduate	1907	Architecture	D'Anvers, N.
+19354	art_music_design	undergraduate	1904	Lessons in Music Form	Goetschius, Percy
+25632	art_music_design	undergraduate	1887	A History of Art for Beginners and Students	Waters, Clara Erskine Clement
+24726	art_music_design	undergraduate	1887	A History of Art for Beginners and Students	Waters, Clara Erskine Clement
+13510	practical_skills	undergraduate	1912	Knots, Splices and Rope Work	Verrill, A. Hyatt (Alpheus Hyatt)
+21531	practical_skills	undergraduate	1920	Woodwork joints	Fairham, William
+30309	practical_skills	undergraduate	1917	How to Study	Swain, George Fillmore
+33870	practical_skills	undergraduate	1921	Chess Fundamentals	Capablanca, José Raúl
+69019	practical_skills	undergraduate	1911	Elements of woodwork	King, Charles A. (Charles Albert)
+70226	practical_skills	undergraduate	1916	Carpentry	Griffith, Ira Samuel
+31605	practical_skills	undergraduate	1877	The Cooking Manual of Practical Directions for Economical Every-Day Cookery	Corson, Juliet
+132	practical_skills	undergraduate	-450	The Art of War	Sunzi, active 6th century B.C.
+65061	agriculture_food	undergraduate	1896	The Boston cooking-school cook book	Farmer, Fannie Merritt
+44477	agriculture_food	undergraduate	1881	Hints on Dairying	Curtis, T. D. (Thomas Day)
+4527	agriculture_food	undergraduate	1910	The Story of the Soil; from the Basis of Absolute Science and Real Life	Hopkins, Cyril G. (Cyril George)
+16900	agriculture_food	school	1905	The First Book of Farming	Goodrich, C. L. (Charles Landon)
+23682	agriculture_food	undergraduate	1912	Crops and Methods for Soil Improvement	Agee, Alva
+21022	agriculture_food	school	1911	Lessons on Soil	Russell, Edward J. (Edward John)
+4924	agriculture_food	undergraduate	1911	Dry-Farming 	Widtsoe, John Andreas
+73975	agriculture_food	undergraduate	1906	Soils, their formation, properties, composition, and relations to climate and plant growth in the humid and ar	Hilgard, Eugene W. (Eugene Woldemar)
+56472	agriculture_food	undergraduate	1910	Nitrogen Bacteria and Legumes	Hopkins, Cyril G. (Cyril George)
+40187	geography_places	undergraduate	1911	Modern Geography	Newbigin, Marion I. (Marion Isabel)
+61652	geography_places	undergraduate	1848	Physical Geography	Somerville, Mary
+5199	geography_places	undergraduate	1919	South	Shackleton, Ernest Henry, Sir
+30197	geography_places	undergraduate	1897	Farthest North, Vol. I	Nansen, Fridtjof
+34120	geography_places	undergraduate	1897	Farthest North, Vol. II	Nansen, Fridtjof
+12228	geography_places	school	1894	Home Geography for Primary Grades	Long, C. C.
+22911	geography_places	school	1909	Where We Live	Jacobs, Emilie Van Beil
+31344	geography_places	undergraduate	1907	Mathematical Geography	Johnson, Willis E. (Willis Ernest)
+58349	geography_places	undergraduate	1913	History of Geography	Keltie, John Scott, Sir
+46134	geography_places	undergraduate	1902	Garden Cities of To-Morrow	Howard, Ebenezer, Sir
+62068	geography_places	undergraduate	1922	The Face of the Earth as Seen from the Air	Lee, Willis T. (Willis Thomas)

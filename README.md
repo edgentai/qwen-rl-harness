@@ -27,11 +27,51 @@ A missing tool (Chrome, Node, Manim) also leaves tasks out. It never counts as a
 
 ## Data
 
-- Only openly licensed sources (CC0, CC BY, MIT, BSD, Apache, public domain), listed in `configs/sources_manifest.yaml`.
-  `qwen_rl/provenance.py` refuses anything else.
+[SOURCES.md](SOURCES.md) lists about 2,000 open texts in 26 subjects with their links: books, course repositories,
+review articles, articles written for children, school textbooks, country profiles, health topics.
+
+- Only openly licensed sources (CC0, CC BY, MIT, BSD, Apache, public domain). The licence is read again when a text is
+  downloaded, and `qwen_rl/provenance.py` refuses anything else. The lists are `configs/sources/*.tsv` and
+  `configs/sources_manifest.yaml`.
+- In `SOURCES.md`, repositories are pinned to commits from before 30 November 2022 and articles are from 2022 or earlier,
+  so that no text was written by a chat model. The older manifest also has some later arXiv papers by named authors.
 - No student data. No text written by another AI model in training.
 - The cases written by hand in `qwen_rl/generator/jobs` are a separate test set and are refused in training.
-- Whole books are kept apart for validation and testing, and one subject is never trained on.
+
+## Tasks
+
+`build-tasks` makes hundreds of thousands of tasks out of two things:
+
+- **Passages** of those texts: teach this, put it at the board, plan a film of it, turn it into tagged HTML, quote it.
+- **Problems** made by about 190 rules (`qwen_rl/generator/problems`), from fractions and tides to drug doses, vote
+  counts, gear trains and attention heads. Each draw has new numbers and a known answer, so the same problem can be asked
+  as a calculation, a mistake to find, a widget to build, an animation or a worked board.
+
+Learners are put together from 11 stages (primary school to expert in another field) and about 60 people with a goal, a
+gap, a typical wrong idea, a language level and a time budget, chosen to fit the subject.
+
+| Area | Share |
+|---|---|
+| explanations | 45% |
+| HTML tagging and narration | 10% |
+| widgets | 12.5% |
+| films | 10% |
+| whiteboard | 12.5% |
+| calculation, checking, editing, planning | 10% |
+
+What the builder guarantees, and writes in its report:
+
+- No prompt twice, and no case twice with only another learner.
+- Whole books, and whole problem rules, are kept apart for validation and testing. One subject (biology) and one learner
+  stage (class 8) are never trained on.
+- No subject above 10%, no book above 3%, no rule above 200 tasks in one kind of job.
+- A part that runs out of new tasks says so. Nothing is padded with repeats.
+
+## How a run uses so many tasks
+
+No run gets through all of them, and it does not need to. With `pass_rate_band: null` (`configs/wide_*.yaml`) the
+trainer keeps only an index in memory and draws the next tasks by area, by job and by subject. A job that the model
+passes about half of the time comes up most; one it always or never passes comes up rarely.
 
 ## Limits
 

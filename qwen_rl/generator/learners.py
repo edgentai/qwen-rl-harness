@@ -37,6 +37,7 @@ class LearnerProfile:
     is_school: bool = False
     is_grad_plus: bool = False
     trap_profile: str = ""
+    persona: str = ""       # which archetype of personas.py; empty for the 11 basic stages
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -57,6 +58,7 @@ class LearnerProfile:
             "is_school": self.is_school,
             "is_grad_plus": self.is_grad_plus,
             "trap_profile": self.trap_profile,
+            "persona": self.persona or self.id,
         }
 
     def prompt_block(self) -> str:
@@ -377,3 +379,41 @@ def sample_learner(
         is_grad_plus=bool(arch.get("is_grad_plus")),
         trap_profile=trap,
     )
+
+
+# personas.py speaks of finer groups; every group belongs to one of the 11 basic stages.
+_BASE_ID = {"working_engineer": "practitioner", "manager": "practitioner"}
+_STAGE_NAME = {"primary": "Primary school", "class_8": "Class 6-8", "class_9_10": "Class 9-10", "class_12": "Class 11-12", "undergraduate": "Undergraduate", "masters": "Master's", "phd_student": "PhD and research",
+               "working_engineer": "Working professional", "manager": "Working professional", "expert_other_field": "Expert from another field", "career_changer": "Career changer", "curious_adult": "Curious adult"}
+# How well a group fits material of each level. Adults and experts meet every level.
+_FIT = {"school": {"primary": 2.5, "class_8": 5, "class_9_10": 8, "class_12": 5, "undergraduate": 1, "masters": 6, "phd_student": 4},
+        "undergraduate": {"primary": 0.7, "class_8": 2, "class_9_10": 9, "class_12": 13, "undergraduate": 4, "masters": 10, "phd_student": 8},
+        "graduate": {"primary": 0.3, "class_8": 1, "class_9_10": 7, "class_12": 16, "undergraduate": 5, "masters": 12, "phd_student": 11}}
+
+
+def level_of(raw: str) -> str:
+    """The free-form level of a book or rule, as school, undergraduate or graduate."""
+    low = (raw or "").lower()
+    if re.search(r"grad(?!e)(?<!undergrad)|phd|master|research", low.replace("undergraduate", "")):
+        return "graduate"
+    return "school" if re.search(r"school|primary|class|grade|child", low) else "undergraduate"
+
+
+def learner_for(subject: str, level: str, rng: random.Random) -> LearnerProfile:
+    """An invented learner who could plausibly meet this subject at this level.
+
+    About a third are at school and a quarter in or after a master's, whatever the mix of books.
+    """
+    from qwen_rl.generator import personas as P
+
+    fit = _FIT[level_of(level)]
+    weights = [fit.get(band, 2.0) for _, band, *_ in P.PEOPLE]
+    pid, band, who, knows, need = rng.choices(P.PEOPLE, weights)[0]
+    known, shaky, wrong = P.BY_SUBJECT.get(subject, P.BY_SUBJECT["practical_skills"])[P.BAND[band]]
+    purpose, goal = rng.choice(P.PURPOSES[P.WORLD[band]])
+    base = _BASE_ID.get(band, band)
+    return LearnerProfile(
+        id=base, level=_STAGE_NAME[band], stage=_STAGE_NAME[band], archetype=who, goal=goal, purpose=purpose, main_need=need,
+        knows=(knows, known), shaky=(shaky,), misconceptions=(wrong,), time_budget=rng.choice(P.TIMES), language_level=rng.choice(P.LANGUAGE[band]),
+        preference=rng.choice(P.PREFERENCES), is_school=base in SCHOOL_STAGE_IDS, is_grad_plus=base in GRAD_PLUS_STAGE_IDS,
+        trap_profile=rng.choice(P.ACCESS) if rng.random() < 0.18 else "", persona=pid)

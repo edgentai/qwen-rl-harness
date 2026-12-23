@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
 
 from qwen_rl.config import load_train_config
@@ -13,6 +14,7 @@ from qwen_rl.eval.calibrate import calibrate_judge, calibration_passed
 from qwen_rl.eval.probe import run_wide_probe
 from qwen_rl.eval.unseen import evaluate_model_on_split
 from qwen_rl.generator.fetch import fetch_all
+from qwen_rl.generator.open_sources import KINDS, fetch_open_sources, sources_markdown
 from qwen_rl.generator.pipeline import build_tasks_file
 from qwen_rl.rewards.judge import OpenPairwiseJudge
 from qwen_rl.rewards.local_model import LocalChatModel
@@ -20,6 +22,7 @@ from qwen_rl.rewards.scorer import audit_tasks_scorers, audit_w1_w8_regressions
 from qwen_rl.rewards.student import SimulatedStudent
 from qwen_rl.train.doctor import run_doctor
 from qwen_rl.train.loop import RLTrainingLoop, load_tasks_jsonl
+from qwen_rl.train.pool import TaskPool
 from qwen_rl.train.memory_test import run_stage0_memory_test
 from qwen_rl.train.mlx_backend import MLXQLoRABackend, run_mlx_synthetic_smoke
 from qwen_rl.train.numpy_backend import TinyNumPyLoRABackend
@@ -41,11 +44,23 @@ def main(argv: list[str] | None = None) -> int:
     p_fetch.add_argument("--manifest", default="configs/sources_manifest.yaml")
     p_fetch.add_argument("--out", default="sources")
     p_fetch.add_argument("--skip-arxiv", action="store_true")
+    p_fetch.add_argument("--only", default="", help=f"Comma-separated: manifest, {', '.join(KINDS)}. Default: all")
+
+    p_list = sub.add_parser("list-sources", help="Write SOURCES.md: every link of configs/sources by subject")
+    p_list.add_argument("--out", default="SOURCES.md")
+
+    p_show = sub.add_parser("show-tasks", help="Print a few tasks of a task file, to read them")
+    p_show.add_argument("--tasks", required=True)
+    p_show.add_argument("--job", default=None)
+    p_show.add_argument("--subject", default=None)
+    p_show.add_argument("--split", default=None)
+    p_show.add_argument("--count", type=int, default=5)
+    p_show.add_argument("--seed", type=int, default=0)
 
     p_build = sub.add_parser("build-tasks", help="Clean GREEN sources and generate verified RL tasks JSONL")
-    p_build.add_argument("--sources-dir", required=True)
+    p_build.add_argument("--sources-dir", required=True, nargs="+")
     p_build.add_argument("--out", default="tasks/pilot_open_v1.jsonl")
-    p_build.add_argument("--target-count", type=int, default=2000)
+    p_build.add_argument("--target-count", type=int, default=300_000, help="The report says how many were made and what ran out")
     p_build.add_argument("--seed", type=int, default=42)
     p_build.add_argument("--heldout-subject", default="biology")
     p_build.add_argument("--heldout-learner", default="class_8")
@@ -67,6 +82,7 @@ def main(argv: list[str] | None = None) -> int:
     p_audit = sub.add_parser("audit-scorers", help="Verify golden answers pass and cheating answers fail (Section 13.5)")
     p_audit.add_argument("--tasks", required=True)
     p_audit.add_argument("--output", default=None)
+    p_audit.add_argument("--sample", type=int, default=None, help="Audit this many tasks, spread over all jobs and subjects")
 
     p_smk = sub.add_parser("smoke-mlx", help="15-second real MLX synthetic MoE+ngram+LoRA autograd verification")
     p_smk.add_argument("--output", default=None)
@@ -127,7 +143,27 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "fetch-sources":
-        _print_json(fetch_all(args.manifest, args.out, skip_arxiv=args.skip_arxiv))
+        only = [x.strip() for x in args.only.split(",") if x.strip()]
+        if unknown := set(only) - {"manifest", *KINDS}:
+            raise SystemExit(f"unknown source kind: {', '.join(sorted(unknown))}")
+        out: dict = {}
+        if kinds := [k for k in KINDS if not only or k in only]:
+            out["open_sources"] = fetch_open_sources(args.out, only=kinds, say=lambda s: print(s, file=sys.stderr, flush=True))
+        if not only or "manifest" in only:
+            out["manifest"] = fetch_all(args.manifest, args.out, skip_arxiv=args.skip_arxiv)
+        _print_json(out)
+        return 0
+
+    if args.cmd == "list-sources":
+        Path(args.out).write_text(sources_markdown(), encoding="utf-8")
+        print(args.out)
+        return 0
+
+    if args.cmd == "show-tasks":
+        pool = TaskPool.open(args.tasks, split=args.split)
+        rows = [r for r in pool.rows if (not args.job or r["job"] == args.job) and (not args.subject or r["subject"] == args.subject)]
+        for t in pool.only(rows).spread(args.count, seed=args.seed):
+            print(f"{'=' * 90}\n{t['id']} | {t['area']} | {t['job']} | {t['subject']} | {t['split']} | {t['source']['title']} ({t['source']['licence']})\n\n{t['prompt']}\n\nHidden: {json.dumps(t['hidden'], ensure_ascii=False)[:600]}")
         return 0
 
     if args.cmd == "build-tasks":
@@ -142,6 +178,7 @@ def main(argv: list[str] | None = None) -> int:
             run_code_sandbox=not args.no_sandbox_code,
             probe_mode=args.probe,
             probe_per_area=args.probe_per_area,
+            progress=lambda s: print(s, file=sys.stderr, flush=True),
         )
         _print_json(rep)
         return 0
@@ -163,7 +200,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     if args.cmd == "audit-scorers":
-        tasks = load_tasks_jsonl(args.tasks, split=None)
+        tasks = TaskPool.open(args.tasks, split=None).spread(args.sample) if args.sample else load_tasks_jsonl(args.tasks, split=None)
         rep = audit_tasks_scorers(tasks)
         w_rep = audit_w1_w8_regressions()
         rep["w1_w8_regressions"] = w_rep
@@ -212,13 +249,14 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.cmd == "train":
         cfg = load_train_config(args.config)
-        train_tasks = load_tasks_jsonl(
-            cfg.data.tasks_path,
-            allowed_families=cfg.data.allowed_families,
-            split="train",
-            pass_rate_band=cfg.data.pass_rate_band,
-        )
-        val_tasks = load_tasks_jsonl(cfg.data.tasks_path, allowed_families=cfg.data.allowed_families, split="val")
+        if cfg.data.pass_rate_band is None:
+            train_tasks = TaskPool.open(cfg.data.tasks_path, allowed_families=cfg.data.allowed_families)
+            val_rows = TaskPool.open(cfg.data.tasks_path, split="val", allowed_families=cfg.data.allowed_families)
+            # Enough for the 40 validation answers after the ones this machine cannot score are left out.
+            val_tasks = val_rows.spread(1200, seed=cfg.seed)
+        else:
+            train_tasks = load_tasks_jsonl(cfg.data.tasks_path, allowed_families=cfg.data.allowed_families, split="train", pass_rate_band=cfg.data.pass_rate_band)
+            val_tasks = load_tasks_jsonl(cfg.data.tasks_path, allowed_families=cfg.data.allowed_families, split="val")
         backend = MLXQLoRABackend(cfg) if args.backend == "mlx" else TinyNumPyLoRABackend(cfg)
         judge = student = None
         baselines: dict[str, str] = {}

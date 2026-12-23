@@ -150,53 +150,7 @@ def generate_computed_widget_tasks(learners: list[LearnerProfile], rng: random.R
     return [_widget(rng, rng.choice(learners), jobs[i % 4]) for i in range(limit)]
 
 
-# ── arithmetic with several steps ───────────────────────────────────────────
-
-def _calculations(rng: random.Random) -> dict[str, tuple[str, dict[str, float], float, str]]:
-    a, b, c, d = (rng.randint(2, 19) for _ in range(4))
-    xs = [rng.randint(1, 30) for _ in range(rng.randint(5, 7))]
-    mean = sum(xs) / len(xs)
-    p0, up, down = rng.randint(20, 900), rng.randint(5, 60), rng.randint(5, 60)
-    L, H, D, T = rng.choice([24, 28, 32, 40, 48]), rng.choice([2, 4, 8, 16]), rng.choice([64, 96, 128]), rng.choice([1024, 2048, 4096, 8192])
-    prev, sens, fp = rng.randint(1, 20), rng.randint(70, 99), rng.randint(1, 15)
-    tp, fps = prev * sens, (100 - prev) * fp
-    n, k = rng.randint(6, 12), rng.randint(2, 4)
-    v, u = [rng.randint(-6, 9) for _ in range(3)], [rng.randint(-6, 9) for _ in range(3)]
-    M = [[rng.randint(-5, 9) for _ in range(2)] for _ in range(2)]
-    speed1, speed2, dist = rng.randint(30, 60), rng.randint(61, 110), rng.randint(60, 400)
-    return {
-        "percent_chain": (f"A value of {p0} rises by {up}% and then falls by {down}%. Give the final value and the overall percent change (negative for a fall).",
-                          {"final": p0 * (1 + up / 100) * (1 - down / 100), "change_percent": ((1 + up / 100) * (1 - down / 100) - 1) * 100}, 0.01, "arithmetic_school_maths"),
-        "spread": (f"For the numbers {xs}, give the mean and the population variance.", {"mean": mean, "variance": sum((x - mean) ** 2 for x in xs) / len(xs)}, 0.01, "probability_statistics"),
-        "cache_size": (f"A decoder has {L} layers. Each layer stores one key and one value vector per token for {H} heads of size {D}, at 2 bytes per number. "
-                       f"Give the total size in MiB (1 MiB = 1048576 bytes) for {T} tokens.", {"mib": 2 * L * H * D * T * 2 / 1048576}, 0.01, "machine_learning_ai"),
-        "base_rate": (f"{prev}% of a group has a condition. A test finds {sens}% of those who have it, and also flags {fp}% of those who do not. "
-                      "Of the people flagged, what percent have the condition?", {"percent": 100 * tp / (tp + fps)}, 0.05, "probability_statistics"),
-        "choose": (f"From {n} different items, {k} are picked. Give the number of possible groups (order ignored) and the number of ordered picks.",
-                   {"groups": math.comb(n, k), "ordered": math.perm(n, k)}, 0.01, "proof_discrete_maths"),
-        "dot_product": (f"For u = {u} and v = {v}, give the dot product and the squared length of u - v.",
-                        {"dot": sum(x * y for x, y in zip(u, v)), "distance_squared": sum((x - y) ** 2 for x, y in zip(u, v))}, 0.01, "linear_algebra"),
-        "matrix": (f"For the matrix {M} (rows listed) and the column vector [{a}, {b}], give both entries of the product and the determinant of the matrix.",
-                   {"first": M[0][0] * a + M[0][1] * b, "second": M[1][0] * a + M[1][1] * b, "det": M[0][0] * M[1][1] - M[0][1] * M[1][0]}, 0.01, "linear_algebra"),
-        "average_speed": (f"A trip of {dist} km is driven at {speed1} km/h, and the same {dist} km back at {speed2} km/h. Give the total time in hours and the average speed for the whole trip in km/h.",
-                          {"hours": dist / speed1 + dist / speed2, "km_per_hour": 2 * dist / (dist / speed1 + dist / speed2)}, 0.01, "physics"),
-        "slope": (f"For f(x) = {a}x^3 - {b}x^2 + {c}x, give the derivative at x = 2 and the integral of f from 0 to 2.",
-                  {"derivative": 12 * a - 4 * b + c, "integral": 4 * a - 8 * b / 3 + 2 * c}, 0.01, "calculus_analysis"),
-        "unit_price": (f"{a} pens and {b} books cost {a * c + b * d}. {a + 1} pens and {b} books cost {(a + 1) * c + b * d}. Give the price of one pen and of one book.",
-                       {"pen": c, "book": d}, 0.01, "arithmetic_school_maths"),
-    }
-
-
-def _calculate(rng: random.Random, learner: LearnerProfile) -> dict[str, Any]:
-    kinds = _calculations(rng)
-    name = rng.choice(sorted(kinds))
-    text, want, tol, subject = kinds[name]
-    shape = ", ".join(f'"{k}": <number>' for k in want)
-    prompt = f"{text}\n\nWork it out step by step first. Round to 4 decimals if needed.\n\nReturn JSON only: {{{shape}}}"
-    return _task("core_skills", "calculate", "studio_core_joined", f"calc:{name}", prompt, {"expected": want, "tol": tol}, subject=subject, learner=learner)
-
-
-# ── a derivation with one wrong line ────────────────────────────────────────
+# ── derivations with one wrong line ─────────────────────────────────────────
 
 def _chains(rng: random.Random) -> dict[str, tuple[list[str], list[tuple[str, str]]]]:
     a, b, c, d = rng.randint(2, 9), rng.randint(1, 9), rng.randint(2, 9), rng.randint(1, 9)
@@ -280,42 +234,7 @@ def _changed(old: str, new: str, names: list[str], points: list[dict[str, float]
         return False
 
 
-# ── a worked problem on the whiteboard ──────────────────────────────────────
-
-def _board(rng: random.Random, learner: LearnerProfile) -> dict[str, Any]:
-    a, c, x = rng.randint(4, 9), rng.randint(2, 3), rng.choice([v for v in range(-8, 13) if v])
-    b = rng.randint(1, 20)
-    r1, r2 = rng.sample([v for v in range(-7, 9) if v], 2)
-    v0, m, n = rng.choice([20, 30, 40, 50]), rng.randint(2, 9), rng.randint(3, 9)
-    xs = [rng.randint(2, 20) for _ in range(4)]
-    xs.append(5 * rng.randint(6, 9) - sum(xs) % 5 - (sum(xs) - sum(xs) % 5) % 5)
-    mean = sum(xs) / 5
-    kinds = {
-        "linear_equation": (f"Solve {a}x + {b} = {c}x + {(a - c) * x + b}.", [a - c, (a - c) * x, x], "arithmetic_school_maths"),
-        "quadratic": (f"Find both solutions of x^2 + ({-(r1 + r2)})x + ({r1 * r2}) = 0.", [r1, r2, (r1 - r2) ** 2], "arithmetic_school_maths"),
-        "stopping": (f"A car moves at {v0} m/s and slows down by {m} m/s every second. When does it stop, and how far has it gone?", [v0 / m, v0 * v0 / (2 * m)], "physics"),
-        "variance": (f"Find the mean and the population variance of {xs}.", [mean, sum((v - mean) ** 2 for v in xs) / 5], "probability_statistics"),
-        "matrix_vector": (f"Multiply the matrix with rows [{a}, {b}] and [{c}, {n}] by the column [{m}, {n}].", [a * m, b * n, a * m + b * n, c * m + n * n], "linear_algebra"),
-        "compound": (f"An amount of {v0 * 10} grows by {m}% a year for 3 years. What is it after each year?", [v0 * 10 * (1 + m / 100) ** i for i in (1, 2, 3)], "economics_finance"),
-    }
-    name = rng.choice(sorted(kinds))
-    question, must, subject = kinds[name]
-    note = " The number under the square root must be on the board." if name == "quadratic" else ""
-    prompt = ("You are a tutor at a whiteboard. Work this problem out on the board, one step per beat, with every intermediate result written down.\n\n"
-              f"Problem: {question}{note} Write decimals with two places.\n\n"
-              'Answer with a FlowBoard script as JSON only: {"title": "...", "beats": [{"say": "...", "draw": [...]}]}\n'
-              "- 3 to 9 beats, each with 1 to 3 draw items.\n"
-              "- `say` is spoken aloud: at most 35 words, no symbols.\n"
-              '- Draw items: {"write": "<at most 60 characters>", "id": "a1", "at": "top-left"} or {"formula": "<one line of TeX>", "id": "a2", "at": "below:a1"}. '
-              "`at` is top-left, top-center, center, bottom, below:<id> or right-of:<id>. Mark an item with {\"circle\": \"a1\"}, {\"box\": \"a1\"} or {\"underline\": \"a1\"}.\n"
-              '- Before the board gets crowded, put "board": "new" on a beat.\n\n'
-              f"## Learner\n{learner.prompt_block()}")
-    return _task("teaching_chat", "board_worked", "whiteboard", f"board:{name}", prompt,
-                 {"must_write": sorted({_r(round(v, 4)) for v in must}), "tol": 0.011}, subject=subject, learner=learner,
-                 feedback=["whiteboard_lint_error", "wrong_calculation", "unsayable_narration_symbols"])
-
-
-# ── a dot that must end in the right place ──────────────────────────────────
+# ── a moving dot on a curve ─────────────────────────────────────────────────
 
 def _manim(rng: random.Random, learner: LearnerProfile) -> dict[str, Any]:
     a, b, c = rng.choice([-2, -1, 1, 2]), rng.randint(-3, 3), rng.randint(-2, 3)
@@ -349,20 +268,20 @@ def _many(make: Callable[..., dict[str, Any] | None], learners: list[LearnerProf
     return out
 
 
-def generate_calculation_tasks(learners: list[LearnerProfile], rng: random.Random, *, limit: int) -> list[dict[str, Any]]:
-    return _many(_calculate, learners, rng, limit)
-
-
 def generate_wrong_line_tasks(learners: list[LearnerProfile], rng: random.Random, *, limit: int) -> list[dict[str, Any]]:
     return _many(_wrong_line, learners, rng, limit)
 
 
-def generate_board_problem_tasks(learners: list[LearnerProfile], rng: random.Random, *, limit: int) -> list[dict[str, Any]]:
-    return _many(_board, learners, rng, limit)
-
-
 def generate_manim_dot_tasks(learners: list[LearnerProfile], rng: random.Random, *, limit: int) -> list[dict[str, Any]]:
     return _many(_manim, learners, rng, limit)
+
+
+_NO = random.Random(0)
+COMPUTED_GROUPS: tuple[str, ...] = (
+    *(f"fn:{base}+{rule}" for base, (_, f, js) in _bases(_NO).items() for rule in _rules(_NO, f, js)),
+    *(f"chain:{name}" for name in _chains(_NO)),
+    *(f"manim:{name}" for name in ("parabola", "cubic", "line", "exponential", "sine")),
+)
 
 
 # ── from the books: exact quoting, and HTML marking ─────────────────────────

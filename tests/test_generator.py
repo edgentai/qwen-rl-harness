@@ -19,7 +19,7 @@ from qwen_rl.generator.clean import (
 )
 from qwen_rl.generator.fetch import strip_gutenberg
 from qwen_rl.generator.learners import all_learner_ids
-from qwen_rl.generator.pipeline import build_tasks_file, build_tasks_from_passages, find_leaks
+from qwen_rl.generator.pipeline import build_tasks_file, find_leaks
 from qwen_rl.train.loop import load_tasks_jsonl
 from qwen_rl.generator.splits import assign_split
 from qwen_rl.rewards.scorer import audit_tasks_scorers

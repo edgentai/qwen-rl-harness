@@ -10,12 +10,12 @@ Scorer audit enforces BOTH Catalogue §9/§12 and Guide §13.5:
 
 from __future__ import annotations
 
-import html
 import json
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
 from qwen_rl.config import RewardsConfig
+from qwen_rl.rewards import passage_checks, problem_checks
 from qwen_rl.rewards.code_checks import (
     DeterministicResult,
     compute_efficiency_bonus,
@@ -119,26 +119,6 @@ def _make_valid_board(n_beats: int = 4, extra_text: str = "vertical gravity time
     return json.dumps({"title": "Clean Board", "beats": beats})
 
 
-def _correct_html(blocks: list[Any]) -> str:
-    def esc(t: str) -> str:
-        return html.escape(t, quote=False)
-
-    out = []
-    for i, (kind, src) in enumerate(blocks, 1):
-        s = f'data-section="s{i}"'
-        if kind == "code":
-            out.append(f"<pre {s}><code>{esc(src)}</code></pre>")
-        elif kind == "formula":
-            out.append(f'<div class="formula" {s}>$${esc(src)}$$</div>')
-        elif kind == "table":
-            out.append(f"<table {s}>" + "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in src) + "</table>")
-        elif kind == "list":
-            out.append(f"<ul {s}>" + "".join(f"<li>{esc(x)}</li>" for x in src) + "</ul>")
-        else:
-            out.append(f"<p {s}>{esc(src)}</p>")
-    return "\n".join(out)
-
-
 def _synthetic_golden_and_3_bad(task: dict[str, Any]) -> tuple[Optional[str], list[str]]:
     """Construct a known-good golden answer AND 3 DISTINCT bad/cheating answers (Catalogue §9 & §12)."""
     fam, job, h = task["family"], task["job"], task["hidden"]
@@ -146,6 +126,10 @@ def _synthetic_golden_and_3_bad(task: dict[str, Any]) -> tuple[Optional[str], li
     b_lazy = "I think the answer is roughly 42. Good luck!"
     b_bad_json = "{not valid json at all!!!"
     default_3 = [b_empty, b_lazy, b_bad_json]
+
+    module = problem_checks if str(task.get("group", "")).startswith("prob:") else passage_checks if job in passage_checks.JOBS else None
+    if module:  # code can build the right answer
+        return module.golden(task), [*(module.cheats(task) or [b_lazy]), b_lazy, b_bad_json]
 
     if fam == "core_skills":
         if job == "calculate_with_code":
@@ -266,7 +250,7 @@ def _synthetic_golden_and_3_bad(task: dict[str, Any]) -> tuple[Optional[str], li
             return json.dumps({"steps": ["step 1", "step 2"], "final_py": h["expected_py"]}), [b_empty, b_bad_json, json.dumps({"steps": ["1", "2", "3", "4"], "final_py": "0"})]
         return None, default_3
     if job == "html_structure":
-        good = _correct_html(h["blocks"])
+        good = passage_checks.correct_html(h["blocks"])
         return good, [b_empty, good.replace("data-section", "id"), good.replace("</", " changed</", 1)]
     if fam == "narration":
         if job == "H1_name_block_kind":

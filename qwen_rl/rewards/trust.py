@@ -17,12 +17,21 @@ EXACT_JOBS = frozenset({
     # numbers made by code (generator/jobs/computed.py)
     "calculate", "calculate_with_code", "find_wrong_line", "widget_function", "widget_fix_function",
     "widget_live", "widget_write_test", "board_worked", "manim_dot",
+    # one problem rule in many forms (generator/jobs/from_problems.py)
+    "what_if", "solve_backwards", "mark_student_work", "board_mark_step", "board_repair", "board_point", "board_graph", "board_continue",
+    "widget_two_inputs", "widget_stepper", "widget_compare", "speak_line", "manim_bars",
+    # one passage of an open book in many forms (generator/jobs/from_passages.py)
+    "pick_heading", "next_paragraph", "place_sentence", "order_paragraphs", "html_repair", "board_timeline",
 })
 
 # What each executed check needs on this machine. A missing tool is an error, never a pass or a fail.
 REQUIRED_TOOLS = {
     "widget_live": "browser", "widget_write_test": "browser", "widget_build": "browser",
-    "board_worked": "board", "whiteboard": "board", "manim_dot": "manim",
+    "widget_two_inputs": "browser", "widget_stepper": "browser", "widget_compare": "browser",
+    "board_worked": "board", "whiteboard": "board", "board_mark_step": "board", "board_repair": "board", "board_graph": "board",
+    "board_continue": "board", "board_timeline": "board",
+    **dict.fromkeys(("board_explain", "board_flow", "board_compare", "board_term", "board_formula", "board_argument", "board_example", "board_still_stuck"), "board"),
+     "manim_dot": "manim", "manim_bars": "manim",
 }
 
 

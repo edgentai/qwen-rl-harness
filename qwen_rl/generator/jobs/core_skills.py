@@ -9,6 +9,7 @@
 from __future__ import annotations
 
 import ast
+import functools
 import math
 import operator
 import random
@@ -226,6 +227,16 @@ def _make_abstain_task(passage: Passage, learner: LearnerProfile, rng: random.Ra
     }
 
 
+@functools.lru_cache(maxsize=None)
+def _steady_output(code: str) -> str:
+    """What the program prints, or "" if it fails, prints too much or prints something else the second time."""
+    first = run_python(code, timeout=8)
+    out = (first.get("stdout") or "").strip()
+    if first["status"] != "ok" or not out or len(out) > 800 or re.search(r"0x[0-9a-f]{6}|Traceback|Error", out):
+        return ""
+    return out if (run_python(code, timeout=8).get("stdout") or "").strip() == out else ""
+
+
 def generate_core_skill_tasks(
     passages: list[Passage],
     learners: list[LearnerProfile],
@@ -340,14 +351,8 @@ def generate_core_skill_tasks(
                 if not stripped or stripped in seen_code:
                     continue
                 seen_code.add(stripped)
-                r1 = run_python(stripped, timeout=8)
-                out1 = (r1.get("stdout") or "").strip()
-                if r1["status"] != "ok" or not out1 or len(out1) > 800:
-                    continue
-                if re.search(r"0x[0-9a-f]{6}|Traceback|Error", out1):
-                    continue
-                r2 = run_python(stripped, timeout=8)
-                if (r2.get("stdout") or "").strip() != out1:
+                out1 = _steady_output(stripped)
+                if not out1:
                     continue
                 learner = rng.choice(learners)
                 prompt = (

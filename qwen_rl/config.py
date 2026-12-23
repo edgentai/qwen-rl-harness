@@ -95,7 +95,8 @@ class DataConfig:
     allowed_families: list[str] = field(default_factory=lambda: [
         "explanation", "narration", "widget", "film_plan", "film_code", "teaching_chat", "core_skills", "rewrite", "surgical_edit", "analysis_plan", "derivation", "toc", "chapter_check"
     ])
-    pass_rate_band: tuple[float, float] = (0.2, 0.8)
+    # None: train on the whole file, choosing jobs by their running pass rate (train/pool.py). No baseline sweep is needed.
+    pass_rate_band: Optional[tuple[float, float]] = (0.2, 0.8)
 
 
 @dataclass
@@ -160,7 +161,7 @@ def _merge(dc_cls, data: Optional[dict[str, Any]]):
     if unknown:
         raise ValueError(f"unknown settings for {dc_cls.__name__}: {sorted(unknown)}")
     filtered = dict(data)
-    if dc_cls is DataConfig and "pass_rate_band" in filtered:
+    if dc_cls is DataConfig and filtered.get("pass_rate_band"):
         filtered["pass_rate_band"] = tuple(filtered["pass_rate_band"])
     return dc_cls(**filtered)
 

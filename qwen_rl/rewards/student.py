@@ -12,7 +12,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass
-from typing import Any, Callable, Optional
+from typing import Callable, Optional
 
 from qwen_rl.provenance import validate_open_model_id
 
@@ -37,7 +37,15 @@ def _normalize(s: str) -> str:
     return " ".join(re.sub(r"[^a-z0-9.\-+]+", " ", (s or "").lower()).split())
 
 
+_NUMBER = re.compile(r"-?\d[\d,]*(?:\.\d+)?")
+
+
 def answer_matches(reply: str, expected: str) -> bool:
+    """A number must be the last number of the reply, up to 1%; words must appear in it."""
+    if _NUMBER.fullmatch(expected.strip()):
+        said = _NUMBER.findall((reply or "").replace("\u2212", "-"))
+        want = float(expected.replace(",", ""))
+        return bool(said) and abs(float(said[-1].replace(",", "")) - want) <= max(0.01 * abs(want), 1e-9)
     e = _normalize(expected)
     r = _normalize(reply)
     if not e or not r:

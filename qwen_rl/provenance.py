@@ -62,6 +62,7 @@ class SourceProvenance:
     level: str
     passage_ref: str = ""
     changed: bool = True
+    year: str = ""          # when the text was first published, where we know it
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -75,6 +76,7 @@ class SourceProvenance:
             "level": self.level,
             "passage": self.passage_ref,
             "changed": self.changed,
+            **({"year": self.year} if self.year else {}),
         }
 
 

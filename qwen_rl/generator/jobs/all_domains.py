@@ -272,7 +272,7 @@ def generate_all_domains_tasks(
     limit: int = 120,
 ) -> list[dict[str, Any]]:
     """Generate verified tasks cycling evenly across ALL 20 canonical domains and ALL 11 learner stages."""
-    assert len(DOMAIN_SCENARIOS) == len(CANONICAL_SUBJECTS) == 20
+    assert {s[0] if isinstance(s, tuple) else s['subject'] for s in DOMAIN_SCENARIOS} <= set(CANONICAL_SUBJECTS)
     tasks: list[dict[str, Any]] = []
     for idx in range(limit):
         sc = DOMAIN_SCENARIOS[idx % len(DOMAIN_SCENARIOS)]

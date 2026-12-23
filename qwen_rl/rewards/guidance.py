@@ -58,6 +58,11 @@ FEEDBACK_TEMPLATES: dict[str, str] = {
     "sight_dependent_description": "Describe every number and structure completely for a blind learner without phrases like 'as you can see' or 'shown above'.",
     "machine_habits": "Remove empty AI openers, decorative triple lists, and 'not just X, it is Y' phrasing; write plain specific sentences.",
     "board_needed_repair": "Produce clean raw FlowBoard JSON that passes layout checks directly with zero automatic repairs.",
+    "wrong_target_on_board": "Look for the line where that value is worked out for the first time, and point there.",
+    "wrong_graph": "Calculate the value for each point before you draw it, cover the whole range, and label the axes.",
+    "wrong_spoken_number": "Say each number and each operation once, in the order they are written.",
+    "gave_the_answer_away": "A hint points to the next move. Leave the final result for the learner to find.",
+    "wrong_order": "Look for what each paragraph takes as already known: names introduced, words such as this or however, and the order of the argument.",
 }
 
 

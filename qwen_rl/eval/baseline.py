@@ -16,6 +16,7 @@ from qwen_rl.rewards.scorer import compose_reward
 from qwen_rl.rewards.scoring import generate_group
 from qwen_rl.rewards.trust import needs_judge
 from qwen_rl.train.loop import load_tasks_jsonl
+from qwen_rl.train.pool import TaskPool
 
 
 def load_baseline_answers(rollouts_path: str | Path) -> dict[str, str]:
@@ -38,9 +39,10 @@ def run_baseline_sweep(
     rollouts_per_task: int = 4,
     max_tasks: Optional[int] = None,
 ) -> dict[str, Any]:
-    tasks = [t for t in load_tasks_jsonl(tasks_path, split=None) if t["split"] in ("train", "val")]
-    if max_tasks is not None:
-        tasks = tasks[:max_tasks]
+    if max_tasks is not None:  # spread over all jobs and subjects, in either split
+        tasks = [t for split, share in (("train", 0.9), ("val", 0.1)) for t in TaskPool.open(tasks_path, split=split).spread(max(1, round(max_tasks * share)))]
+    else:
+        tasks = [t for t in load_tasks_jsonl(tasks_path, split=None) if t["split"] in ("train", "val")]
 
     backend.load(adapter_path=None)
     rollouts_out = Path(report_path).with_name(Path(report_path).stem + "_rollouts.jsonl")

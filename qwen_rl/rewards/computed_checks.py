@@ -40,11 +40,19 @@ def _bad_json() -> Verdict:
     return False, 0.0, "no JSON object", ["invalid_json"]
 
 
+def _close(got: float, want: float, h: dict[str, Any]) -> bool:
+    """Tasks from the problem rules carry `rel`: rounding is fine, but a whole number must be that whole number."""
+    if "rel" not in h:
+        return math.isclose(got, want, rel_tol=2e-4, abs_tol=h["tol"])
+    tol = h["rel"] * abs(want) or 5e-4
+    return abs(got - want) <= (min(tol, 0.4) if want == int(want) else tol)
+
+
 def check_calculate(h: dict[str, Any], data: Any) -> Verdict:
     if not isinstance(data, dict):
         return _bad_json()
     want = h["expected"]
-    ok = [k for k, v in want.items() if (g := _num(data.get(k))) is not None and math.isclose(g, v, rel_tol=2e-4, abs_tol=h["tol"])]
+    ok = [k for k, v in want.items() if (g := _num(data.get(k))) is not None and _close(g, v, h)]
     wrong = [k for k in want if k not in ok]
     return not wrong, len(ok) / len(want), f"wrong values: {wrong}" if wrong else "ok", ["wrong_calculation"] if wrong else []
 
@@ -73,7 +81,7 @@ def check_function(h: dict[str, Any], data: Any) -> Verdict:
     if res["status"] != "ok" or not m:
         return False, 0.0, f"did not run: {res['stderr'][-160:]}", ["wrong_calculation"]
     got = json.loads(m.group(1))
-    hits = sum(math.isclose(g, want, rel_tol=1e-6, abs_tol=1e-6) for g, (_, want) in zip(got, h["cases"]))
+    hits = sum(math.isclose(g, want, rel_tol=h.get("rel", 1e-6), abs_tol=1e-6) for g, (_, want) in zip(got, h["cases"]))
     ok = hits == len(h["cases"])
     return ok, hits / len(h["cases"]) * (1.0 if ok else 0.5), "ok" if ok else f"{hits}/{len(h['cases'])} inputs right", [] if ok else ["wrong_calculation"]
 
@@ -142,7 +150,7 @@ def check_board_worked(h: dict[str, Any], data: Any) -> Verdict:
         return False, 0.2, "; ".join(lint["problems"][:3]), ["whiteboard_lint_error", "board_needed_repair"]
     written = [str(d.get("write") or d.get("formula") or "") for b in beats for d in (b.get("draw") or []) if isinstance(d, dict)]
     nums = [n for t in written for n in _numbers(t)]
-    missing = [v for v in h["must_write"] if not any(math.isclose(n, v, abs_tol=h["tol"]) for n in nums)]
+    missing = [v for v in h["must_write"] if not any(_close(n, v, h) if "rel" in h else math.isclose(n, v, abs_tol=h["tol"]) for n in nums)]
     # A row of numbers is not a worked solution: every written line may carry only a few.
     if any(len(_numbers(t)) > 8 for t in written):
         return False, 0.2, "one board line lists too many numbers", ["wrong_calculation"]
@@ -171,7 +179,9 @@ class Beat(Scene):
         exec(BEAT, ns)
         ax, dot = ns.get("axes"), ns.get("dot")
         at = [float(v) for v in ax.p2c(dot.get_center())[:2]] if ax is not None and dot is not None else None
-        self.report = dict(at=at, moved=max(MOVED or [0.0]), shown=dot in self.get_mobject_family_members() if dot is not None else False)
+        bars = list(ns.get("bars") or []) if not isinstance(ns.get("bars"), (int, float)) else []
+        family = self.get_mobject_family_members()
+        self.report = dict(bars=[[float(b.get_center()[0]), float(b.get_bottom()[1]), float(b.height)] for b in bars], bars_shown=bool(bars) and all(b in family for b in bars), at=at, moved=max(MOVED or [0.0]), shown=dot in self.get_mobject_family_members() if dot is not None else False)
 s = Beat(); s.render()
 print("{mark}" + json.dumps(s.report))
 '''
@@ -186,7 +196,7 @@ def manim_available() -> bool:
     return run_python("import manim", timeout=90, python_bin=manim_python())["status"] == "ok"
 
 
-def check_manim_dot(h: dict[str, Any], text: str) -> Verdict:
+def _run_beat(text: str) -> dict[str, Any] | Verdict:
     beat = re.sub(r"^```\w*\n|\n```\s*$", "", (text or "").strip())
     if "self.play" not in beat:
         return False, 0.0, "no self.play call", ["static_beat"]
@@ -197,12 +207,33 @@ def check_manim_dot(h: dict[str, Any], text: str) -> Verdict:
     m = re.search(re.escape(mark) + r"(\{.*\})", res["stdout"])
     if not m:
         return False, 0.0, "the beat did not run: " + res["stderr"][-200:], ["invalid_manim_code"]
-    got = json.loads(m.group(1))
+    return json.loads(m.group(1))
+
+
+def check_manim_bars(h: dict[str, Any], text: str) -> Verdict:
+    got = _run_beat(text)
+    if isinstance(got, tuple):
+        return got
+    bars, want = got["bars"], h["values"]
+    if len(bars) != len(want) or not got["bars_shown"]:
+        return False, 0.2, f"`bars` has {len(bars)} bars on the screen, {len(want)} wanted", ["invalid_manim_code"]
+    tall, top = max(b[2] for b in bars), max(want)
+    if not 1.9 <= tall <= 5.1 or any(abs(b[2] / tall - v / top) > 0.02 for b, v in zip(bars, want)):
+        return False, 0.4, "the heights are not in the ratio of the values", ["wrong_graph"]
+    if max(b[1] for b in bars) - min(b[1] for b in bars) > 0.03 or any(a[0] >= b[0] for a, b in zip(bars, bars[1:])):
+        return False, 0.4, "the bars do not stand on one line from left to right", ["wrong_graph"]
+    return True, 1.0, "ok", []
+
+
+def check_manim_dot(h: dict[str, Any], text: str) -> Verdict:
+    got = _run_beat(text)
+    if isinstance(got, tuple):
+        return got
     if not got["at"] or not got["shown"]:
         return False, 0.2, "`axes` or `dot` is missing from the scene", ["invalid_manim_code"]
     if got["moved"] < 0.2:
         return False, 0.2, "nothing moves", ["static_beat"]
-    ok = all(math.isclose(a, b, abs_tol=0.05) for a, b in zip(got["at"], h["end"]))
+    ok = all(abs(a - b) <= t for a, b, t in zip(got["at"], h["end"], h.get("tol", [0.05, 0.05])))
     return ok, 1.0 if ok else 0.4, "ok" if ok else f"dot ends at {got['at']}, should be {h['end']}", [] if ok else ["wrong_calculation"]
 
 

@@ -1,0 +1,2125 @@
+# Open sources: 2013 links in 26 subjects
+
+Made from `configs/sources/*.tsv` by `python -m qwen_rl.cli list-sources`. Download all of them with `fetch-sources`.
+The older pinned books and arXiv papers are in `configs/sources_manifest.yaml`.
+
+Only public domain, CC0, CC BY, MIT, BSD and Apache texts are used. Repositories are pinned to a commit from before
+30 November 2022 and articles were published before the end of 2022, so none of it was written by a chat model.
+
+- [agriculture food](#agriculture-food): 88
+- [arithmetic school maths](#arithmetic-school-maths): 85
+- [art music design](#art-music-design): 54
+- [astronomy space](#astronomy-space): 54
+- [biology](#biology): 281
+- [business accounting](#business-accounting): 26
+- [calculus analysis](#calculus-analysis): 21
+- [chemistry](#chemistry): 78
+- [earth environment](#earth-environment): 139
+- [economics finance](#economics-finance): 36
+- [engineering physical](#engineering-physical): 40
+- [geography places](#geography-places): 55
+- [history politics](#history-politics): 19
+- [language literature writing](#language-literature-writing): 51
+- [law ethics](#law-ethics): 35
+- [linear algebra](#linear-algebra): 10
+- [machine learning ai](#machine-learning-ai): 31
+- [medicine health](#medicine-health): 271
+- [philosophy reasoning](#philosophy-reasoning): 21
+- [physics](#physics): 75
+- [practical skills](#practical-skills): 65
+- [probability statistics](#probability-statistics): 56
+- [programming algorithms](#programming-algorithms): 24
+- [proof discrete maths](#proof-discrete-maths): 18
+- [psychology social science](#psychology-social-science): 357
+- [systems engineering](#systems-engineering): 23
+
+## agriculture food
+
+- [The Boston cooking-school cook book](https://www.gutenberg.org/ebooks/65061), Farmer, Fannie Merritt. Public domain, 1896
+- [Hints on Dairying](https://www.gutenberg.org/ebooks/44477), Curtis, T. D. (Thomas Day). Public domain, 1881
+- [The Story of the Soil; from the Basis of Absolute Science and Real Life](https://www.gutenberg.org/ebooks/4527), Hopkins, Cyril G. (Cyril George). Public domain, 1910
+- [The First Book of Farming](https://www.gutenberg.org/ebooks/16900), Goodrich, C. L. (Charles Landon). Public domain, 1905
+- [Crops and Methods for Soil Improvement](https://www.gutenberg.org/ebooks/23682), Agee, Alva. Public domain, 1912
+- [Lessons on Soil](https://www.gutenberg.org/ebooks/21022), Russell, Edward J. (Edward John). Public domain, 1911
+- [Dry-Farming ](https://www.gutenberg.org/ebooks/4924), Widtsoe, John Andreas. Public domain, 1911
+- [Soils, their formation, properties, composition, and relations to climate and plant growth in the humid and ar](https://www.gutenberg.org/ebooks/73975), Hilgard, Eugene W. (Eugene Woldemar). Public domain, 1906
+- [Nitrogen Bacteria and Legumes](https://www.gutenberg.org/ebooks/56472), Hopkins, Cyril G. (Cyril George). Public domain, 1910
+- [Fungal Biodiversity and Their Role in Soil Health](https://europepmc.org/article/PMC/PMC5932366), Frąc M, Hannula SE, Bełka M et al.. CC BY, 2018
+- [Soil Fertility Clock-Crop Rotation as a Paradigm in Nitrogen Fertilizer Productivity Control](https://europepmc.org/article/PMC/PMC9656335), Grzebisz W, Diatta J, Barłóg P et al.. CC BY, 2022
+- [Drought Stress Impacts on Plants and Different Approaches to Alleviate Its Adverse Effects](https://europepmc.org/article/PMC/PMC7911879), Seleiman MF, Al-Suhaibani N, Ali N et al.. CC BY, 2021
+- [Symbiotic Nitrogen Fixation and the Challenges to Its Extension to Nonlegumes](https://europepmc.org/article/PMC/PMC4907175), Mus F, Crook MB, Garcia K et al.. CC BY, 2016
+- [Land-use intensity and the effects of organic farming on biodiversity: a hierarchical meta-analysis](https://europepmc.org/article/PMC/PMC4299503), Tuck SL, Winqvist C, Mota F et al.. CC BY, 2014
+- [Southern rice black-streaked dwarf virus: a white-backed planthopper-transmitted fijivirus threatening rice production in Asia](https://europepmc.org/article/PMC/PMC3766826), Zhou G, Xu D, Xu D et al.. CC BY, 2013
+- [Plant-Derived Pesticides as an Alternative to Pest Management and Sustainable Agricultural Production: Prospects, Applications and Challenges](https://europepmc.org/article/PMC/PMC8400533), Souto AL, Sylvestre M, Tölke ED et al.. CC BY, 2021
+- [Biofertilizers function as key player in sustainable agriculture by improving soil fertility, plant tolerance and crop productivity](https://europepmc.org/article/PMC/PMC4022417), Bhardwaj D, Ansari MW, Sahoo RK et al.. CC BY, 2014
+- [A review on effective soil health bio-indicators for ecosystem restoration and sustainability](https://europepmc.org/article/PMC/PMC9428492), Bhaduri D, Sihi D, Bhowmik A et al.. CC BY, 2022
+- [Livestock production: recent trends, future prospects](https://europepmc.org/article/PMC/PMC2935116), Thornton PK. CC BY, 2010
+- [Teleost microbiomes: the state of the art in their characterization, manipulation and importance in aquaculture and fisheries](https://europepmc.org/article/PMC/PMC4040438), Llewellyn MS, Boutin S, Hoseinifar SH et al.. CC BY, 2014
+- [Impact of heat stress on health and performance of dairy animals: A review](https://europepmc.org/article/PMC/PMC4823286), Das R, Sailo L, Verma N et al.. CC BY, 2016
+- [The 2020 Five Domains Model: Including Human-Animal Interactions in Assessments of Animal Welfare](https://europepmc.org/article/PMC/PMC7602120), Mellor DJ, Beausoleil NJ, Littlewood KE et al.. CC BY, 2020
+- [Impact of Heat Stress on Poultry Production](https://europepmc.org/article/PMC/PMC4494392), Lara LJ, Rostagno MH. CC BY, 2013
+- [Antimicrobial uses for livestock production in developing countries](https://europepmc.org/article/PMC/PMC7896880), Hosain MZ, Kabir SML, Kamal MM. CC BY, 2021
+- [The International Scientific Association for Probiotics and Prebiotics (ISAPP) consensus statement on fermented foods](https://europepmc.org/article/PMC/PMC7925329), Marco ML, Sanders ME, Gänzle M et al.. CC BY, 2021
+- [Reducing Postharvest Losses during Storage of Grain Crops to Strengthen Food Security in Developing Countries](https://europepmc.org/article/PMC/PMC5296677), Kumar D, Kalita P. CC BY, 2017
+- [Food waste within food supply chains: quantification and potential for change to 2050](https://europepmc.org/article/PMC/PMC2935112), Parfitt J, Barthel M, Macnaughton S. CC BY, 2010
+- [Effects of dietary fiber and its components on metabolic health](https://europepmc.org/article/PMC/PMC3257631), Lattimer JM, Haub MD. CC BY, 2010
+- [Definition of the Mediterranean Diet; a Literature Review](https://europepmc.org/article/PMC/PMC4663587), Davis C, Bryan J, Hodgson J et al.. CC BY, 2015
+- [Impact of food processing and detoxification treatments on mycotoxin contamination](https://europepmc.org/article/PMC/PMC5063913), Karlovsky P, Suman M, Berthiller F et al.. CC BY, 2016
+- [Whole Grain Intake and Glycaemic Control in Healthy Subjects: A Systematic Review and Meta-Analysis of Randomized Controlled Trials](https://europepmc.org/article/PMC/PMC5537883), Marventano S, Vetrani C, Vitale M et al.. CC BY, 2017
+- [Fermented Foods: Definitions and Characteristics, Impact on the Gut Microbiota and Effects on Gastrointestinal Health and Disease](https://europepmc.org/article/PMC/PMC6723656), Dimidi E, Cox SR, Rossi M et al.. CC BY, 2019
+- [Universal School Meals and Associations with Student Participation, Attendance, Academic Performance, Diet Quality, Food Security, and Body Mass Index: A Systematic Review](https://europepmc.org/article/PMC/PMC8000006), Cohen JFW, Hecht AA, McLoughlin GM et al.. CC BY, 2021
+- [What Is in Milk? How Nutrition Influences the Developing Brain](https://kids.frontiersin.org/articles/10.3389/frym.2017.00016), Austin T. Mudd. CC BY 4.0, 2017, for children
+- [Functional Foods: Miniature Plants that Pack a Big Punch!](https://kids.frontiersin.org/articles/10.3389/frym.2018.00052), Bianke Loedolff, Shaun Peters. CC BY 4.0, 2018, for children
+- [How Food Can Change a Baby’s Brain](https://kids.frontiersin.org/articles/10.3389/frym.2018.00053), Luba Sominsky, Sarah J. Spencer. CC BY 4.0, 2018, for children
+- [Is Tea a Superfood?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00073), Viduranga Y. Waisundara. CC BY 4.0, 2019, for children
+- [Food for Thought: What Happens to the Brain When We Eat Foods High in Fat and Sugar?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00032), Erika Calvo-Ochoa, Clorinda Arias. CC BY 4.0, 2019, for children
+- [Underground Fungi: Friends and Enemies of Rice Plants](https://kids.frontiersin.org/articles/10.3389/frym.2019.00050), Lina Bernaola, James Stiernberg, Michael J. Stout. CC BY 4.0, 2019, for children
+- [Food for Thought: The Science Behind Dietary Guidelines](https://kids.frontiersin.org/articles/10.3389/frym.2019.00057), Stephanie R. Partridge, Rebecca Raeside, Stella Ruan et al.. CC BY 4.0, 2019, for children
+- [Bacteria Have Superpowers to Recycle Soil Nutrients](https://kids.frontiersin.org/articles/10.3389/frym.2019.00116), Yunuen Tapia-Torres, Alberto Morón-Cruz. CC BY 4.0, 2019, for children
+- [The Body’s Clock: Timekeeping With Food](https://kids.frontiersin.org/articles/10.3389/frym.2019.00141), Carolina M. Greco, Kevin B. Koronowski, Paolo Sassone-Corsi. CC BY 4.0, 2019, for children
+- [A Delicious Story Made of Chocolate](https://kids.frontiersin.org/articles/10.3389/frym.2020.00033), Caren Rodriguez-Medina, Sebastian Escobar, Alejandro Caro-Quintero et al.. CC BY 4.0, 2020, for children
+- [Agrobacterium: Soil Microbe, Plant Pathogen, and Natural Genetic Engineer](https://kids.frontiersin.org/articles/10.3389/frym.2020.00064), Ryan T. Weir, Johnathan J. Dalzell. CC BY 4.0, 2020, for children
+- [Five Reasons to Eat Healthy Foods You May Not Know About](https://kids.frontiersin.org/articles/10.3389/frym.2020.00067), Stephanie R. Partridge, Rebecca Raeside, Anna Singleton et al.. CC BY 4.0, 2020, for children
+- [Nutrition and Mental Health—How the Food We Eat Can Affect Our Mood](https://kids.frontiersin.org/articles/10.3389/frym.2020.00115), Melissa Eaton, Joseph Firth, Jerome Sarris. CC BY 4.0, 2020, for children
+- [Following the Journey of Sea Turtles on Their Quest for Food](https://kids.frontiersin.org/articles/10.3389/frym.2020.00123), Aoife Taylor, Emilie Gerard, Hannah Haarmann et al.. CC BY 4.0, 2020, for children
+- [The Bottom of the Arctic’s Food Web Is of Top Importance](https://kids.frontiersin.org/articles/10.3389/frym.2020.00122), Alexander G. Hayward, Jordan Jack Grigor. CC BY 4.0, 2020, for children
+- [Double Whammy for Life in Soil? The Effects of Drought and Fertilizer Use](https://kids.frontiersin.org/articles/10.3389/frym.2020.547630), Marie Sünnemann, Julia Siebert, Nico Eisenhauer. CC BY 4.0, 2020, for children
+- [One Type of Soil Bacteria Performs Two Important Jobs to Help Us Produce Healthy Food](https://kids.frontiersin.org/articles/10.3389/frym.2020.554161), Lauren S. McKee. CC BY 4.0, 2020, for children
+- [Dirt Is Not Dead: How Land Use Affects the Living Soil](https://kids.frontiersin.org/articles/10.3389/frym.2020.549486), Jes Hines, Franciska T. de Vries. CC BY 4.0, 2020, for children
+- [Bacteria in Soil Keep Your Hamburger “Healthy”](https://kids.frontiersin.org/articles/10.3389/frym.2020.545905), Stephanie D. Jurburg. CC BY 4.0, 2020, for children
+- [Soil Ecologists as Detectives Discovering Who Eats Whom or What in the Soil](https://kids.frontiersin.org/articles/10.3389/frym.2020.544803), Amandine Erktan, Melanie M. Pollierer, Stefan Scheu. CC BY 4.0, 2020, for children
+- [Tiny Fungi in the Soil Are Like Medicine for Nature](https://kids.frontiersin.org/articles/10.3389/frym.2020.557383), Lena Neuenkamp, Nadia I. Maaroufi. CC BY 4.0, 2020, for children
+- [Soil Ecosystems Change With Time](https://kids.frontiersin.org/articles/10.3389/frym.2021.543498), Enrique Doblas-Miranda. CC BY 4.0, 2021, for children
+- [The Way Soil Organisms Look Can Help Us Understand Their Importance](https://kids.frontiersin.org/articles/10.3389/frym.2021.562430), Pierre Ganault, Léa Beaumelle, Apolline Auclerc. CC BY 4.0, 2021, for children
+- [Protein—Not Just a Food Group!](https://kids.frontiersin.org/articles/10.3389/frym.2021.581068), Stephanie Batalis, Thomas Hollis. CC BY 4.0, 2021, for children
+- [The Invisible Threat: How Microplastics Endanger Corals](https://kids.frontiersin.org/articles/10.3389/frym.2021.574637), Vanessa Bednarz, Miguel Leal, Eric Béraud et al.. CC BY 4.0, 2021, for children
+- [How Do We Find the Source of Foodborne Superbug Outbreaks?](https://kids.frontiersin.org/articles/10.3389/frym.2021.557762), Joy Scaria, Shruti Menon, Maristela Rovai. CC BY 4.0, 2021, for children
+- [Can Microplastic Pollution Change Important Aquatic Bacterial Communities?](https://kids.frontiersin.org/articles/10.3389/frym.2021.596923), Meredith Evans Seeley, Bongkeun Song, Robert C. Hale. CC BY 4.0, 2021, for children
+- [From the Soil to the Club in the Roots: Clubroot](https://kids.frontiersin.org/articles/10.3389/frym.2021.562915), Edel Pérez-López. CC BY 4.0, 2021, for children
+- [Can Trees Help Put Water Back Into the Soil?](https://kids.frontiersin.org/articles/10.3389/frym.2021.589362), Kelly Cristina Tonello, Julieta Bramorski. CC BY 4.0, 2021, for children
+- [How Soil Invertebrates Deal With Microplastic Contamination](https://kids.frontiersin.org/articles/10.3389/frym.2021.625228), Carlos Barreto, Matthias C. Rillig, Walter R. Waldman et al.. CC BY 4.0, 2021, for children
+- [Delivering Food to Hungry Fish in the San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2021.611957), Laura Twardochleb, Leela Dixit, Mallory Bedwell et al.. CC BY 4.0, 2021, for children
+- [Having Babies in Soil: Is Sex Really Necessary?](https://kids.frontiersin.org/articles/10.3389/frym.2021.611659), Hüsna Öztoprak, Alexander Brandt, Marcel D. Solbach et al.. CC BY 4.0, 2021, for children
+- [How Are Microplastics Invading the World?](https://kids.frontiersin.org/articles/10.3389/frym.2021.606974), Charlene Lujan-Vega, José Luis Ortega-Alfaro, Jennifer Cossaboon et al.. CC BY 4.0, 2021, for children
+- [Super-Small Predators in Soils: Who Are They and What Do They Do?](https://kids.frontiersin.org/articles/10.3389/frym.2021.597620), Stefan Geisen. CC BY 4.0, 2021, for children
+- [Microplastics: Small Particles, Big Threat](https://kids.frontiersin.org/articles/10.3389/frym.2021.608621), Silvia Arossa, Cecilia Martin, Susann Rossbach et al.. CC BY 4.0, 2021, for children
+- [Belowground Mountaineers: Critters Living in Mountain Soils](https://kids.frontiersin.org/articles/10.3389/frym.2022.660110), Michael Steinwandter, Julia Seeber. CC BY 4.0, 2022, for children
+- [The Important Roles of Urban Agriculture](https://kids.frontiersin.org/articles/10.3389/frym.2022.701688), Francesco Orsini, Michele D’Ostuni. CC BY 4.0, 2022, for children
+- [The Farm-to-Fork Journey: Keeping Produce Fresh and Safe to Eat](https://kids.frontiersin.org/articles/10.3389/frym.2022.587135), Alice Pierce, Joseph Student, Maeli Melotto. CC BY 4.0, 2022, for children
+- [The Bizarre Role of Soil Animals in the Decomposition of Dead Leaves](https://kids.frontiersin.org/articles/10.3389/frym.2022.638736), François-Xavier Joly, Jens-Arne Subke. CC BY 4.0, 2022, for children
+- [The Soil Fungi: A Web of Life That Protects Trees and Fight Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2022.652660), Olivia Azevedo, Frank Ashwood. CC BY 4.0, 2022, for children
+- [Protecting Soil Biodiversity: A Dirty Job, but Somebody’s Gotta Do It!](https://kids.frontiersin.org/articles/10.3389/frym.2022.677917), Alberto Orgiazzi. CC BY 4.0, 2022, for children
+- [Soil Organisms Have Favorite Forage Plants](https://kids.frontiersin.org/articles/10.3389/frym.2022.660785), Felicity V. Crotty. CC BY 4.0, 2022, for children
+- [Aquaponics: A Promising Tool for Environmentally Friendly Farming](https://kids.frontiersin.org/articles/10.3389/frym.2022.707801), Roberta Calone, Francesco Orsini. CC BY 4.0, 2022, for children
+- [Trick or Treat: Can Superbacteria Exist in Our Seafood?](https://kids.frontiersin.org/articles/10.3389/frym.2022.664686), Anna Luiza Bauer Canellas, Mariana Anjo Barbosa, Wellington Felipe da Costa et al.. CC BY 4.0, 2022, for children
+- [Untangling the Food Web of Suisun Marsh Using Isotopes](https://kids.frontiersin.org/articles/10.3389/frym.2022.631331), Caroline L. Newell, Teejay A. O’Rear, John R. Durand. CC BY 4.0, 2022, for children
+- [Farming on Top: Rooftop Agriculture for Healthy Cities](https://kids.frontiersin.org/articles/10.3389/frym.2022.701756), Elisa Appolloni, Giorgio Prosdocimi Gianquinto. CC BY 4.0, 2022, for children
+- [How Does Your Body Deal With Fast-Food Meals?](https://kids.frontiersin.org/articles/10.3389/frym.2022.707736), Nathalie Poupin, Sergio Polakof. CC BY 4.0, 2022, for children
+- [What Can the Blood Tell us About Food and Health?](https://kids.frontiersin.org/articles/10.3389/frym.2022.716223), Stefania Noerman, Marjukka Kolehmainen, Kati Hanhineva. CC BY 4.0, 2022, for children
+- [The Impacts of Junk Food on Health](https://kids.frontiersin.org/articles/10.3389/frym.2022.694523), Si Si Jia, Sara Wardak, Rebecca Raeside et al.. CC BY 4.0, 2022, for children
+- [Can Bacteria Save an Estuary’s Food Web?](https://kids.frontiersin.org/articles/10.3389/frym.2022.624953), Alice Tung, Peggy W. Lehman, John Durand. CC BY 4.0, 2022, for children
+- [Say Cheese! Snapshots of the Living Mouse Brain](https://kids.frontiersin.org/articles/10.3389/frym.2022.801063), Elizabeth Brockman, Vincenzo De Paola. CC BY 4.0, 2022, for children
+- [Foodie: Think Before You Type on Instagram!](https://kids.frontiersin.org/articles/10.3389/frym.2022.690411), Jordan Zimmerman, Sarah Brown-Schmidt. CC BY 4.0, 2022, for children
+- [Coffee: Is It a Friend or a Foe?](https://kids.frontiersin.org/articles/10.3389/frym.2022.681133), Eduardo Costa-Camilo, Raquel Colucas, Fátima O. Martins et al.. CC BY 4.0, 2022, for children
+- [Plant Litter Can Be Important Food for Stream Bugs](https://kids.frontiersin.org/articles/10.3389/frym.2022.662975), Checo Colón-Gaud, Keysa G. Rosas, José Sánchez-Ruiz et al.. CC BY 4.0, 2022, for children
+- [Can the Foods We Eat Help Treat Alzheimer’s Disease?](https://kids.frontiersin.org/articles/10.3389/frym.2022.778999), Claudia Gualtieri, Zachary M. Smith, Abby Cruz et al.. CC BY 4.0, 2022, for children
+
+## arithmetic school maths
+
+- [Amusements in Mathematics](https://www.gutenberg.org/ebooks/16713), Dudeney, Henry Ernest. Public domain, 1917
+- [A Tangled Tale](https://www.gutenberg.org/ebooks/29042), Carroll, Lewis. Public domain, 1885
+- [Mathematical Recreations and Essays](https://www.gutenberg.org/ebooks/26839), Ball, W. W. Rouse (Walter William Rouse). Public domain, 1892
+- [Siyavula: Bank accounts interest and vat, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/bank-accounts-interest-and-vat), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Conversions and time, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/conversions-and-time), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Data handling, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/data-handling), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Financial documents and tariff systems, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/financial-documents-and-tariff-systems), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Measuring length weight volume and temperature, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/measuring-length-weight-volume-and-temperature), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Models assembly diagrams and floorplans, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/models-assembly-diagrams-and-floorplans), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Numbers and calculations with numbers, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/numbers-and-calculations-with-numbers), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Patterns relationships and representations, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/patterns-relationships-and-representations), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Perimeter and area, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/perimeter-and-area), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Personal income expenditure and budget, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/personal-income-expenditure-and-budget), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Probability, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/probability), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Scale maps and seating plans, mathematical literacy grade 10](https://www.siyavula.com/read/za/mathematical-literacy/grade-10/scale-maps-and-seating-plans), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic expressions, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/algebraic-expressions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Analytical geometry, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/analytical-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Equations and inequalities, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/equations-and-inequalities), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Euclidean geometry part 1, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/euclidean-geometry-part-1), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Euclidean geometry part 2, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/euclidean-geometry-part-2), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Exponents, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/exponents), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Measurement, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/measurement), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Number patterns, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/number-patterns), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Trigonometry part 1, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/trigonometry-part-1), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Trigonometry part 2, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/trigonometry-part-2), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Analytical geometry, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/analytical-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Equations and inequalities, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/equations-and-inequalities), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Euclidean geometry, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/euclidean-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Exponents and surds, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/exponents-and-surds), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Linear programming, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/linear-programming), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Measurement, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/measurement), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Number patterns, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/number-patterns), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Trigonometry, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/trigonometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Analytical geometry, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/analytical-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Euclidean geometry, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/euclidean-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Polynomials, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/polynomials), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Sequences and series, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/sequences-and-series), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Trigonometry, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/trigonometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Construction of geometric figures, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/construction-of-geometric-figures), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Exponents, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/exponents), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Fractions, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of shapes, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/geometry-of-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of straight lines, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/geometry-of-straight-lines), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Perimeter and area of shapes, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/perimeter-and-area-of-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Relationships between variables, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/relationships-between-variables), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Surface area and volume of objects, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/surface-area-and-volume-of-objects), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Term revision and assessment 01, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/term-revision-and-assessment-01), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Term revision and assessment 02, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/term-revision-and-assessment-02), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The decimal notation for fractions, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/the-decimal-notation-for-fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Working with whole numbers, mathematics grade 7](https://www.siyavula.com/read/za/mathematics/grade-7/working-with-whole-numbers), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic equations part 1, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/algebraic-equations-part-1), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic equations part 2, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/algebraic-equations-part-2), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic equations part 3, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/algebraic-equations-part-3), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic expressions part 1, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/algebraic-expressions-part-1), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic expressions part 2, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/algebraic-expressions-part-2), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Area and perimeter of 2d shapes, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/area-and-perimeter-of-2d-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Construction of geometric figures, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/construction-of-geometric-figures), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Decimal fractions, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/decimal-fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Exponents, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/exponents), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Fractions, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of 2d shapes, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/geometry-of-2d-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of 3d objects, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/geometry-of-3d-objects), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of straight lines, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/geometry-of-straight-lines), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Graphs, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/graphs), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Integers, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/integers), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Numeric and geometric patterns, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/numeric-and-geometric-patterns), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Surface area and volume of 3d objects, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/surface-area-and-volume-of-3d-objects), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The theorem of pythagoras, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/the-theorem-of-pythagoras), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Transformation geometry, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/transformation-geometry), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Whole numbers, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/whole-numbers), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Algebraic expressions, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/algebraic-expressions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Area and perimeter of 2d shapes, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/area-and-perimeter-of-2d-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Construction of geometric figures, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/construction-of-geometric-figures), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Equations, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/equations), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Exponents, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/exponents), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Fractions, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of 2d shapes, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/geometry-of-2d-shapes), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometry of straight lines, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/geometry-of-straight-lines), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Integers, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/integers), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Patterns, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/patterns), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Pythagoras theorem, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/pythagoras-theorem), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Revision and assessment, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/revision-and-assessment), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Term 2 revision and assessment, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/term-2-revision-and-assessment), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The decimal notation for fractions, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/the-decimal-notation-for-fractions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Whole numbers, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/whole-numbers), Siyavula and volunteers. CC BY 3.0
+
+## art music design
+
+- [Image processing: Image Processing with Python](https://github.com/datacarpentry/image-processing/tree/7a9004482128ff998aef01d3f07b878ceed3e7d2), datacarpentry contributors. CC BY 4.0
+- [Music21: music21: a Toolkit for Computer-Aided Musical Analysis and Computational Musicology](https://github.com/cuthbertLab/music21/tree/1ff1328e2142932b552b4d0a4a6997d65648c348), cuthbertLab contributors. BSD-3-Clause
+- [Methods: The methods 18F uses to practice human-centered design.](https://github.com/18F/methods/tree/bfddac71f0e2ff7d28a15d861cd36eb18d6a4155), 18F contributors. CC0
+- [Accessibility: A repo to organize the guidelines and best practices for accessibility at 18f.](https://github.com/18F/accessibility/tree/a8d2dec6e4b7bd66e04d89147cd542abd9a12058), 18F contributors. CC0
+- [Ux guide: Resources, norms, and practices for doing user experience research and design work at 18F.](https://github.com/18F/ux-guide/tree/6cfe91890cb2cdb934d88fea997c09bdb6c81df7), 18F contributors. CC0
+- [The Practice and Science of Drawing](https://www.gutenberg.org/ebooks/14264), Speed, Harold. Public domain, 1913
+- [The Elements of Drawing, in Three Letters to Beginners](https://www.gutenberg.org/ebooks/30325), Ruskin, John. Public domain, 1857
+- [Goethe's Theory of Colours](https://www.gutenberg.org/ebooks/50572), Goethe, Johann Wolfgang von. Public domain, 1810
+- [The Theory and Practice of Perspective](https://www.gutenberg.org/ebooks/20165), Storey, G. A. (George Adolphus). Public domain, 1910
+- [Architecture](https://www.gutenberg.org/ebooks/33589), D'Anvers, N.. Public domain, 1907
+- [Lessons in Music Form](https://www.gutenberg.org/ebooks/19354), Goetschius, Percy. Public domain, 1904
+- [A History of Art for Beginners and Students](https://www.gutenberg.org/ebooks/25632), Waters, Clara Erskine Clement. Public domain, 1887
+- [A History of Art for Beginners and Students](https://www.gutenberg.org/ebooks/24726), Waters, Clara Erskine Clement. Public domain, 1887
+- [Neurobiological foundations of neurologic music therapy: rhythmic entrainment and the motor system](https://europepmc.org/article/PMC/PMC4344110), Thaut MH, McIntosh GC, Hoemberg V. CC BY, 2014
+- [How musical training affects cognitive development: rhythm, reward and other modulating variables](https://europepmc.org/article/PMC/PMC3957486), Miendlarzewska EA, Trost WJ. CC BY, 2013
+- [What works for wellbeing? A systematic review of wellbeing outcomes for music and singing in adults](https://europepmc.org/article/PMC/PMC5753835), Daykin N, Mansfield L, Meads C et al.. CC BY, 2018
+- [Rhythm perception, production, and synchronization during the perinatal period](https://europepmc.org/article/PMC/PMC4166894), Provasi J, Anderson DI, Barbu-Roth M. CC BY, 2014
+- [Rhythmic complexity and predictive coding: a novel approach to modeling rhythm and meter perception in music](https://europepmc.org/article/PMC/PMC4181238), Vuust P, Witek MA. CC BY, 2014
+- [How Musical Training Shapes the Adult Brain: Predispositions and Neuroplasticity](https://europepmc.org/article/PMC/PMC7987793), Olszewska AM, Gaca M, Herman AM et al.. CC BY, 2021
+- [The neural control of singing](https://europepmc.org/article/PMC/PMC3669747), Zarate JM. CC BY, 2013
+- [Motor and Predictive Processes in Auditory Beat and Rhythm Perception](https://europepmc.org/article/PMC/PMC7518112), Proksch S, Comstock DC, Médé B et al.. CC BY, 2020
+- [How Do Music Activities Affect Health and Well-Being? A Scoping Review of Studies Examining Psychosocial Mechanisms](https://europepmc.org/article/PMC/PMC8455907), Dingle GA, Sharman LS, Bauer Z et al.. CC BY, 2021
+- [Music Makes the World Go Round: The Impact of Musical Training on Non-musical Cognitive Functions-A Review](https://europepmc.org/article/PMC/PMC4703819), Benz S, Sellaro R, Hommel B et al.. CC BY, 2015
+- [Singing for Lung Health-a systematic review of the literature and consensus statement](https://europepmc.org/article/PMC/PMC5131649), Lewis A, Cave P, Stern M et al.. CC BY, 2016
+- [Rhythmic and melodic deviations in musical sequences recruit different cortical areas for mismatch detection](https://europepmc.org/article/PMC/PMC3675320), Lappe C, Steinsträter O, Pantev C. CC BY, 2013
+- [The physiology of singing and implications for 'Singing for Lung Health' as a therapy for individuals with chronic obstructive pulmonary disease](https://europepmc.org/article/PMC/PMC8587358), Lewis A, Philip KEJ, Lound A et al.. CC BY, 2021
+- [The pleasures of sad music: a systematic review](https://europepmc.org/article/PMC/PMC4513245), Sachs ME, Damasio A, Habibi A. CC BY, 2015
+- [A review and content analysis of engagement, functionality, aesthetics, information quality, and change techniques in the most popular commercial apps for weight management](https://europepmc.org/article/PMC/PMC4785735), Bardus M, van Beurden SB, Smith JR et al.. CC BY, 2016
+- [Visual art instruction in medical education: a narrative review](https://europepmc.org/article/PMC/PMC6394328), Mukunda N, Moghbeli N, Rizzo A et al.. CC BY, 2019
+- [Color vision in insects: insights from Drosophila](https://europepmc.org/article/PMC/PMC7069916), Schnaitmann C, Pagni M, Reiff DF. CC BY, 2020
+- [Design Thinking in Health Care](https://europepmc.org/article/PMC/PMC6178900), Altman M, Huang TTK, Breland JY. CC BY, 2018
+- [Anthocyanin Pigments: Beyond Aesthetics](https://europepmc.org/article/PMC/PMC7727665), Alappat B, Alappat J. CC BY, 2020
+- [The impacts of visual Art Therapy for elderly with Neurocognitive disorder: a systematic review](https://europepmc.org/article/PMC/PMC9170261), de Souza LBR, Gomes YC, de Moraes MGG. CC BY, 2022
+- [Toward a Mechanistic Understanding of Color Vision in Insects](https://europepmc.org/article/PMC/PMC5829095), Song BM, Lee CH. CC BY, 2018
+- [Data Visualization for Chronic Neurological and Mental Health Condition Self-management: Systematic Review of User Perspectives](https://europepmc.org/article/PMC/PMC9100378), Polhemus A, Novak J, Majid S et al.. CC BY, 2022
+- [Integrating Behavioral Science and Design Thinking to Develop Mobile Health Interventions: Systematic Scoping Review](https://europepmc.org/article/PMC/PMC8968622), Voorheis P, Zhao A, Kuluski K et al.. CC BY, 2022
+- [So You Think You Can't Dance? (The Mysterious Case of the Guy with Two Left Feet)](https://kids.frontiersin.org/articles/10.3389/frym.2014.00011), Jessica Phillips-Silver. CC BY 4.0, 2014, for children
+- [Name That Tune: What Parts of Our Brains Do We Use for Naming Songs?](https://kids.frontiersin.org/articles/10.3389/frym.2015.00006), Amy M. Belfi, Daniel Tranel. CC BY 4.0, 2015, for children
+- [Music is Good for Your Brain, but Don’t Blast it](https://kids.frontiersin.org/articles/10.3389/frym.2015.00008), Martin Pienkowski. CC BY 4.0, 2015, for children
+- [Art Materials Can Be Dangerous! How Can You Reduce Your Risk?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00006), Masood A. Shammas, Hira Shammas, Samiyah A. Rajput et al.. CC BY 4.0, 2017, for children
+- [Music: The Last Thing We Forget](https://kids.frontiersin.org/articles/10.3389/frym.2017.00005), Francine Foo, Elizabeth L. Johnson. CC BY 4.0, 2017, for children
+- [Singing and Dancing Fish: Females Pay More Attention to Males’ Dance Moves When It Is Noisy](https://kids.frontiersin.org/articles/10.3389/frym.2019.00110), Karen de Jong, Maria Clara P. Amorim, Paulo J. Fonseca et al.. CC BY 4.0, 2019, for children
+- [Brain Stimulation Can Help Us Understand Music and Language](https://kids.frontiersin.org/articles/10.3389/frym.2020.00016), Maansi Desai, Rachel Sorrells, Matthew K. Leonard et al.. CC BY 4.0, 2020, for children
+- [The Magical Art of Magnetic Resonance Imaging to Study the Reading Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.00072), Nora Maria Raschle, Réka Borbás, Carolyn King et al.. CC BY 4.0, 2020, for children
+- [Music and Learning: Does Music Make You Smarter?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00081), Gabriella Musacchia, Alexander Khalil. CC BY 4.0, 2020, for children
+- [What Studying the Songs of a Distant Primate Relative Can Teach Us About Ourselves](https://kids.frontiersin.org/articles/10.3389/frym.2021.575984), Dena Jane Clink. CC BY 4.0, 2021, for children
+- [Can Music Training Improve Listening Skills For Children With Hearing Loss?](https://kids.frontiersin.org/articles/10.3389/frym.2021.704006), Chi Yhun Lo, Valerie Looi, William Forde Thompson et al.. CC BY 4.0, 2022, for children
+- [Deafness And Music: Can Vibration Be Used When Playing Music Together?](https://kids.frontiersin.org/articles/10.3389/frym.2021.732713), Carl Hopkins, Saúl Maté-Cid, Robert Fulford et al.. CC BY 4.0, 2022, for children
+- [Speech Prosody: The Musical, Magical Quality of Speech](https://kids.frontiersin.org/articles/10.3389/frym.2021.698575), Marita K. Everhardt, Anastasios Sarampalis, Matt Coler et al.. CC BY 4.0, 2022, for children
+- [How Deaf Kids Hear Musical Harmony Through A Cochlear Implant](https://kids.frontiersin.org/articles/10.3389/frym.2022.703420), Victoria Zimmer, Jesko Lars Verhey, Martin Böckmann-Barthel. CC BY 4.0, 2022, for children
+- [When Dancers Are Butterflies: How the Brain Understands Metaphors](https://kids.frontiersin.org/articles/10.3389/frym.2021.606160), Tamara Kalandadze, Elisabetta Tonini, Valentina Bambini. CC BY 4.0, 2021, for children
+- [Why Do Humans—and Some Animals—Love to Dance?](https://kids.frontiersin.org/articles/10.3389/frym.2022.806631), K. Shin Park, Madeleine E. Hackney, Christina E. Hugenschmidt et al.. CC BY 4.0, 2022, for children
+- [The Dùndún Drum Helps Us Understand How We Process Speech and Music](https://kids.frontiersin.org/articles/10.3389/frym.2022.755390), Lauren Fink, Cecilia Durojaye, Tina Roeske et al.. CC BY 4.0, 2022, for children
+- [Why Should I Learn Music? It Can Be Good for Your Brain!](https://kids.frontiersin.org/articles/10.3389/frym.2022.691255), Bronte Ficek-Tani, Assal Habibi. CC BY 4.0, 2022, for children
+
+## astronomy space
+
+- [Astronomy python: Foundations of Astronomical Data Science (Retired)](https://github.com/datacarpentry/astronomy-python/tree/64f9e60d4ace39abc4bcaeee808714234a48f92c), datacarpentry contributors. CC BY 4.0
+- [Astropy tutorials: Tutorials for the Astropy Project](https://github.com/astropy-learn/astropy-tutorials/tree/c976ada62f891dcce4d7ff94677577ed7cb90ef6), astropy-learn contributors. BSD-3-Clause
+- [Astronomy](https://www.gutenberg.org/ebooks/77516), Clerke, Agnes M. (Agnes Mary). Public domain, 1898
+- [A New Astronomy](https://www.gutenberg.org/ebooks/35261), Todd, David P. (David Peck). Public domain, 1897
+- [Pioneers of Science](https://www.gutenberg.org/ebooks/28613), Lodge, Oliver, Sir. Public domain, 1893
+- [The Story of the Heavens](https://www.gutenberg.org/ebooks/27378), Ball, Robert S. (Robert Stawell). Public domain, 1885
+- [Star-land](https://www.gutenberg.org/ebooks/60318), Ball, Robert S. (Robert Stawell). Public domain, 1889
+- [Curiosities of the Sky](https://www.gutenberg.org/ebooks/6630), Serviss, Garrett Putman. Public domain, 1909
+- [Siyavula: Earth and beyond glossary, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/earth-and-beyond-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Relationship of the moon to the earth, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/relationship-of-the-moon-to-the-earth), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Relationship of the sun to the earth, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/relationship-of-the-sun-to-the-earth), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Beyond the solar system, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/beyond-the-solar-system), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Looking into space, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/looking-into-space), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Planet earth and beyond glossary, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/planet-earth-and-beyond-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The solar system, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/the-solar-system), Siyavula and volunteers. CC BY 3.0
+- [Immune System Dysregulation During Spaceflight: Potential Countermeasures for Deep Space Exploration Missions](https://europepmc.org/article/PMC/PMC6038331), Crucian BE, Choukèr A, Simpson RJ et al.. CC BY, 2018
+- [Exploring astrobiology using in silico molecular structure generation](https://europepmc.org/article/PMC/PMC5686402), Meringer M, Cleaves HJ. CC BY, 2017
+- [Red risks for a journey to the red planet: The highest priority human health risks for a mission to Mars](https://europepmc.org/article/PMC/PMC7645687), Patel ZS, Brunstetter TJ, Tarver WJ et al.. CC BY, 2020
+- [Spaceflight associated neuro-ocular syndrome (SANS) and the neuro-ophthalmologic effects of microgravity: a review and an update](https://europepmc.org/article/PMC/PMC7005826), Lee AG, Mader TH, Gibson CR et al.. CC BY, 2020
+- [Herpes Virus Reactivation in Astronauts During Spaceflight and Its Application on Earth](https://europepmc.org/article/PMC/PMC6374706), Rooney BV, Crucian BE, Pierson DL et al.. CC BY, 2019
+- [Systems protobiology: origin of life in lipid catalytic networks](https://europepmc.org/article/PMC/PMC6073634), Lancet D, Zidovetzki R, Markovitch O. CC BY, 2018
+- [Astrochemistry and Astrobiology: Materials Sciencein Wonderland?](https://europepmc.org/article/PMC/PMC6747172), d'Ischia M, Manini P, Moracci M et al.. CC BY, 2019
+- [The SuperCam Instrument Suite on the NASA Mars 2020 Rover: Body Unit and Combined System Tests](https://europepmc.org/article/PMC/PMC7752893), Wiens RC, Maurice S, Robinson SH et al.. CC BY, 2021
+- [Update on the effects of microgravity on the musculoskeletal system](https://europepmc.org/article/PMC/PMC8302614), Juhl OJ, Buettmann EG, Friedman MA et al.. CC BY, 2021
+- [Limitations in predicting the space radiation health risk for exploration astronauts](https://europepmc.org/article/PMC/PMC5882936), Chancellor JC, Blue RS, Cengel KA et al.. CC BY, 2018
+- [An optimal degree of physical and chemical heterogeneity for the origin of life?](https://europepmc.org/article/PMC/PMC3158921), Szostak JW. CC BY, 2011
+- [A review of alterations to the brain during spaceflight and the potential relevance to crew in long-duration space exploration](https://europepmc.org/article/PMC/PMC7887220), Roy-O'Reilly M, Mulavara A, Williams T. CC BY, 2021
+- [Viruses in astrobiology](https://europepmc.org/article/PMC/PMC9643867), de la Higuera I, Lázaro E. CC BY, 2022
+- [Microgravity-induced fluid shift and ophthalmic changes](https://europepmc.org/article/PMC/PMC4284461), Nelson ES, Mulugeta L, Myers JG. CC BY, 2014
+- [Keeping the right time in space: importance of circadian clock and sleep for physiology and performance of astronauts](https://europepmc.org/article/PMC/PMC4440601), Guo JH, Qu WM, Chen SG et al.. CC BY, 2014
+- [Plastic Solar Cells: Understanding the Special Additive](https://kids.frontiersin.org/articles/10.3389/frym.2015.00009), Jacobus J. van Franeker, René A. J. Janssen. CC BY 4.0, 2015, for children
+- [What Do “Yellowballs” have to Do with the Birth of New Stars?](https://kids.frontiersin.org/articles/10.3389/frym.2015.00016), Grace Wolf-Chase, Charles Kerton. CC BY 4.0, 2015, for children
+- [What Do Radio Waves Tell Us about the Universe?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00002), Sarah Scoles. CC BY 4.0, 2016, for children
+- [“Boiling Water Is Not Too Hot for Us!”—Preferred Living Spaces of Heat-Loving Microbes](https://kids.frontiersin.org/articles/10.3389/frym.2017.00001), Skander Elleuche, Carola Schröder, Nadine Stahlberg et al.. CC BY 4.0, 2017, for children
+- [Observing Change in Glacier Flow from Space](https://kids.frontiersin.org/articles/10.3389/frym.2018.00009), Bas Altena, Andreas Kääb. CC BY 4.0, 2018, for children
+- [How to Discover a Planet Orbiting a Distant Star](https://kids.frontiersin.org/articles/10.3389/frym.2018.00074), Brett M. Morris. CC BY 4.0, 2019, for children
+- [TRAPPIST-1: A Dark Star With a Bright Future](https://kids.frontiersin.org/articles/10.3389/frym.2019.00056), Brett M. Morris. CC BY 4.0, 2019, for children
+- [Catching Gravitational Waves With a Galaxy-Sized Net of Pulsars](https://kids.frontiersin.org/articles/10.3389/frym.2019.00080), Stephen R. Taylor. CC BY 4.0, 2019, for children
+- [Why Put Telescopes at the Top of Mountains and Other Strange Places?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00090), Edward Gomez. CC BY 4.0, 2019, for children
+- [How Do Stars Form?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00092), Majken Brahe Ellegaard Christensen. CC BY 4.0, 2019, for children
+- [The New Astronomy: Observing Our Universe With Light and Gravity](https://kids.frontiersin.org/articles/10.3389/frym.2019.00123), Joey Shapiro Key, LIGO Scientific Collaboration. CC BY 4.0, 2019, for children
+- [A Spectacularly Spotted Star](https://kids.frontiersin.org/articles/10.3389/frym.2019.00139), Brett M. Morris. CC BY 4.0, 2019, for children
+- [Measuring Distances to Galaxies](https://kids.frontiersin.org/articles/10.3389/frym.2019.00142), Jonathan D. Davis. CC BY 4.0, 2019, for children
+- [Detecting Ghostlike Neutrinos: Tiny Messengers From the Universe](https://kids.frontiersin.org/articles/10.3389/frym.2020.00045), Milind Vaman Diwan, Karen McNulty Walsh. CC BY 4.0, 2020, for children
+- [How Melting Arctic Sea Ice Can Lead to Starving Polar Bears](https://kids.frontiersin.org/articles/10.3389/frym.2020.00111), Doreen Kohlbach, Benjamin A. Lange. CC BY 4.0, 2020, for children
+- [Star Light, Star Bright… Let’s Build a House on the Moon Tonight!](https://kids.frontiersin.org/articles/10.3389/frym.2020.546032), Jeneé A. Jagoda, Andrew J. Hoisington, Steven J. Schuldt. CC BY 4.0, 2020, for children
+- [Learning How to Manage a Planet](https://kids.frontiersin.org/articles/10.3389/frym.2021.539894), David Christian. CC BY 4.0, 2021, for children
+- [Plants: The Master Chemists of Our Planet](https://kids.frontiersin.org/articles/10.3389/frym.2020.512423), Natalia Carreno-Quintero, Pablo D. Cárdenas. CC BY 4.0, 2021, for children
+- [Hunting for Life on Mars by Studying Life on Earth](https://kids.frontiersin.org/articles/10.3389/frym.2021.665529), Michael C. Macey, Ann Grand, Mark Fox-Powell et al.. CC BY 4.0, 2021, for children
+- [How a Star’s Death Can Reveal a Black Hole](https://kids.frontiersin.org/articles/10.3389/frym.2021.712082), Iair Arcavi. CC BY 4.0, 2022, for children
+- [The Solar Eclipse That Validated Einstein’s Theory of Relativity](https://kids.frontiersin.org/articles/10.3389/frym.2022.747040), Hanoch Gutfreund. CC BY 4.0, 2022, for children
+- [Why Can’t You Escape a Black Hole?](https://kids.frontiersin.org/articles/10.3389/frym.2022.804654), Magdalena Kersting, Matteo Luca Ruggiero. CC BY 4.0, 2022, for children
+- [Distant Planets and Big Promises: How to Detect Exoplanets and Whether They Have Life](https://kids.frontiersin.org/articles/10.3389/frym.2022.857995), Michel Mayor. CC BY 4.0, 2022, for children
+- [Gravitational Waves—A New Window on the Universe](https://kids.frontiersin.org/articles/10.3389/frym.2022.858203), Barry Barish. CC BY 4.0, 2022, for children
+
+## biology
+
+- [R ecology lesson: Data Analysis and Visualization in R for Ecologists](https://github.com/datacarpentry/R-ecology-lesson/tree/f1ba52fda088ca47d4b6822f61847ca6cdbb1082), datacarpentry contributors. CC BY 4.0
+- [Organization genomics: Project Organization and Management for Genomics](https://github.com/datacarpentry/organization-genomics/tree/437c216553130a89268abfbe3d051cc5b376cd08), datacarpentry contributors. CC BY 4.0
+- [Wrangling genomics: Data Wrangling and Processing for Genomics](https://github.com/datacarpentry/wrangling-genomics/tree/e5096fe72fa4271186d858fd5441d85a01dde319), datacarpentry contributors. CC BY 4.0
+- [Metagenomics analysis: Data Processing and Visualization for Metagenomics](https://github.com/carpentries-lab/metagenomics-analysis/tree/4d64b1ed4b0fe001f42ae58e9f5e8e1114b09e8f), carpentries-lab contributors. CC BY 4.0
+- [The Voyage of the Beagle](https://www.gutenberg.org/ebooks/944), Darwin, Charles. Public domain, 1839
+- [The Formation of Vegetable Mould Through the Action of Worms](https://www.gutenberg.org/ebooks/2355), Darwin, Charles. Public domain, 1881
+- [Siyavula: Biosphere to ecosystems, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/biosphere-to-ecosystems), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Cell division, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/cell-division), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: History of life on earth, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/history-of-life-on-earth), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Introduction to life sciences, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/introduction-to-life-sciences), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Plant and animal tissues, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/plant-and-animal-tissues), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Support and transport systems in plants, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/support-and-transport-systems-in-plants), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Support systems in animals, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/support-systems-in-animals), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The chemistry of life, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/the-chemistry-of-life), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Transport systems in animals, life sciences grade 10](https://www.siyavula.com/read/za/life-sciences/grade-10/transport-systems-in-animals), Siyavula and volunteers. CC BY 3.0
+- [Siyavula:  biosphere, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/-biosphere), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Biodiversity, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/biodiversity), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Sexual reproduction, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/sexual-reproduction), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Variation, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/variation), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Microorganisms, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/microorganisms), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Photosynthesis and respiration, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/photosynthesis-and-respiration), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Cells as the basic units of life, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/cells-as-the-basic-units-of-life), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Circulatory and respiratory systems, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/circulatory-and-respiratory-systems), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Digestive system, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/digestive-system), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electric cells as energy systems, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/electric-cells-as-energy-systems), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Human reproduction, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/human-reproduction), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Systems in the human body, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/systems-in-the-human-body), Siyavula and volunteers. CC BY 3.0
+- [Pervasive natural selection in the Drosophila genome?](https://europepmc.org/article/PMC/PMC2684638), Sella G, Petrov DA, Przeworski M et al.. CC BY, 2009
+- [Evolution of the immune system in humans from infancy to old age](https://europepmc.org/article/PMC/PMC4707740), Simon AK, Hollander GA, McMichael A. CC BY, 2015
+- [Arsenic Uptake, Toxicity, Detoxification, and Speciation in Plants: Physiological, Biochemical, and Molecular Aspects](https://europepmc.org/article/PMC/PMC5800158), Abbas G, Murtaza B, Bibi I et al.. CC BY, 2018
+- [Genome-wide scans for footprints of natural selection](https://europepmc.org/article/PMC/PMC2842710), Oleksyk TK, Smith MW, O'Brien SJ. CC BY, 2010
+- [Chloroplast genomes: diversity, evolution, and applications in genetic engineering](https://europepmc.org/article/PMC/PMC4918201), Daniell H, Lin CS, Yu M et al.. CC BY, 2016
+- [Mitochondria dysfunction in the pathogenesis of Alzheimer's disease: recent advances](https://europepmc.org/article/PMC/PMC7257174), Wang W, Zhao F, Ma X et al.. CC BY, 2020
+- [Transcriptional and Post-transcriptional Gene Regulation by Long Non-coding RNA](https://europepmc.org/article/PMC/PMC5487525), Dykes IM, Emanueli C. CC BY, 2017
+- [DNA Repair Pathways in Cancer Therapy and Resistance](https://europepmc.org/article/PMC/PMC7898236), Li LY, Guan YD, Chen XS et al.. CC BY, 2020
+- [Cancer epigenetics: Moving forward](https://europepmc.org/article/PMC/PMC5991666), Nebbioso A, Tambaro FP, Dell'Aversana C et al.. CC BY, 2018
+- [The CRISPR tool kit for genome editing and beyond](https://europepmc.org/article/PMC/PMC5953931), Adli M. CC BY, 2018
+- [Protein Folding and Mechanisms of Proteostasis](https://europepmc.org/article/PMC/PMC4581189), Díaz-Villanueva JF, Díaz-Molina R, García-González V. CC BY, 2015
+- [Ferroptosis and Cancer: Mitochondria Meet the "Iron Maiden" Cell Death](https://europepmc.org/article/PMC/PMC7349567), Battaglia AM, Chirillo R, Aversa I et al.. CC BY, 2020
+- [Gene regulation by the act of long non-coding RNA transcription](https://europepmc.org/article/PMC/PMC3668284), Kornienko AE, Guenzl PM, Barlow DP et al.. CC BY, 2013
+- [The healthy human microbiome](https://europepmc.org/article/PMC/PMC4848870), Lloyd-Price J, Abu-Ali G, Huttenhower C. CC BY, 2016
+- [Antibiotics versus biofilm: an emerging battleground in microbial communities](https://europepmc.org/article/PMC/PMC6524306), Sharma D, Misba L, Khan AU. CC BY, 2019
+- [Resistance Development to Bacteriophages Occurring during Bacteriophage Therapy](https://europepmc.org/article/PMC/PMC6070868), Oechslin F. CC BY, 2018
+- [The Integrative Human Microbiome Project](https://europepmc.org/article/PMC/PMC6784865), Integrative HMP (iHMP) Research Network Consortium. CC BY, 2019
+- [BDNF: A Key Factor with Multipotent Impact on Brain Signaling and Synaptic Plasticity](https://europepmc.org/article/PMC/PMC5835061), Kowiański P, Lietzau G, Czuba E et al.. CC BY, 2018
+- [The Indispensable Roles of Microglia and Astrocytes during Brain Development](https://europepmc.org/article/PMC/PMC5099170), Reemst K, Noctor SC, Lucassen PJ et al.. CC BY, 2016
+- [Bidirectional synaptic mechanisms of ocular dominance plasticity in visual cortex](https://europepmc.org/article/PMC/PMC2674473), Smith GB, Heynen AJ, Bear MF. CC BY, 2009
+- [Role of Immediate-Early Genes in Synaptic Plasticity and Neuronal Ensembles Underlying the Memory Trace](https://europepmc.org/article/PMC/PMC4700275), Minatohara K, Akiyoshi M, Okuno H. CC BY, 2015
+- [Reactive oxygen species, oxidative signaling and the regulation of photosynthesis](https://europepmc.org/article/PMC/PMC6105748), Foyer CH. CC BY, 2018
+- [A restatement of the natural science evidence base concerning neonicotinoid insecticides and insect pollinators](https://europepmc.org/article/PMC/PMC4046413), Godfray HC, Blacquière T, Field LM et al.. CC BY, 2014
+- [Plant defense against insect herbivores](https://europepmc.org/article/PMC/PMC3676838), Fürstenberg-Hägg J, Zagrobelny M, Bak S. CC BY, 2013
+- [The effect of increasing temperature on crop photosynthesis: from enzymes to ecosystems](https://europepmc.org/article/PMC/PMC8023210), Moore CE, Meacham-Hensold K, Lemonnier P et al.. CC BY, 2021
+- [Ecological intensification to mitigate impacts of conventional intensive land use on pollinators and pollination](https://europepmc.org/article/PMC/PMC6849539), Kovács-Hostyánszki A, Espíndola A, Vanbergen AJ et al.. CC BY, 2017
+- [Don’t Judge a Plant by Its Flowers](https://kids.frontiersin.org/articles/10.3389/frym.2017.00031), Riva Anne Bruenn, Valerie Lavenburg, Shayla Salzman. CC BY 4.0, 2017, for children
+- [How Do Plants Deal with Dry Days?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00058), Christell van der Vyver, Shaun Peters. CC BY 4.0, 2017, for children
+- [There Is More to Corn than Popcorn and Corn on the Cob!](https://kids.frontiersin.org/articles/10.3389/frym.2017.00064), Alma Piñeyro-Nelson, Daniela Sosa-Peredo, Emmanuel González-Ortega et al.. CC BY 4.0, 2017, for children
+- [Thriving Microbial Life in Ancient Groundwater Deep Inside Earth’s Crust](https://kids.frontiersin.org/articles/10.3389/frym.2017.00065), Lotta Purkamo. CC BY 4.0, 2017, for children
+- [Shells in Trouble—Turtle Ecology, Conservation, and the Asian Turtle Crisis](https://kids.frontiersin.org/articles/10.3389/frym.2017.00068), Jonathan J. Fong, Yik-Hei Sung. CC BY 4.0, 2017, for children
+- [The More, the Better? A Butterfly with 15 Kinds of Light Sensors in Its Eye](https://kids.frontiersin.org/articles/10.3389/frym.2017.00070), Pei-Ju Chen, Finlay J. Stewart, Kentaro Arikawa. CC BY 4.0, 2018, for children
+- [Are There Wild Bamboos in Mexico?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00001), Eduardo Ruiz-Sanchez, Lynn G. Clark. CC BY 4.0, 2018, for children
+- [Human Disturbances Might Cause Dangerous Gas Bubbles to Form in Deep-Diving Whales](https://kids.frontiersin.org/articles/10.3389/frym.2017.00062), Andreas Fahlman, Peter Lloyd Tyack, Patrick James O’Malley Miller et al.. CC BY 4.0, 2017, for children
+- [What Thrives Inside; The World Within the Gut](https://kids.frontiersin.org/articles/10.3389/frym.2017.00050), David W. Waite, Siân I. Morgan-Waite, Michael W. Taylor. CC BY 4.0, 2017, for children
+- [“Where Did My Friends Go?”: How Corn’s Microbe Partners Have Changed Over Time](https://kids.frontiersin.org/articles/10.3389/frym.2017.00037), Jennifer E. Schmidt, Amélie C. M. Gaudin. CC BY 4.0, 2017, for children
+- [Invasion of the Chinese Pond Mussels—What Makes These Harmless-Looking Animals So Dangerous?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00056), Ivana Babić, Sandra Hudina, Ana Bielen. CC BY 4.0, 2017, for children
+- [How Do Birds Cope with Losing Members of Their Group?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00008), Sarah L. Firth, Josh A. Firth. CC BY 4.0, 2018, for children
+- [The Cerrado Biome: A Forgotten Biodiversity Hotspot](https://kids.frontiersin.org/articles/10.3389/frym.2018.00022), Gabriel Damasco, Clarissa Fontes, Renata Françoso et al.. CC BY 4.0, 2018, for children
+- [Even Superheroes Need Help Sometimes: Three Incredible Tales of Microbial Symbiosis](https://kids.frontiersin.org/articles/10.3389/frym.2018.00050), Cassie L. Ettinger, Laetitia G. E. Wilkins, Katherine E. Dahlhausen et al.. CC BY 4.0, 2018, for children
+- [Water Controls Amazonian Biodiversity](https://kids.frontiersin.org/articles/10.3389/frym.2018.00047), Amanda Frederico Mortati, Thiago André. CC BY 4.0, 2018, for children
+- [Important Human Parasites of the Tropics](https://kids.frontiersin.org/articles/10.3389/frym.2018.00058), Binh Cao, Pascale S. Guiton. CC BY 4.0, 2018, for children
+- [Fish Glow Fluorescent Red in the Deep, Blue Sea](https://kids.frontiersin.org/articles/10.3389/frym.2018.00059), Melissa Grace Meadows. CC BY 4.0, 2018, for children
+- [How Do Banana Flowers Develop?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00060), Bruce K. Kirchoff, Riva A. Bruenn. CC BY 4.0, 2018, for children
+- [Diversity of Tropical Spiders](https://kids.frontiersin.org/articles/10.3389/frym.2018.00064), Matjaž Kuntner, Ingi Agnarsson. CC BY 4.0, 2018, for children
+- [Two Sides to a Wing: A Gene that Makes Butterfly Upper and Bottom Wing Patterns Different](https://kids.frontiersin.org/articles/10.3389/frym.2018.00068), Anupama Prakash. CC BY 4.0, 2018, for children
+- [How Scientists Reveal The Secret Migrations of Fish](https://kids.frontiersin.org/articles/10.3389/frym.2018.00067), Pedro Morais, Ester Dias, Inês Cerveira et al.. CC BY 4.0, 2018, for children
+- [Is Arthropod Biodiversity on the Rainforest Floor Threatened by Rubber and Palm-Oil Plantations?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00072), Malte Jochum, Andrew D. Barnes. CC BY 4.0, 2018, for children
+- [Do Bacteria Change Their Language When They Enter the Body Through Wounds? Answers From Bedbug Experiments](https://kids.frontiersin.org/articles/10.3389/frym.2019.00001), Oliver Otti, Peter Deines, Katrin Hammerschmidt et al.. CC BY 4.0, 2019, for children
+- [Why Were the Water and Beaches in West Florida So Gross in Summer 2018? Red Tides!](https://kids.frontiersin.org/articles/10.3389/frym.2019.00010), Patricia M. Glibert. CC BY 4.0, 2019, for children
+- [Hidden Microbial Helpers Living Inside Plants: Getting to Know Endophytes and Some of Their Applications in Our Daily Lives](https://kids.frontiersin.org/articles/10.3389/frym.2019.00011), Rosario del Carmen Flores-Vallejo, Jorge Luis Folch-Mallol, Ashutosh Sharma et al.. CC BY 4.0, 2019, for children
+- [Green Blobs and Predatory Beasts: Clues to Multicellularity](https://kids.frontiersin.org/articles/10.3389/frym.2019.00020), Stefania E. Kapsetaki, Roberta M. Fisher, Stuart A. West. CC BY 4.0, 2019, for children
+- [With a Little Help From Friends—How Algae Help Corals Survive Temperature Stress](https://kids.frontiersin.org/articles/10.3389/frym.2019.00028), Maha Joana Cziesielski, Manuel Aranda. CC BY 4.0, 2019, for children
+- [The Gila Monster Egg Puzzle](https://kids.frontiersin.org/articles/10.3389/frym.2019.00017), Karla T. Moeller, Dale F. DeNardo. CC BY 4.0, 2019, for children
+- [The SubCAS: A Pressure Chamber for Fish](https://kids.frontiersin.org/articles/10.3389/frym.2019.00040), Bart Shepherd, Hudson T. Pinheiro, Matt Wandell et al.. CC BY 4.0, 2019, for children
+- [A Salty Coral Secret: How High Salinity Helps Corals To Be Stronger](https://kids.frontiersin.org/articles/10.3389/frym.2019.00038), Hagen M. Gegner, Christian R. Voolstra. CC BY 4.0, 2019, for children
+- [Current Climate Change and the Future of Life on the Planet](https://kids.frontiersin.org/articles/10.3389/frym.2019.00037), Alex Hubbe, Mark Hubbe. CC BY 4.0, 2019, for children
+- [What Are Biodiversity Hotspots?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00029), Melanie Merritt, Maria Eduarda Maldaner, Ana Maria Rocha de Almeida. CC BY 4.0, 2019, for children
+- [The Revolution of Ancient DNA—What Does Genetics Tell Us About the Past?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00024), Yoav Mathov, Liran Carmel. CC BY 4.0, 2019, for children
+- [Was Mesosaurus an Aquatic Animal? How Do We Know If an Ancient Species Was Aquatic or Terrestrial?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00039), Pablo Núñez Demarco, Melitta Meneghel, Michel Laurin et al.. CC BY 4.0, 2019, for children
+- [A Brief Account of Human Evolution for Young Minds](https://kids.frontiersin.org/articles/10.3389/frym.2019.00022), Theophile Godfraind, Regine Vercauteren Drubbel. CC BY 4.0, 2019, for children
+- [Plants Are Not Animals and Animals Are Not Plants, Right? Wrong! Tiny Creatures in the Ocean Can Be Both at Once!](https://kids.frontiersin.org/articles/10.3389/frym.2019.00048), Patricia M. Glibert, Aditee Mitra, Kevin J. Flynn et al.. CC BY 4.0, 2019, for children
+- [Species Interactions and Ants](https://kids.frontiersin.org/articles/10.3389/frym.2019.00053), Melissa R. L. Whitaker, Bonnie J. Stolzmann. CC BY 4.0, 2019, for children
+- [Why Does a Mother Have Sons or Daughters?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00066), Nicola Y. Khan. CC BY 4.0, 2019, for children
+- [How Having a Partner and a Family Changes the Stress Levels of Graylag Geese](https://kids.frontiersin.org/articles/10.3389/frym.2019.00068), Didone Frigerio, Francesca Hemetsberger, Claudia A. F. Wascher. CC BY 4.0, 2019, for children
+- [“Language of Life” of Nemo, Dory, and Their Marine Friends](https://kids.frontiersin.org/articles/10.3389/frym.2019.00067), Mahasweta Saha. CC BY 4.0, 2019, for children
+- [Resurrection Plants](https://kids.frontiersin.org/articles/10.3389/frym.2019.00073), Maria-Cecília Costa. CC BY 4.0, 2019, for children
+- [Cheating Beats Competing, For Parasitic Cuscuta Plants](https://kids.frontiersin.org/articles/10.3389/frym.2019.00074), Johnathan J. Dalzell. CC BY 4.0, 2019, for children
+- [Evolution in a Bottle](https://kids.frontiersin.org/articles/10.3389/frym.2019.00075), César Aguilar. CC BY 4.0, 2019, for children
+- [A Mussel's Life Around Deep-Sea Hydrothermal Vents](https://kids.frontiersin.org/articles/10.3389/frym.2019.00076), Sébastien Duperron, Sylvie M. Gaudron, Sven R. Laming. CC BY 4.0, 2019, for children
+- [Are City Kids Missing Out on Nature?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00071), Kathryn L. Hand, Claire Freeman, Philip Seddon et al.. CC BY 4.0, 2019, for children
+- [Who Cares? Parenting in Invertebrate Animals](https://kids.frontiersin.org/articles/10.3389/frym.2019.00078), Angela Chuang, Orlando Schwery. CC BY 4.0, 2019, for children
+- [How Can We All Help Conserve Nature?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00084), Marcia C. Muñoz, Mireia Valle, Rachel L. White et al.. CC BY 4.0, 2019, for children
+- [Human Activities Help Alien Species to Invade the Mediterranean Sea](https://kids.frontiersin.org/articles/10.3389/frym.2019.00097), Ioannis Giovos, Stelios Katsanevakis, Marta Coll et al.. CC BY 4.0, 2019, for children
+- [Why Do Some Humans Have Neanderthal DNA?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00104), Jente Ottenburghs. CC BY 4.0, 2019, for children
+- [Pangolins in Trouble](https://kids.frontiersin.org/articles/10.3389/frym.2019.00107), Sarah Heinrich, Joshua V. Ross, Phillip Cassey. CC BY 4.0, 2019, for children
+- [Ligers and Tigons and Grolars, Oh My! Hybridization, and How It Affects Biodiversity](https://kids.frontiersin.org/articles/10.3389/frym.2019.00113), Lila M. Colston-Nepali, Deborah M. Leigh. CC BY 4.0, 2019, for children
+- [Microbialites: What on Earth?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00112), Alfredo Yanez-Montalvo, Bernardo Águila, Elizabeth S. Gómez-Acata et al.. CC BY 4.0, 2019, for children
+- [Why Didn’t the Bird Cross the Road?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00109), Christopher D. Johnson, Daryl Evans, Darryl Jones. CC BY 4.0, 2019, for children
+- [How Seagrasses Secure Our Coastlines](https://kids.frontiersin.org/articles/10.3389/frym.2019.00114), Marco Fusi, Daniele Daffonchio. CC BY 4.0, 2019, for children
+- [Sharing Your Home With Arthropods](https://kids.frontiersin.org/articles/10.3389/frym.2019.00122), Matthew Alan Bertone. CC BY 4.0, 2019, for children
+- [The Mysterious Case of the Disappearing Javan Rhino: Using Clues From Rhinos’ Everyday Habits and Hobbies to Figure Out How to Help Them Recover](https://kids.frontiersin.org/articles/10.3389/frym.2019.00121), Erin Rose Harrington, Brian Daniel Gerber. CC BY 4.0, 2019, for children
+- [Discovering the Mysterious Spawning Habits of the Threatened Cowichan Lake lamprey](https://kids.frontiersin.org/articles/10.3389/frym.2019.00125), Joy Wade, Lindsay Dealy, Sean MacConnachie. CC BY 4.0, 2019, for children
+- [Fish, Algae, and Oysters: The Winning Trio in Aquaculture](https://kids.frontiersin.org/articles/10.3389/frym.2019.00131), Emmanuelle Roque D’Orbcastel, Elyse Boudin, Meng Li et al.. CC BY 4.0, 2019, for children
+- [The Evolution of Bacteria Can Produce Chimeric Creatures: The Case of Azotobacter vinelandii](https://kids.frontiersin.org/articles/10.3389/frym.2019.00135), Gloria Soberón-Chávez. CC BY 4.0, 2019, for children
+- [Why Are Coral Reefs Hotspots of Life in the Ocean?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00143), Nils Rädecker, Claudia Pogoreutz. CC BY 4.0, 2019, for children
+- [Bacteriophages: Viruses That Infect Bacteria](https://kids.frontiersin.org/articles/10.3389/frym.2019.00146), Colin Hill. CC BY 4.0, 2019, for children
+- [Do Not Swat the Wasp!](https://kids.frontiersin.org/articles/10.3389/frym.2019.00149), Seirian Sumner. CC BY 4.0, 2020, for children
+- [What Are Model Microorganisms?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00145), Edder D. Bustos-Diaz. CC BY 4.0, 2020, for children
+- [How Light Exposure Changes Bacterial Communities in Household Dust](https://kids.frontiersin.org/articles/10.3389/frym.2019.00148), Sam Rosenberg, Sue Ishaq, Julia May et al.. CC BY 4.0, 2020, for children
+- [What Can DNA in the Environment Tell Us About an Ecosystem?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00150), Lena Schallenberg, Susie A. Wood, Xavier Pochon et al.. CC BY 4.0, 2020, for children
+- [Meet Neo: Your Distant Cousin?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00155), Becca Peixotto, Marina C. Elliott. CC BY 4.0, 2020, for children
+- [Cycads: Ancient Plants With Bacteria Living in Their Roots](https://kids.frontiersin.org/articles/10.3389/frym.2019.00156), Fernando López Restrepo, Diego Garfias Gallegos, Pablo de Jesús Suarez Moo. CC BY 4.0, 2020, for children
+- [How Do We Choose Technologies to Study Marine Organisms in the Ocean?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00003), Emmanuel Boss, Sasha J. Kramer. CC BY 4.0, 2020, for children
+- [Corals Are Sick: Black Band Disease Is Attacking](https://kids.frontiersin.org/articles/10.3389/frym.2020.00006), Ghaida Hadaidi, Christian R. Voolstra. CC BY 4.0, 2020, for children
+- [Coral Reef Fish: Not Just a Matter of Beauty!](https://kids.frontiersin.org/articles/10.3389/frym.2020.00013), Elyse Boudin, Frédérique Carcaillet, Anne-Sophie Tribot et al.. CC BY 4.0, 2020, for children
+- [Flower Power: A Close Look at Plant Reproduction](https://kids.frontiersin.org/articles/10.3389/frym.2020.00008), Katherine E. Dahlhausen, David A. Coil, Luca Comai et al.. CC BY 4.0, 2020, for children
+- [What Wild Animals Do Kids Care About Most and Why Does It Matter?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00014), M. Nils Peterson, Hannah G. Shapiro, Kathryn T. Stevenson et al.. CC BY 4.0, 2020, for children
+- [Which Way to the Brain? A Parasite’s Favorite Entry Portals Into Fish](https://kids.frontiersin.org/articles/10.3389/frym.2020.00025), Gabrielle S. van Beest, Ana Born-Torrijos. CC BY 4.0, 2020, for children
+- [What Is a Fruit?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00027), Ellie Mendelson, Cecilia Zumajo-Cardona, Barbara Ambrose. CC BY 4.0, 2020, for children
+- [Conquering the World: The Invasion of the Red Swamp Crayfish](https://kids.frontiersin.org/articles/10.3389/frym.2020.00026), Francisco Javier Oficialdegui. CC BY 4.0, 2020, for children
+- [Treasure Reef: Revealing the Hidden Creatures of Coral Reefs](https://kids.frontiersin.org/articles/10.3389/frym.2020.00011), Jennifer Otoadese, Susana Carvalho. CC BY 4.0, 2020, for children
+- [Virginia Beached Sea Turtle Survey](https://kids.frontiersin.org/articles/10.3389/frym.2020.00038), Elyse Boudin, Bianca Santos, Frédérique Carcaillet et al.. CC BY 4.0, 2020, for children
+- [Cities: How Do Some Birds Thrive There?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00046), Nishant Kumar, Urvi Gupta, Yadvendradev V. Jhala et al.. CC BY 4.0, 2020, for children
+- [Learning About Whales by Listening for Their Calls](https://kids.frontiersin.org/articles/10.3389/frym.2020.00055), Rianna Burnham. CC BY 4.0, 2020, for children
+- [An Incredible Invisible World: How Microorganisms Could Take Care of Corals in Difficult Times](https://kids.frontiersin.org/articles/10.3389/frym.2020.00065), Phillipe Rosado, Natascha Varona, Jonathan A. Eisen et al.. CC BY 4.0, 2020, for children
+- [The Dark Ocean Is Full of Lights](https://kids.frontiersin.org/articles/10.3389/frym.2020.00069), Séverine Martini, Warren R. Francis. CC BY 4.0, 2020, for children
+- [A Unique Bellyful: Extraordinary Gut Microbes Help Herbivorous Fish Eat Seaweeds](https://kids.frontiersin.org/articles/10.3389/frym.2020.00058), Matthew D. Tietbohl, David Kamanda Ngugi, Michael L. Berumen. CC BY 4.0, 2020, for children
+- [The Process of Becoming a “Spider-Man”](https://kids.frontiersin.org/articles/10.3389/frym.2020.00083), Felix Simon Christian Quade, Natascha Turetzek. CC BY 4.0, 2020, for children
+- [Can Palm Oil Be Produced Without Affecting Biodiversity?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00086), Kirstie A. Goggin, Denis J. Murphy. CC BY 4.0, 2020, for children
+- [Red Sea Fishes That Travel Into the Deep Ocean Daily](https://kids.frontiersin.org/articles/10.3389/frym.2020.00085), Maria Ll. Calleja, Xosé Anxelu G. Morán. CC BY 4.0, 2020, for children
+- [Assessing Nature’s Contributions to People](https://kids.frontiersin.org/articles/10.3389/frym.2020.00098), Hyeonju Ryu, Luca Coscieme, Nils Droste et al.. CC BY 4.0, 2020, for children
+- [Was Tyrannosaurus rex a Ferocious Predator or a Wimp?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00101), Jack Thomas Rhodes Wilkin, David W. E. Hone. CC BY 4.0, 2020, for children
+- [Zombie Alert: How Does a Tiny Parasite Turn Crabs Into the Walking Dead?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00094), Khor Waiho, Hanafiah Fazhan. CC BY 4.0, 2020, for children
+- [Decomposition in Peatlands: Who Are the Players and What Affects Them?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00107), Carlos Barreto, Zoë Lindo. CC BY 4.0, 2020, for children
+- [Fishing Can Turn Big Fish Into Small Fish](https://kids.frontiersin.org/articles/10.3389/frym.2020.00112), Beatriz Diaz Pauli, Vitalija Bartuseviciute, Mikko Heino. CC BY 4.0, 2020, for children
+- [Tracking Birds: How a Little Backpack Could Affect the Life of a Wild Bird](https://kids.frontiersin.org/articles/10.3389/frym.2020.00116), Verena Puehringer-Sturmayr, Francesca Hemetsberger, Didone Frigerio. CC BY 4.0, 2020, for children
+- [Getting Big Cows by Feeding Their Tiny Microbes](https://kids.frontiersin.org/articles/10.3389/frym.2020.00117), Brooke A. Clemmons, Emma Hernandez-Sanabria. CC BY 4.0, 2020, for children
+- [What Our DNA Can Tell Us About the History of Humans](https://kids.frontiersin.org/articles/10.3389/frym.2020.00106), Leo Speidel, Clare Bycroft. CC BY 4.0, 2020, for children
+- [Exposure to Sunlight Affects the Body Temperatures of Sharks](https://kids.frontiersin.org/articles/10.3389/frym.2020.00126), Natascha Wosnick, Emygdio L. A. Monteiro-Filho, Neil Hammerschlag. CC BY 4.0, 2020, for children
+- [Microbes Help Predict More Efficient Cattle](https://kids.frontiersin.org/articles/10.3389/frym.2020.540393), Brooke A. Clemmons, Phillip R. Myer. CC BY 4.0, 2020, for children
+- [Can Animal Biodiversity Help the Climate?](https://kids.frontiersin.org/articles/10.3389/frym.2020.536333), Mar Sobral, Celia Arias-Vaquerizo, Kirsten M. Silvius et al.. CC BY 4.0, 2020, for children
+- [Can We Save the Beast by Conserving the Beauty?](https://kids.frontiersin.org/articles/10.3389/frym.2020.547740), Felix Gottschall, Erin K. Cameron, Inês S. Martins et al.. CC BY 4.0, 2020, for children
+- [Out of This World: From the Bottom of the Red Sea to the Red Planet](https://kids.frontiersin.org/articles/10.3389/frym.2020.545761), André Antunes. CC BY 4.0, 2020, for children
+- [How Having a Family Improves Digestion in Social Geese](https://kids.frontiersin.org/articles/10.3389/frym.2020.540008), Gudrun Gegendorfer, Didone Frigerio. CC BY 4.0, 2020, for children
+- [Armored Mites, Beetle Mites, or Moss Mites: The Fantastic World of Oribatida](https://kids.frontiersin.org/articles/10.3389/frym.2020.545263), Carlos Barreto, Zoë Lindo. CC BY 4.0, 2020, for children
+- [Looking for Earthworms in Deadwood](https://kids.frontiersin.org/articles/10.3389/frym.2020.547465), Frank Ashwood, Elena I. Vanguelova, Sue Benham et al.. CC BY 4.0, 2020, for children
+- [Marine Protected Areas: A Way to Protect Our Oceans](https://kids.frontiersin.org/articles/10.3389/frym.2020.529996), Emily S. Nocito, Cassandra Brooks. CC BY 4.0, 2020, for children
+- [Springtails—Worldwide Jumpers](https://kids.frontiersin.org/articles/10.3389/frym.2020.545370), Anton Potapov. CC BY 4.0, 2020, for children
+- [Sharing Electrons: An Extraordinary Friendship Between Bacteria](https://kids.frontiersin.org/articles/10.3389/frym.2020.543259), Julia M. Otte. CC BY 4.0, 2020, for children
+- [How Introduced Earthworms Alter Ecosystems](https://kids.frontiersin.org/articles/10.3389/frym.2020.534345), Malte Jochum, Nico Eisenhauer. CC BY 4.0, 2020, for children
+- [Epigenetics: Switching Genes On and Off](https://kids.frontiersin.org/articles/10.3389/frym.2020.554136), Maria-Cecilia D. Costa, Frank Johannes. CC BY 4.0, 2020, for children
+- [Learning More About Earthworms With Citizen Science](https://kids.frontiersin.org/articles/10.3389/frym.2020.548525), Victoria J. Burton, Erin K. Cameron. CC BY 4.0, 2021, for children
+- [Human Diet Evolution: Meat, Fire, and Tapeworms](https://kids.frontiersin.org/articles/10.3389/frym.2020.555342), Natalia Grube, Hector H. Garcia, George H. Perry. CC BY 4.0, 2021, for children
+- [The Agave Bat and Its Stinky Back Patch](https://kids.frontiersin.org/articles/10.3389/frym.2021.558728), Osiris Gaona, Carla Ximena Neri Barrios. CC BY 4.0, 2021, for children
+- [Natural Bacteria Killers: How Bacteriophages Find and Eliminate Their Hosts](https://kids.frontiersin.org/articles/10.3389/frym.2021.574664), Floricel Gonzalez, Birgit E. Scharf. CC BY 4.0, 2021, for children
+- [Do You Like to Breathe? Diatoms Can Help You With That!](https://kids.frontiersin.org/articles/10.3389/frym.2021.553748), Leena Virta, Alf Norkko. CC BY 4.0, 2021, for children
+- [Why Do Animals Live in Cities?](https://kids.frontiersin.org/articles/10.3389/frym.2021.566272), Seth B. Magle, Cria A. M. Kay, Jacqueline Buckley et al.. CC BY 4.0, 2021, for children
+- [On Darwin’s Steps: Citizen Science Can Help Keep an Eye on Alien Species](https://kids.frontiersin.org/articles/10.3389/frym.2021.520201), Ioannis Giovos, Anastasia Charitou, Eugenio Gervasini et al.. CC BY 4.0, 2021, for children
+- [Dung Beetles Help Keep Ecosystems Healthy](https://kids.frontiersin.org/articles/10.3389/frym.2021.583675), Paul Manning, Xin Rui Ong, Eleanor M. Slade. CC BY 4.0, 2021, for children
+- [Earthworms and Their Role in Greenhouse Gas Emissions](https://kids.frontiersin.org/articles/10.3389/frym.2021.562583), Pierre Ganault, Sacha Delmotte, Agnès Duhamet et al.. CC BY 4.0, 2021, for children
+- [Earthworms of the World](https://kids.frontiersin.org/articles/10.3389/frym.2021.547660), Helen R. P. Phillips, Erin K. Cameron, Nico Eisenhauer. CC BY 4.0, 2021, for children
+- [Good Vibes: What Happens When Monkeys Are Nice to Each Other?](https://kids.frontiersin.org/articles/10.3389/frym.2021.575499), Stuart Semple. CC BY 4.0, 2021, for children
+- [Koalas Give Tree Bark a Licking](https://kids.frontiersin.org/articles/10.3389/frym.2021.575280), Valentina S. A. Mella, John T. Van Stan. CC BY 4.0, 2021, for children
+- [How Does a Plant Cell Build a New Cell Wall When Dividing?](https://kids.frontiersin.org/articles/10.3389/frym.2021.570769), Mingqin Chang, Georgia Drakakaki. CC BY 4.0, 2021, for children
+- [Can Methane-Eating Bacteria in Drylands Help Us Reduce Greenhouse Gases?](https://kids.frontiersin.org/articles/10.3389/frym.2021.556361), Angela Lafuente, Concha Cano-Díaz. CC BY 4.0, 2021, for children
+- [Viruses—Agents of Change in the Oceans](https://kids.frontiersin.org/articles/10.3389/frym.2021.569372), Sarit Avrani, Daniel Sher. CC BY 4.0, 2021, for children
+- [How a Big City Reduced the Genetic Diversity of Coyotes](https://kids.frontiersin.org/articles/10.3389/frym.2021.563171), Anthony Adducci, Javier Monzón. CC BY 4.0, 2021, for children
+- [Flagship Species: Do They Help or Hurt Conservation?](https://kids.frontiersin.org/articles/10.3389/frym.2021.576035), Emily Moynes, Vishnu Prithiv Bhathe, Christina Brennan et al.. CC BY 4.0, 2021, for children
+- [The Dark Side of Fungi: How They Cause Diseases in Plants](https://kids.frontiersin.org/articles/10.3389/frym.2021.560315), Demetrio Marcianò, Chiara Mizzotti, Giuliana Maddalena et al.. CC BY 4.0, 2021, for children
+- [Water Bears—The Most Extreme Animals on The Planet (And in Space!)](https://kids.frontiersin.org/articles/10.3389/frym.2021.573691), Skander Elleuche. CC BY 4.0, 2021, for children
+- [The Hungry Snail, the Fragile Coral, and the Friendly Microbe](https://kids.frontiersin.org/articles/10.3389/frym.2021.573856), Yvan Bettarel, Elyse Boudin, Sébastien Halary et al.. CC BY 4.0, 2021, for children
+- [The Sparkling Tan: How Giant Clams Avoid Sunburns](https://kids.frontiersin.org/articles/10.3389/frym.2021.608617), Susann Rossbach, Sebastian Overmans, Ram C. Subedi et al.. CC BY 4.0, 2021, for children
+- [Who Feeds The Plants? Microbes!](https://kids.frontiersin.org/articles/10.3389/frym.2021.604096), Aline Lacaze, Antoine Zboralski, David L. Joly. CC BY 4.0, 2021, for children
+- [Rescue Rangers: How Bacteria Can Support Plants](https://kids.frontiersin.org/articles/10.3389/frym.2021.581832), Rocío Hernández-León, Yunuen Tapia-Torres. CC BY 4.0, 2021, for children
+- [Marsh Madness: Restoring Tidal Wetlands in Our Estuaries](https://kids.frontiersin.org/articles/10.3389/frym.2021.607674), Stacy Sherman, Rosemary Hartman. CC BY 4.0, 2021, for children
+- [Tiny Phytoplankton: The Most Powerful Organisms of the Oceans!](https://kids.frontiersin.org/articles/10.3389/frym.2021.600102), Patricia M. Glibert. CC BY 4.0, 2021, for children
+- [How Wetland Plants Deal With Stress](https://kids.frontiersin.org/articles/10.3389/frym.2021.611887), Taylor M. Sloey. CC BY 4.0, 2021, for children
+- [Are You a HAB Warrior?](https://kids.frontiersin.org/articles/10.3389/frym.2021.611282), Peggy W. Lehman, Tomofumi Kurobe, Timothy G. Otten et al.. CC BY 4.0, 2021, for children
+- [What Does Not Kill Can Weaken: How Herbicides Impact Fish In The San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2021.612966), Khiet Huynh, Tomofumi Kurobe, Marie Stillway et al.. CC BY 4.0, 2021, for children
+- [The Central Valley Salmonid Story: Six Million Years in the Making](https://kids.frontiersin.org/articles/10.3389/frym.2021.612814), Hilary Glenn, Stacie Fejtek, Jacob Rennert. CC BY 4.0, 2021, for children
+- [If You Give a Clam an Estuary: The Story of Potamocorbula](https://kids.frontiersin.org/articles/10.3389/frym.2021.599289), Kelly H. Shrader, Emily L. Zierdt Smith, Francis Parchaso et al.. CC BY 4.0, 2021, for children
+- [A Fish Story: Hot Water and Dangerous Behavior!](https://kids.frontiersin.org/articles/10.3389/frym.2021.612015), Brittany E. Davis, Ted Sommer, Nann A. Fangue et al.. CC BY 4.0, 2021, for children
+- [Black Sea Jellyfish: Shocking Newcomers to Suisun Marsh](https://kids.frontiersin.org/articles/10.3389/frym.2021.609315), Caroline L. Newell, John R. Durand, Mariah H. Meek et al.. CC BY 4.0, 2021, for children
+- [The Clever Strategies That Fishes Use to Survive in San Francisco’s Dynamic Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2021.608881), Rachel A. Fichman, Adi Khen, Malte Willmes et al.. CC BY 4.0, 2021, for children
+- [Balanced Lethal Systems: An Evolutionary Mystery](https://kids.frontiersin.org/articles/10.3389/frym.2021.632945), Willem R. M. Meilink, James France, Manon C. de Visser et al.. CC BY 4.0, 2021, for children
+- [Global Ocean Climate Change: Observing From Ships](https://kids.frontiersin.org/articles/10.3389/frym.2021.495240), Lynne D. Talley. CC BY 4.0, 2021, for children
+- [Estuaries, A Happy Place For Fish](https://kids.frontiersin.org/articles/10.3389/frym.2021.613862), Pedro Morais, Ester Dias. CC BY 4.0, 2021, for children
+- [Living Fossils: Sturgeon of the San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2021.612877), Page E. Vick, John T. Kelly. CC BY 4.0, 2021, for children
+- [Studying the Activity of Leaf-Litter Fauna: A Small World to Discover](https://kids.frontiersin.org/articles/10.3389/frym.2021.552700), Dolores Ruiz-Lupión, María Pilar Gavín-Centol, Jordi Moya-Laraño. CC BY 4.0, 2021, for children
+- [How Do Birds Sing Over City Noise?](https://kids.frontiersin.org/articles/10.3389/frym.2021.559702), Nyssa Kantorek, Abigail Searfoss, Nicole Creanza. CC BY 4.0, 2021, for children
+- [Can Plants Be Engineers?](https://kids.frontiersin.org/articles/10.3389/frym.2021.625070), J. Louise Conrad. CC BY 4.0, 2021, for children
+- [What Lives in the Ocean? An Introduction to the Biodiversity of the Red Sea](https://kids.frontiersin.org/articles/10.3389/frym.2021.571379), Marcelle M. Barreto, Marcela Herrera, Manuel Aranda. CC BY 4.0, 2021, for children
+- [Diary of Wimpy Fish: How to Grow Up in a Conservation Hatchery and Survive in the Real World](https://kids.frontiersin.org/articles/10.3389/frym.2021.612102), Amanda J. Finger, Daphne A. Gille, Nicole M. Kwan et al.. CC BY 4.0, 2021, for children
+- [Plant-Eating Nematodes and the Key to Fighting Them](https://kids.frontiersin.org/articles/10.3389/frym.2021.604175), Elisabeth Darling, Marisol Quintanilla-Tornel, Henry Chung. CC BY 4.0, 2021, for children
+- [Giving Good Bacteria to Chickens to Keep Humans From Getting Sick](https://kids.frontiersin.org/articles/10.3389/frym.2021.611302), Mary Mendoza, Rizwana Ali, Natalie Roberts et al.. CC BY 4.0, 2021, for children
+- [Small Shorebirds Feast On Green Slime To Fuel Their Long Migration](https://kids.frontiersin.org/articles/10.3389/frym.2021.611826), Laurie A. Hall, Susan E. W. De La Cruz, Isa Woo et al.. CC BY 4.0, 2021, for children
+- [Why Are Aquatic Worms Disappearing From Mumbai Bay in India?](https://kids.frontiersin.org/articles/10.3389/frym.2021.511988), Gobardhan Sahoo. CC BY 4.0, 2021, for children
+- [Why Do Animals Get Old and Die?](https://kids.frontiersin.org/articles/10.3389/frym.2021.530721), André C. R. Martins, Josh Mitteldorf. CC BY 4.0, 2021, for children
+- [Breathing in Birds and Crocodiles: What’s Different, What’s the Same, and Why Does It Matter?](https://kids.frontiersin.org/articles/10.3389/frym.2021.578360), Alexandra McCartney, Drake Mark, Noah Gedja et al.. CC BY 4.0, 2021, for children
+- [Animal Emotions—Do Animals Feel as We Do?](https://kids.frontiersin.org/articles/10.3389/frym.2021.622811), Annika Krause, Christian Nawroth. CC BY 4.0, 2021, for children
+- [Aliens From an Underwater World](https://kids.frontiersin.org/articles/10.3389/frym.2021.646539), Pedro Morais, João Encarnação, Maria Alexandra Teodósio et al.. CC BY 4.0, 2021, for children
+- [Rising From the Ashes: The Role of Fires in National Parks](https://kids.frontiersin.org/articles/10.3389/frym.2021.627635), Suzanne Sanders, Linda Mutch, Mark Wasser et al.. CC BY 4.0, 2021, for children
+- [Eating While the Eating’s Good: How Fire Creates a Magnet for Grazing Animals](https://kids.frontiersin.org/articles/10.3389/frym.2021.622451), Sherry A. Leis, Carol E. Baldwin. CC BY 4.0, 2021, for children
+- [What Is Genetic Diversity and Why Does it Matter?](https://kids.frontiersin.org/articles/10.3389/frym.2021.656168), Melissa Minter, Erica S. Nielsen, Colette Blyth et al.. CC BY 4.0, 2021, for children
+- [Crime Scene San Francisco: Who Is Responsible for the Disappearance of Delta Smelt?](https://kids.frontiersin.org/articles/10.3389/frym.2021.612548), Mallory E. Bedwell, Craig Stuart, Melinda R. Baerwald. CC BY 4.0, 2021, for children
+- [Discovery Of A Bone In Chimpanzee Hearts](https://kids.frontiersin.org/articles/10.3389/frym.2021.592105), Craig J. Sturrock, Kelly Stanford, Sophie Moittie et al.. CC BY 4.0, 2022, for children
+- [Fungi of the “Bark Side”](https://kids.frontiersin.org/articles/10.3389/frym.2021.643131), Donát Magyar, John T. Van Stan, Kandikere R. Sridhar. CC BY 4.0, 2022, for children
+- [What Are the Small Lumps I See on Some Plant Roots?](https://kids.frontiersin.org/articles/10.3389/frym.2021.660425), Fede Berckx, Katharina Pawlowski. CC BY 4.0, 2022, for children
+- [Wing Deformities in Monarch Butterflies in New Zealand: The Role of a Parasite and the Climate](https://kids.frontiersin.org/articles/10.3389/frym.2022.729916), Mariana Bulgarella, Philip J. Lester. CC BY 4.0, 2022, for children
+- [Helping Nature in the San Francisco Estuary Cope With Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2022.569350), Annika T. H. Keeley, Eva Bush, Dylan E. Chapple. CC BY 4.0, 2022, for children
+- [Murky Mysteries of Young Lamprey in the San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2022.612614), Pascale Ava Lake Goertler, Kimberly Sheena Holley, Nicole Aha Kwan. CC BY 4.0, 2022, for children
+- [The Smallest Animals in the Water: Tiny but Mighty](https://kids.frontiersin.org/articles/10.3389/frym.2022.625050), Monika Winder, April Hennessy, Arthur Barros. CC BY 4.0, 2022, for children
+- [Where the Young Fish Are: Monitoring for Conservation](https://kids.frontiersin.org/articles/10.3389/frym.2022.613306), Lauren J. Damon, Steven B. Slater. CC BY 4.0, 2022, for children
+- [Lung Lichens Face Challenges From Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2022.659341), Paolo Giordani, Renato Benesperi, Juri Nascimbene. CC BY 4.0, 2022, for children
+- [What Is a Leaf?](https://kids.frontiersin.org/articles/10.3389/frym.2022.659623), Ellie Mendelson, Cecilia Zumajo-Cardona, Barbara A. Ambrose. CC BY 4.0, 2022, for children
+- [Rhodoliths: Our “Rock-and-Rolling” Underwater Friends](https://kids.frontiersin.org/articles/10.3389/frym.2022.675695), Dimítri de Araújo Costa, Karina Massei, Ana Moura et al.. CC BY 4.0, 2022, for children
+- [Spies in the Deep: Ocean Landers Explore the Deep Sea](https://kids.frontiersin.org/articles/10.3389/frym.2022.612101), Haleigh T. Yang, Kevin Hardy, Nicholas C. Wegner et al.. CC BY 4.0, 2022, for children
+- [Are All Sponges Spongy?](https://kids.frontiersin.org/articles/10.3389/frym.2022.682878), Astrid Schuster, Brian W. Strehlow, Allison Perrigo. CC BY 4.0, 2022, for children
+- [Life in the Darkness of Caves](https://kids.frontiersin.org/articles/10.3389/frym.2022.657265), Stefano Mammola, Irene Frigo, Pedro Cardoso. CC BY 4.0, 2022, for children
+- [The Amazing Diversity of Cichlid Fishes](https://kids.frontiersin.org/articles/10.3389/frym.2022.544098), Isabel Santos Magalhaes, Antonia Geraldine Patricia Ford. CC BY 4.0, 2022, for children
+- [How Marine Heatwaves Impact Life in the Ocean](https://kids.frontiersin.org/articles/10.3389/frym.2022.712528), Élise Beaudin, Annalisa Bracco. CC BY 4.0, 2022, for children
+- [How Can the Microorganisms Living in Marine Sponges Help Us?](https://kids.frontiersin.org/articles/10.3389/frym.2022.640195), Beatriz de Carvalho Ribeiro, Isabelle Rodrigues Lopes, Bruno Francesco Rodrigues de Oliveira et al.. CC BY 4.0, 2022, for children
+- [Why Are Scientists Interested in Marine Sponges and Their Bacteria?](https://kids.frontiersin.org/articles/10.3389/frym.2022.664742), Gabriel Rodrigues Dias, Marianna Machado de Carvalho, Jéssyca Freitas-Silva et al.. CC BY 4.0, 2022, for children
+- [The Recovery of the American Peregrine Falcon in Alaska](https://kids.frontiersin.org/articles/10.3389/frym.2022.714834), David C. Payer, Melanie J. Flamme. CC BY 4.0, 2022, for children
+- [Volunteering In Monitoring Bird Behavior: Accuracy Matters!](https://kids.frontiersin.org/articles/10.3389/frym.2022.596181), Gudrun Gegendorfer, Julia Rittenschober, Helene Vesely et al.. CC BY 4.0, 2022, for children
+- [Plants Can “Speak” to Each Other](https://kids.frontiersin.org/articles/10.3389/frym.2022.658692), Abdulsami Hanano, Colette Murphy, Denis J. Murphy. CC BY 4.0, 2022, for children
+- [Can The Size of a Fish Mother Determine the Size of Her Offspring?](https://kids.frontiersin.org/articles/10.3389/frym.2022.667376), Emily M. Hamel, Margaret G. Roethler, Caitlin A. Tremewan et al.. CC BY 4.0, 2022, for children
+- [A Recipe for Plant Diversity in Subarctic Alaska](https://kids.frontiersin.org/articles/10.3389/frym.2022.703708), Sarah E. Stehn, Carl A. Roland. CC BY 4.0, 2022, for children
+- [Fishing for River Critters: the Importance of Wood as Bait](https://kids.frontiersin.org/articles/10.3389/frym.2022.705218), Kelsey Wilbanks, Damon L. Mullis, Checo Colón-Gaud. CC BY 4.0, 2022, for children
+- [The Forest Graveyard: The Importance of Dead Trees, Bark, and Water](https://kids.frontiersin.org/articles/10.3389/frym.2022.683643), Anna Klamerus-Iwan, Ewa Błońska, Jarosław Lasota et al.. CC BY 4.0, 2022, for children
+- [Bacteria Can Unlock an Essential Nutrient for Plants](https://kids.frontiersin.org/articles/10.3389/frym.2022.687784), Jackson R. Hall, Andrew W. Sher, Tamas Varga et al.. CC BY 4.0, 2022, for children
+- [Branchflows: Upside-Down Rivers Clinging to the Bark Above Our Heads](https://kids.frontiersin.org/articles/10.3389/frym.2022.612419), John T. Van Stan, Alexandra G. Ponette-González. CC BY 4.0, 2022, for children
+- [Trouble in the Forest: Whitebark Pine Trees, Mountain Pine Beetles, and Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2022.678082), Alzada Roche, Erin Shanahan, Jonathan Nesmith. CC BY 4.0, 2022, for children
+- [An Antarctic Alga That Can Survive The Extreme Cold](https://kids.frontiersin.org/articles/10.3389/frym.2022.740838), David R. Smith, Arthur Leung, Xi Zhang et al.. CC BY 4.0, 2022, for children
+- [Can a Guided Zoo Tour Improve Connection to Nature?](https://kids.frontiersin.org/articles/10.3389/frym.2022.662905), Matthias W. Kleespies, Paul W. Dierkes. CC BY 4.0, 2022, for children
+- [Protecting Our Oceans: Why the Definition of Biodiversity Matters](https://kids.frontiersin.org/articles/10.3389/frym.2022.688329), Lydia L. Bach, Mark Emmerson. CC BY 4.0, 2022, for children
+- [Cracking The Mystery Of Crater Lake’s Unique Newts](https://kids.frontiersin.org/articles/10.3389/frym.2022.719630), Andrew M. Ray, Stephen F. Spear, Scott F. Girdner et al.. CC BY 4.0, 2022, for children
+- [How Does Cultural Burning Impact Biodiversity?](https://kids.frontiersin.org/articles/10.3389/frym.2022.734864), Kira M. Hoffman, Amy Cardinal Christianson, Emma L. Davis et al.. CC BY 4.0, 2022, for children
+- [Using Conservation Planning to Create the Perfect Home for Ducks](https://kids.frontiersin.org/articles/10.3389/frym.2022.625080), Keiko Mertz, Aviv Karasov-Olson, Cliff Feldheim et al.. CC BY 4.0, 2022, for children
+- [Do Parks Help Forests?](https://kids.frontiersin.org/articles/10.3389/frym.2022.729784), John Paul Schmit, Kathryn Miller, Elizabeth R. Matthews et al.. CC BY 4.0, 2022, for children
+- [How Plants and Bacteria can Clean the Earth](https://kids.frontiersin.org/articles/10.3389/frym.2022.722958), Leila Ordukhani, Andrea Firrincieli, John L. Freeman et al.. CC BY 4.0, 2022, for children
+- [How Can We Use DNA to “See” Inside Microbes?](https://kids.frontiersin.org/articles/10.3389/frym.2022.716911), Gylis Booz Sosa, Ashley Weller, Catalina Lozano et al.. CC BY 4.0, 2022, for children
+- [Shielding Fish to Protect Whales and Fishers Income](https://kids.frontiersin.org/articles/10.3389/frym.2022.692106), Njaratiana Rabearisoa, Alice Arnau, Manon Bodin et al.. CC BY 4.0, 2022, for children
+- [Mr. and Mrs. Crab: How Can We Tell Them Apart?](https://kids.frontiersin.org/articles/10.3389/frym.2022.758890), Meng Hong Cheah, Hanafiah Fazhan, Rusydi Rozaimi et al.. CC BY 4.0, 2022, for children
+- [Using DNA to Predict How Fast Bacteria can Grow](https://kids.frontiersin.org/articles/10.3389/frym.2022.714713), JL Weissman, Shengwei Hou, Jed A. Fuhrman. CC BY 4.0, 2022, for children
+- [What Are Medusozoans, and Why Do They Sting?](https://kids.frontiersin.org/articles/10.3389/frym.2022.693108), José Agüero, Mariae C. Estrada-González, Leonela Rosales-Catalán et al.. CC BY 4.0, 2022, for children
+- [What’s the Buzz About Native Bees?](https://kids.frontiersin.org/articles/10.3389/frym.2022.713108), Jessica Rykken. CC BY 4.0, 2022, for children
+- [Journey Into Darkness: Microbes Living in Caves and Mines](https://kids.frontiersin.org/articles/10.3389/frym.2022.739199), Cesareo Saiz-Jimenez. CC BY 4.0, 2022, for children
+- [Tricking the Bees: How Some Flowers Cheat](https://kids.frontiersin.org/articles/10.3389/frym.2022.745098), João Marcelo Robazzi Bignelli Valente Aguiar. CC BY 4.0, 2022, for children
+- [When Ants Depend on Plants and Plants Depend on Ants](https://kids.frontiersin.org/articles/10.3389/frym.2022.811444), Finote Gijsman, Yorlenis González, Maikol Guevara et al.. CC BY 4.0, 2022, for children
+- [Cold-Loving Bacteria Can Survive in the Ice](https://kids.frontiersin.org/articles/10.3389/frym.2022.812556), Kristy Yi Wen Chang, Frederick Reinhart Tanoto, Adriana Lopes dos Santos. CC BY 4.0, 2022, for children
+- [The Wild and Wonderful World of Stream Bugs](https://kids.frontiersin.org/articles/10.3389/frym.2022.716573), Trey Simmons, Eric C. Dinger, E. William Schweiger. CC BY 4.0, 2022, for children
+- [How Healthy Is a Stream? Ask the Stream Bugs!](https://kids.frontiersin.org/articles/10.3389/frym.2022.716591), Eric C. Dinger, E. William Schweiger, Trey Simmons. CC BY 4.0, 2022, for children
+- [When Mediterranean Plant Diversity Profits From Wildfires](https://kids.frontiersin.org/articles/10.3389/frym.2022.810556), Amélie Fauché, Cécile Fleuriot, Solène Le Fur et al.. CC BY 4.0, 2022, for children
+- [FuzzyQ: A Tool to Measure Rare Species and Preserve Biodiversity](https://kids.frontiersin.org/articles/10.3389/frym.2022.745028), Juan A. Balbuena, Clara Monlleó-Borrull, Cristina Llopis-Belenguer et al.. CC BY 4.0, 2022, for children
+- [An Albino Deer in the Jungle: A Magical Creature and Where to Find Them](https://kids.frontiersin.org/articles/10.3389/frym.2022.734756), Raquel Ribeiro, Diogenes H. Siqueira-Silva. CC BY 4.0, 2022, for children
+- [The Mysterious Case of the Missing Razor Clams](https://kids.frontiersin.org/articles/10.3389/frym.2022.715425), Heather Coletti, Lizabeth Bowen, Brenda Ballachey et al.. CC BY 4.0, 2022, for children
+- [Why Are Some Plants Hairy?](https://kids.frontiersin.org/articles/10.3389/frym.2022.739393), Alejandro R. Vasquez, Ishveen Kaur, Rupesh Kariyat. CC BY 4.0, 2022, for children
+- [Egg Rejection: Getting Rid of a Parasite in the Nest](https://kids.frontiersin.org/articles/10.3389/frym.2022.653292), Juan Gabriel Martinez, Mercedes Molina-Morales, Marta Precioso et al.. CC BY 4.0, 2022, for children
+- [Who Are the Keepers of Microbial Biodiversity?](https://kids.frontiersin.org/articles/10.3389/frym.2022.742884), Marwa Zaarour, Jean-Luc Legras, Michel-Yves Mistou et al.. CC BY 4.0, 2022, for children
+- [Monitoring The Migrators: Tracking The Animals Passing Through Our Parks](https://kids.frontiersin.org/articles/10.3389/frym.2022.696621), Thomas J. Rodhouse, Sonya Daw. CC BY 4.0, 2022, for children
+- [Some Jellyfish Like It Hot!](https://kids.frontiersin.org/articles/10.3389/frym.2022.818464), Valentina Leoni, Nathan Cazelles, Noémie Duron et al.. CC BY 4.0, 2022, for children
+- [Do Lichens and Mosses Drink From Tree Bark?](https://kids.frontiersin.org/articles/10.3389/frym.2022.704022), Philipp Porada, Paolo Giordani. CC BY 4.0, 2022, for children
+- [Salt and Sugars May Help Overheating Corals](https://kids.frontiersin.org/articles/10.3389/frym.2022.708922), Hagen M. Gegner, Rúben M. Costa. CC BY 4.0, 2022, for children
+- [Indicator Species Reveal Environmental Health](https://kids.frontiersin.org/articles/10.3389/frym.2022.718606), Sophie Phillips, Martha Merson, Nickolay I. Hristov et al.. CC BY 4.0, 2022, for children
+- [Diversity and Disturbance: How Mussels and Sea Stars Strengthen the Rocky Intertidal Community](https://kids.frontiersin.org/articles/10.3389/frym.2022.715965), Elliot Hendry, Karah N. Ammann, Eric C. Dinger. CC BY 4.0, 2022, for children
+- [It Takes A Pack To Raise A Pup](https://kids.frontiersin.org/articles/10.3389/frym.2022.735160), Mathew Sorum, Jordan Pruszenski, Bridget L. Borg. CC BY 4.0, 2022, for children
+- [Mangrove Madness: What Are Mangroves and Why Do We Care About Them?](https://kids.frontiersin.org/articles/10.3389/frym.2022.716954), Kevin R. T. Whelan, Michelle C. Prats. CC BY 4.0, 2022, for children
+- [What Would the Child of a Human and a Neanderthal Look Like?](https://kids.frontiersin.org/articles/10.3389/frym.2022.652490), Kerryn A. Warren, Terrence B. Ritzman, Rebecca R. Ackermann. CC BY 4.0, 2022, for children
+- [The Weird and Wonderful World of Worms](https://kids.frontiersin.org/articles/10.3389/frym.2022.902248), Kara J. Gadeken, Erin Kiskaddon, Jenna M. Moore et al.. CC BY 4.0, 2022, for children
+- [Do Not Croak! A Story of Surviving Yellowstone’s Frigid Winters](https://kids.frontiersin.org/articles/10.3389/frym.2022.731041), Jana Cram, Ashelee Rasmussen, Debra Patla et al.. CC BY 4.0, 2022, for children
+- [Millions of Monarch Butterflies and the Quest to Count Them](https://kids.frontiersin.org/articles/10.3389/frym.2022.718328), Sophie Phillips, Martha Merson, Louise C. Allen et al.. CC BY 4.0, 2022, for children
+- [Snapping Shrimp and Their Crustaceous Cacophony](https://kids.frontiersin.org/articles/10.3389/frym.2022.856579), Cian Jones, Chiara Benvenuto, Paul Kendrick. CC BY 4.0, 2022, for children
+
+## business accounting
+
+- [Lean product design: A guide to using Lean Product Design on your project](https://github.com/18F/lean-product-design/tree/5450ca370e5aaba3a16a466423d7f81f5e3b12f0), 18F contributors. CC0
+- [Professional programming: A collection of learning resources for curious software engineers](https://github.com/charlax/professional-programming/tree/9fef332ee917dcff351f0e25182ba38be7198dfa), charlax contributors. MIT
+- [Open leadership training series: Best Practices Working Open](https://github.com/mozilla/open-leadership-training-series/tree/c056e8abca7db86510d9c61a6fa2cc2991d5974d), mozilla contributors. MIT
+- [Series: Lesson series for the Openscapes Champions program](https://github.com/Openscapes/series/tree/a578d936847814a5ae3ac316ae76da3a6f0a5bd7), Openscapes contributors. CC BY 4.0
+- [Modeling examples: Gurobi modeling examples](https://github.com/Gurobi/modeling-examples/tree/bf1c411a34ef3648b1bf16f6df78317b0f68729a), Gurobi contributors. Apache-2.0
+- [The Principles of Scientific Management](https://www.gutenberg.org/ebooks/6435), Taylor, Frederick Winslow. Public domain, 1911
+- [Accounting theory and practice, Volume 1 (of 3)](https://www.gutenberg.org/ebooks/70367), Kester, Roy B. (Roy Bernard). Public domain, 1917
+- [Accounting theory and practice, Volume 2 (of 3)](https://www.gutenberg.org/ebooks/70556), Kester, Roy B. (Roy Bernard). Public domain, 1918
+- [The clock that had no hands, and nineteen other essays about advertising](https://www.gutenberg.org/ebooks/29562), Kaufman, Herbert. Public domain, 1908
+- [The Psychology of Salesmanship](https://www.gutenberg.org/ebooks/41510), Atkinson, William Walker. Public domain, 1912
+- [On the Economy of Machinery and Manufactures](https://www.gutenberg.org/ebooks/4238), Babbage, Charles. Public domain, 1832
+- [Up To Date Business](https://www.gutenberg.org/ebooks/20531), Eaton, Seymour. Public domain, 1900
+- [Poster advertising](https://www.gutenberg.org/ebooks/71042), Hawkins, George Henry Edward. Public domain, 1910
+- [Importance of Leadership Style towards Quality of Care Measures in Healthcare Settings: A Systematic Review](https://europepmc.org/article/PMC/PMC5746707), Sfantou DF, Laliotis A, Patelarou AE et al.. CC BY, 2017
+- [Leadership and Teamwork in Trauma and Resuscitation](https://europepmc.org/article/PMC/PMC5017838), Ford K, Menchine M, Burner E et al.. CC BY, 2016
+- [Leadership Styles and Nurses' Job Satisfaction. Results of a Systematic Review](https://europepmc.org/article/PMC/PMC7915070), Specchia ML, Cozzolino MR, Carini E et al.. CC BY, 2021
+- [Social entrepreneurship in obesity prevention: A scoping review](https://europepmc.org/article/PMC/PMC9285950), Chia A, Ong J, Bundele A et al.. CC BY, 2022
+- [Engaging Leadership: How to Promote Work Engagement?](https://europepmc.org/article/PMC/PMC8578900), Schaufeli W. CC BY, 2021
+- [Clinical artificial intelligence quality improvement: towards continual monitoring and updating of AI algorithms in healthcare](https://europepmc.org/article/PMC/PMC9156743), Feng J, Phillips RV, Malenica I et al.. CC BY, 2022
+- [Success Factors of Medical Crowdfunding Campaigns: Systematic Review](https://europepmc.org/article/PMC/PMC8984822), Hou X, Wu T, Chen Z et al.. CC BY, 2022
+- [Interprofessional teamwork in the trauma setting: a scoping review](https://europepmc.org/article/PMC/PMC3826522), Courtenay M, Nancarrow S, Dawson D. CC BY, 2013
+- [Burnout and job satisfaction among critical care nurses in Saudi Arabia and their contributing factors: A scoping review](https://europepmc.org/article/PMC/PMC8363385), Alzailai N, Barriball L, Xyrichis A. CC BY, 2021
+- [Entrepreneurship in the twenty-first century](https://europepmc.org/article/PMC/PMC8493364), Haltiwanger J. CC BY, 2022
+- [Why Japanese workers show low work engagement: An item response theory analysis of the Utrecht Work Engagement scale](https://europepmc.org/article/PMC/PMC2990723), Shimazu A, Schaufeli WB, Miyanaka D et al.. CC BY, 2010
+- [Using a business model approach and marketing techniques for recruitment to clinical trials](https://europepmc.org/article/PMC/PMC3063210), McDonald AM, Treweek S, Shakur H et al.. CC BY, 2011
+- [An integrative review of leadership competencies and attributes in advanced nursing practice](https://europepmc.org/article/PMC/PMC6899698), Heinen M, van Oostveen C, Peters J et al.. CC BY, 2019
+
+## calculus analysis
+
+- [Sympy: A computer algebra system written in pure Python](https://github.com/sympy/sympy/tree/2602635f69bd95bfcc2e0cedf56f6de596d7a5a5), sympy contributors. BSD-3-Clause
+- [Numerical mooc: A course in numerical methods with Python for engineers and scientists: currently 5](https://github.com/numerical-mooc/numerical-mooc/tree/c2c22c81fef6246390274c7a26cc3436c2027a6b), numerical-mooc contributors. CC BY 4.0
+- [Calculus Made Easy](https://www.gutenberg.org/ebooks/33283), Thompson, Silvanus P. (Silvanus Phillips). Public domain, 1914
+- [Elementary Illustrations of the Differential and Integral Calculus](https://www.gutenberg.org/ebooks/39041), De Morgan, Augustus. Public domain, 1842
+- [Siyavula: Functions, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/functions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Functions, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/functions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Differential calculus, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/differential-calculus), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Functions, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/functions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Functions and relationships part 1, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/functions-and-relationships-part-1), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Functions and relationships part 2, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/functions-and-relationships-part-2), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Functions and relationships, mathematics grade 9](https://www.siyavula.com/read/za/mathematics/grade-9/functions-and-relationships), Siyavula and volunteers. CC BY 3.0
+- [Simple Equations Method (SEsM): An Effective Algorithm for Obtaining Exact Solutions of Nonlinear Differential Equations](https://europepmc.org/article/PMC/PMC9689199), Vitanov NK. CC BY, 2022
+- [Phenotypic Plasticity and Cell Fate Decisions in Cancer: Insights from Dynamical Systems Theory](https://europepmc.org/article/PMC/PMC5532606), Jia D, Jolly MK, Kulkarni P et al.. CC BY, 2017
+- [Kinetic modeling and parameter estimation of TSPO PET imaging in the human brain](https://europepmc.org/article/PMC/PMC8712306), Wimberley C, Lavisse S, Hillmer A et al.. CC BY, 2021
+- [Optimal Control Theory for Personalized Therapeutic Regimens in Oncology: Background, History, Challenges, and Opportunities](https://europepmc.org/article/PMC/PMC7290915), Jarrett AM, Faghihi D, Ii DAH et al.. CC BY, 2020
+- [Dynamical systems, attractors, and neural circuits](https://europepmc.org/article/PMC/PMC4930057), Miller P. CC BY, 2016
+- [Data Assimilation Methods for Neuronal State and Parameter Estimation](https://europepmc.org/article/PMC/PMC6085278), Moye MJ, Diekman CO. CC BY, 2018
+- [Restoration of motor function following spinal cord injury via optimal control of intraspinal microstimulation: toward a next generation closed-loop neural prosthesis](https://europepmc.org/article/PMC/PMC4166363), Grahn PJ, Mallory GW, Berry BM et al.. CC BY, 2014
+- [A dynamical systems account of sensorimotor contingencies](https://europepmc.org/article/PMC/PMC3664438), Buhrmann T, Di Paolo EA, Barandiaran X. CC BY, 2013
+- [Parameter estimation and uncertainty quantification using information geometry](https://europepmc.org/article/PMC/PMC9042578), Sharp JA, Browning AP, Burrage K et al.. CC BY, 2022
+- [Implementation and acceleration of optimal control for systems biology](https://europepmc.org/article/PMC/PMC8385371), Sharp JA, Burrage K, Simpson MJ. CC BY, 2021
+
+## chemistry
+
+- [The Discovery of Radium](https://www.gutenberg.org/ebooks/61622), Curie, Marie. Public domain, 1921
+- [Elements of Chemistry,: In a New Systematic Order, Containing all the Modern Discoveries](https://www.gutenberg.org/ebooks/30775), Lavoisier, Antoine Laurent. Public domain, 1790
+- [Chemistry](https://www.gutenberg.org/ebooks/79181), Appleton, John Howard. Public domain, 1888
+- [Siyavula: Acids, bases and neutral substances, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/acids,-bases-and-neutral-substances), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Matter and materials glossary, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/matter-and-materials-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Separating mixtures, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/separating-mixtures), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The periodic table of elements, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/the-periodic-table-of-elements), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Atoms, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/atoms), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Chemical reactions, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/chemical-reactions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Matter and materials glossary, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/matter-and-materials-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Particle model of matter, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/particle-model-of-matter), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Acids, bases and the ph value, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/acids,-bases-and-the-ph-value), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Chemical reactions, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/chemical-reactions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Matter and materials glossary, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/matter-and-materials-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Reactions of acids with bases, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/reactions-of-acids-with-bases), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Reactions of acids with metals, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/reactions-of-acids-with-metals), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Reactions of metals with oxygen, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/reactions-of-metals-with-oxygen), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Reactions of non metals with oxygen, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/reactions-of-non-metals-with-oxygen), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Chemical bonding, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/chemical-bonding), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Classification of matter, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/classification-of-matter), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Physical and chemical change, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/physical-and-chemical-change), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Quantitative aspects of chemical change, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/quantitative-aspects-of-chemical-change), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Reactions in aqueous solution, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/reactions-in-aqueous-solution), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Representing chemical change, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/representing-chemical-change), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: States of matter and the kinetic molecular theory, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/states-of-matter-and-the-kinetic-molecular-theory), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The atom, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/the-atom), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The periodic table, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/the-periodic-table), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Atomic combinations, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/atomic-combinations), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Energy and chemical change, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/energy-and-chemical-change), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Intermolecular forces, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/intermolecular-forces), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Quantitative aspects of chemical change, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/quantitative-aspects-of-chemical-change), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The lithosphere, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/the-lithosphere), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Types of reactions, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/types-of-reactions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Acids and bases, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/acids-and-bases), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Chemical equilibrium, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/chemical-equilibrium), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electrochemical reactions, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/electrochemical-reactions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Optical phenomena and properties of matter, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/optical-phenomena-and-properties-of-matter), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Organic molecules, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/organic-molecules), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Rate and extent of reaction, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/rate-and-extent-of-reaction), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The chemical industry, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/the-chemical-industry), Siyavula and volunteers. CC BY 3.0
+- [Toxicity of graphene-family nanoparticles: a general review of the origins and mechanisms](https://europepmc.org/article/PMC/PMC5088662), Ou L, Song B, Liang H et al.. CC BY, 2016
+- [Injectable hydrogels for cartilage and bone tissue engineering](https://europepmc.org/article/PMC/PMC5448314), Liu M, Zeng X, Ma C et al.. CC BY, 2017
+- [Photodegradation and photostabilization of polymers, especially polystyrene: review](https://europepmc.org/article/PMC/PMC4320144), Yousif E, Haddad R. CC BY, 2013
+- [Silver Nanoparticles: Synthesis, Characterization, Properties, Applications, and Therapeutic Approaches](https://europepmc.org/article/PMC/PMC5037809), Zhang XF, Liu ZG, Shen W et al.. CC BY, 2016
+- [Corrosion of Metallic Biomaterials: A Review](https://europepmc.org/article/PMC/PMC6384782), Eliaz N. CC BY, 2019
+- [Progress in the functional modification of graphene/graphene oxide: a review](https://europepmc.org/article/PMC/PMC9052494), Yu W, Sisi L, Haiyan Y et al.. CC BY, 2020
+- [Translational Applications of Hydrogels](https://europepmc.org/article/PMC/PMC8461619), Correa S, Grosskopf AK, Lopez Hernandez H et al.. CC BY, 2021
+- [Molecularly imprinted polymers: present and future prospective](https://europepmc.org/article/PMC/PMC3189760), Vasapollo G, Sole RD, Mergola L et al.. CC BY, 2011
+- [Hierarchically Nanostructured Transition Metal Oxides for Lithium-Ion Batteries](https://europepmc.org/article/PMC/PMC5867132), Zheng M, Tang H, Li L et al.. CC BY, 2018
+- [Advancements in cathode catalyst and cathode layer design for proton exchange membrane fuel cells](https://europepmc.org/article/PMC/PMC8514433), Sun Y, Polani S, Luo F et al.. CC BY, 2021
+- [Recent Progress in Energy-Driven Water Splitting](https://europepmc.org/article/PMC/PMC5441509), Tee SY, Win KY, Teo WS et al.. CC BY, 2017
+- [Electrocatalysts for Hydrogen Evolution in Alkaline Electrolytes: Mechanisms, Challenges, and Prospective Solutions](https://europepmc.org/article/PMC/PMC5827647), Mahmood N, Yao Y, Zhang JW et al.. CC BY, 2018
+- [Hydrogen Storage for Mobility: A Review](https://europepmc.org/article/PMC/PMC6630991), Rivard E, Trudeau M, Zaghib K. CC BY, 2019
+- [Pre-Lithiation Strategies for Next-Generation Practical Lithium-Ion Batteries](https://europepmc.org/article/PMC/PMC8224452), Jin L, Shen C, Wu Q et al.. CC BY, 2021
+- [Electricigens in the anode of microbial fuel cells: pure cultures versus mixed communities](https://europepmc.org/article/PMC/PMC6380051), Cao Y, Mu H, Liu W et al.. CC BY, 2019
+- [Recent Progress in Metal-Organic Frameworks for Applications in Electrocatalytic and Photocatalytic Water Splitting](https://europepmc.org/article/PMC/PMC5396165), Wang W, Xu X, Zhou W et al.. CC BY, 2017
+- [A review of new developments in the Friedel-Crafts alkylation - From green chemistry to asymmetric catalysis](https://europepmc.org/article/PMC/PMC2870981), Rueping M, Nachtsheim BJ. CC BY, 2010
+- [MALDI-TOF mass spectrometry: an emerging technology for microbial identification and diagnosis](https://europepmc.org/article/PMC/PMC4525378), Singhal N, Kumar M, Kanaujia PK et al.. CC BY, 2015
+- [A Review of Exosomal Isolation Methods: Is Size Exclusion Chromatography the Best Option?](https://europepmc.org/article/PMC/PMC7556044), Sidhom K, Obi PO, Saleem A. CC BY, 2020
+- [Ionic liquids: a brief history](https://europepmc.org/article/PMC/PMC5988633), Welton T. CC BY, 2018
+- [Green polymer chemistry: enzyme catalysis for polymer functionalization](https://europepmc.org/article/PMC/PMC6272675), Sen S, Puskas JE. CC BY, 2015
+- [Emerging applications for living crystallization-driven self-assembly](https://europepmc.org/article/PMC/PMC8179577), MacFarlane L, Zhao C, Cai J et al.. CC BY, 2021
+- [The present and future use of functional near-infrared spectroscopy (fNIRS) for cognitive neuroscience](https://europepmc.org/article/PMC/PMC6367070), Pinti P, Tachtsidis I, Hamilton A et al.. CC BY, 2020
+- [Green Chemistry Metrics with Special Reference to Green Analytical Chemistry](https://europepmc.org/article/PMC/PMC6272361), Tobiszewski M, Marć M, Gałuszka A et al.. CC BY, 2015
+- [Recommendations for performing, interpreting and reporting hydrogen deuterium exchange mass spectrometry (HDX-MS) experiments](https://europepmc.org/article/PMC/PMC6614034), Masson GR, Burke JE, Ahn NG et al.. CC BY, 2019
+- [Gas chromatography/mass spectrometry (GC/MS) remains a pre-eminent discovery tool in clinical steroid investigations even in the era of fast liquid chromatography tandem mass spectrometry (LC/MS/MS)](https://europepmc.org/article/PMC/PMC2941839), Krone N, Hughes BA, Lavery GG et al.. CC BY, 2010
+- [Network Science: From Chemistry to Digital Society](https://kids.frontiersin.org/articles/10.3389/frym.2019.00049), Frank Emmert-Streib, Matthias Dehmer. CC BY 4.0, 2019, for children
+- [Macromolecules, Actually: From Plastics to DNA](https://kids.frontiersin.org/articles/10.3389/frym.2019.00126), Alexander B. Cook, Lucka Bibic. CC BY 4.0, 2019, for children
+- [How Can Plastic on the Sea Surface Affect Our Climate?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00120), Luisa Galgani, Steven A. Loiselle. CC BY 4.0, 2020, for children
+- [A Moldy Way to Fight Infections—Through Metal Nanoparticles](https://kids.frontiersin.org/articles/10.3389/frym.2020.547529), Jessica Berry, Cristiane A. Ottoni, Marta Filipa Simões. CC BY 4.0, 2020, for children
+- [Neuroplasticity: The Brain Changes Over Time!](https://kids.frontiersin.org/articles/10.3389/frym.2020.522413), Daniel Menezes Guimarães, Bruna Valério-Gomes, Roberto Lent. CC BY 4.0, 2020, for children
+- [Bacteria and Chemicals in My Bottled Water?!](https://kids.frontiersin.org/articles/10.3389/frym.2021.608273), Helena de Oliveira Souza, Gabrielle Rabelo Quadra, Rafaela dos Santos Costa et al.. CC BY 4.0, 2021, for children
+- [Omega-3 Fatty Acids and Inflammation—You Are What You Eat!](https://kids.frontiersin.org/articles/10.3389/frym.2021.601068), Kathryn A. Wierenga, James J. Pestka. CC BY 4.0, 2021, for children
+- [Plastics and Plankton in Our Seas](https://kids.frontiersin.org/articles/10.3389/frym.2021.588638), Penelope K. Lindeque, Zara L. R. Botterell, Rachel L. Coppock et al.. CC BY 4.0, 2021, for children
+- [Is Fat Tissue “Plastic”?](https://kids.frontiersin.org/articles/10.3389/frym.2022.670492), Ana C. F. Soares, Rita E. Figueiredo, Fátima O. Martins et al.. CC BY 4.0, 2022, for children
+- [How Do Bacteria “See” Molecules Inside Themselves?](https://kids.frontiersin.org/articles/10.3389/frym.2022.686804), Andrew J. Knappenberger, David A. Hiller. CC BY 4.0, 2022, for children
+- [Scientists Spy on Treefrogs Using Plastic Pipes in Trees](https://kids.frontiersin.org/articles/10.3389/frym.2022.718524), Carolyn A. Carlson, Jane E. Carlson. CC BY 4.0, 2022, for children
+- [Do all Plastics Damage the Environment?](https://kids.frontiersin.org/articles/10.3389/frym.2022.722532), Leobardo Ottmar Palma Gallardo, Joel Alba Flores. CC BY 4.0, 2022, for children
+
+## earth environment
+
+- [Pythia foundations: Jupyterbook source for the Foundations collection](https://github.com/ProjectPythia/pythia-foundations/tree/9b946b155625d4afac6d68d66dd9948ca0beaa39), ProjectPythia contributors. Apache-2.0
+- [ClimateLaboratoryBook: JupyterBook source for The Climate Laboratory](https://github.com/brian-rose/ClimateLaboratoryBook/tree/54949abd4a260bbd1df304266a995672eaa676ab), brian-rose contributors. CC BY 4.0
+- [Oggm edu: Educational material about glaciers, powered by OGGM and MyBinder](https://github.com/OGGM/oggm-edu/tree/832f48a257d88731a7d478cb58ce95b655394866), OGGM contributors. BSD-3-Clause
+- [Mlgeo book: Instructor version of the GeoSMART curriculum book for ESS 469/569](https://github.com/geo-smart/mlgeo-book/tree/b78008600317ba6249897db38f7efc86f718a9a7), geo-smart contributors. MIT
+- [Geology](https://www.gutenberg.org/ebooks/35317), Geikie, James. Public domain, 1879
+- [Town Geology](https://www.gutenberg.org/ebooks/10251), Kingsley, Charles. Public domain, 1872
+- [Meteorology](https://www.gutenberg.org/ebooks/47059), Talman, Charles Fitzhugh. Public domain, 1922
+- [The Elements of Geology](https://www.gutenberg.org/ebooks/4204), Norton, William Harmon. Public domain, 1905
+- [Man and Nature; Or, Physical Geography as Modified by Human Action](https://www.gutenberg.org/ebooks/37957), Marsh, George P. (George Perkins). Public domain, 1864
+- [Scientists' warning to humanity: microorganisms and climate change](https://europepmc.org/article/PMC/PMC7136171), Cavicchioli R, Ripple WJ, Timmis KN et al.. CC BY, 2019
+- [Grapevine Responses to Heat Stress and Global Warming](https://europepmc.org/article/PMC/PMC7763569), Venios X, Korkas E, Nisiotou A et al.. CC BY, 2020
+- [The Relationship Between U.S. East Coast Sea Level and the Atlantic Meridional Overturning Circulation: A Review](https://europepmc.org/article/PMC/PMC6853260), Little CM, Hu A, Hughes CW et al.. CC BY, 2019
+- [Defining trait-based microbial strategies with consequences for soil carbon cycling under climate change](https://europepmc.org/article/PMC/PMC6908601), Malik AA, Martiny JBH, Brodie EL et al.. CC BY, 2020
+- [Updated Global Warming Potentials and Radiative Efficiencies of Halocarbons and Other Weak Atmospheric Absorbers](https://europepmc.org/article/PMC/PMC7518032), Hodnebrog Ø, Aamaas B, Fuglestvedt JS et al.. CC BY, 2020
+- [Predicting the response of molluscs to the impact of ocean acidification](https://europepmc.org/article/PMC/PMC3960890), Parker LM, Ross PM, O'Connor WA et al.. CC BY, 2013
+- [Groundwater Arsenic Contamination in the Ganga River Basin: A Future Health Danger](https://europepmc.org/article/PMC/PMC5858255), Chakraborti D, Singh SK, Rahman MM et al.. CC BY, 2018
+- [Interventions to help coral reefs under global change-A complex decision challenge](https://europepmc.org/article/PMC/PMC7449401), Anthony KRN, Helmstedt KJ, Bay LK et al.. CC BY, 2020
+- [Microplastics in freshwaters and drinking water: Critical review and assessment of data quality](https://europepmc.org/article/PMC/PMC6449537), Koelmans AA, Mohamed Nor NH, Hermsen E et al.. CC BY, 2019
+- [Embracing interactions in ocean acidification research: confronting multiple stressor scenarios and context dependence](https://europepmc.org/article/PMC/PMC5377028), Kroeker KJ, Kordas RL, Harley CD. CC BY, 2017
+- [Impact of landfill leachate contamination on surface and groundwater of Bangladesh: a systematic review and possible public health risks assessment](https://europepmc.org/article/PMC/PMC8164486), Parvin F, Tareq SM. CC BY, 2021
+- [Environmental and Health Impacts of Air Pollution: A Review](https://europepmc.org/article/PMC/PMC7044178), Manisalidis I, Stavropoulou E, Stavropoulos A et al.. CC BY, 2020
+- [A Detailed Review Study on Potential Effects of Microplastics and Additives of Concern on Human Health](https://europepmc.org/article/PMC/PMC7068600), Campanale C, Massarelli C, Savino I et al.. CC BY, 2020
+- [A catchment-scale perspective of plastic pollution](https://europepmc.org/article/PMC/PMC6850656), Windsor FM, Durance I, Horton AA et al.. CC BY, 2019
+- [Long-term air pollution exposure and cardio- respiratory mortality: a review](https://europepmc.org/article/PMC/PMC3679821), Hoek G, Krishnan RM, Beelen R et al.. CC BY, 2013
+- [Ecosystem services and agriculture: tradeoffs and synergies](https://europepmc.org/article/PMC/PMC2935121), Power AG. CC BY, 2010
+- [The Impact of Deforestation, Urbanization, and Changing Land Use Patterns on the Ecology of Mosquito and Tick-Borne Diseases in Central America](https://europepmc.org/article/PMC/PMC8781098), Ortiz DI, Piche-Ovares M, Romero-Vega LM et al.. CC BY, 2021
+- [Cylindrospermopsis raciborskii: review of the distribution, phylogeography, and ecophysiology of a global invasive species](https://europepmc.org/article/PMC/PMC4435233), Antunes JT, Leão PN, Vasconcelos VM. CC BY, 2015
+- [Cardiovascular health impacts of wildfire smoke exposure](https://europepmc.org/article/PMC/PMC7791832), Chen H, Samet JM, Bromberg PA et al.. CC BY, 2021
+- [Threats and knowledge gaps for ecosystem services provided by kelp forests: a northeast Atlantic perspective](https://europepmc.org/article/PMC/PMC3810891), Smale DA, Burrows MT, Moore P et al.. CC BY, 2013
+- [Does deforestation promote or inhibit malaria transmission in the Amazon? A systematic literature review and critical appraisal of current evidence](https://europepmc.org/article/PMC/PMC5413873), Tucker Lima JM, Vittor A, Rifai S et al.. CC BY, 2017
+- [Break it Down! How Scientists are Making Fuel Out of Plants](https://kids.frontiersin.org/articles/10.3389/frym.2015.00010), Celia E. S. Luterbacher, Jeremy S. Luterbacher. CC BY 4.0, 2015, for children
+- [Removing Harmful Greenhouse Gases from the Air Using Energy from Plants](https://kids.frontiersin.org/articles/10.3389/frym.2015.00014), Daniel L. Sanchez, Daniel M. Kammen. CC BY 4.0, 2015, for children
+- [Understanding Marine Microbes, the Driving Engines of the Ocean](https://kids.frontiersin.org/articles/10.3389/frym.2016.00001), Anna Kopf, Julia Schnetzer, Frank Oliver Glöckner. CC BY 4.0, 2016, for children
+- [Measuring the Methane Leaks to the Air from Three Large Natural Gas Production Regions](https://kids.frontiersin.org/articles/10.3389/frym.2016.00009), Jeff Peischl. CC BY 4.0, 2016, for children
+- [How Does Photosynthesis Take Place in Our Oceans?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00034), Tonmoy Ghosh, Sandhya Mishra. CC BY 4.0, 2017, for children
+- [Why Should We Worry About Sea Level Change?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00041), Martin J. Siegert. CC BY 4.0, 2017, for children
+- [Secret Gardens Under the Sea: What are Seagrass Meadows and Why are They Important?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00002), Leanne Claire Cullen-Unsworth, Benjamin Lawrence Jones, Richard Lilley et al.. CC BY 4.0, 2018, for children
+- [Studying the Seeds for Clouds at the CERN Research Labs](https://kids.frontiersin.org/articles/10.3389/frym.2017.00043), Hamish Gordon. CC BY 4.0, 2017, for children
+- [Does the Shape of a Volcano Reflect Its Personality?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00010), Luca Caricchi, Tom E. Sheldrake, Costanza Bonadonna. CC BY 4.0, 2018, for children
+- [Trucks versus Trains: How Does the Way We Get Our Stuff Affect Air Pollution?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00006), Alexandra Karambelas, Erica Bickford. CC BY 4.0, 2018, for children
+- [Is Throwing an Apple Core Out of the Car Littering?—Microbial Communities in Natural Composting](https://kids.frontiersin.org/articles/10.3389/frym.2018.00013), Michaeline B. N. Albright, Jennifer B. H. Martiny. CC BY 4.0, 2018, for children
+- [How Do Fruits Ripen?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00016), Kamaljit Moirangthem, Gregory Tucker. CC BY 4.0, 2018, for children
+- [How Do Trees Respond to Stress?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00033), Karina V. R. Schäfer, Dirk W. Vanderklein. CC BY 4.0, 2018, for children
+- [How Do We Measure Rainfall?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00038), Gires Auguste. CC BY 4.0, 2018, for children
+- [Does The Ocean Lose Its Breath?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00075), Carolin R. Löscher, Andreas Canfield. CC BY 4.0, 2019, for children
+- [Can Bacteria Living Underground Help Fight Climate Change?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00077), Andre Mu, John W. Moreau. CC BY 4.0, 2019, for children
+- [Staying Safe on a Surf Beach: What Are Rip Currents?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00033), Sebastian J. Pitman, Shari L. Gallop, Robert W. Brander. CC BY 4.0, 2019, for children
+- [What Is the Nitrogen Cycle and Why Is It Key to Life?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00041), Miriam R. Aczel. CC BY 4.0, 2019, for children
+- [How Does Ice Form in the Sea?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00079), Mirjam S. Glessmer. CC BY 4.0, 2019, for children
+- [How Can We Help to Prevent Medicines From Polluting the Environment?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00081), Helena De Oliveira Souza, Rafaela dos Santos Costa, Gabrielle Rabelo Quadra et al.. CC BY 4.0, 2019, for children
+- [When Water Swims in Water, Will it Float, or Will it Sink? Or: What Drives Currents in the Ocean?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00085), Mirjam S. Glessmer. CC BY 4.0, 2019, for children
+- [Fiery Ice—Gas Hydrates](https://kids.frontiersin.org/articles/10.3389/frym.2019.00096), Jess I. T. Hillman. CC BY 4.0, 2019, for children
+- [What Is Natural Rubber and Why Are We Searching for New Sources?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00100), Marina Arias, Peter J. van Dijk. CC BY 4.0, 2019, for children
+- [Harnessing the Heat Beneath Our Feet: Geothermal Energy](https://kids.frontiersin.org/articles/10.3389/frym.2019.00105), Susan Hamm, Elisabet Metcalfe. CC BY 4.0, 2019, for children
+- [The Role of Microorganisms in the Methane Cycle](https://kids.frontiersin.org/articles/10.3389/frym.2019.00133), Santiago Cadena, Francisco J. Cervantes, Luisa I. Falcón et al.. CC BY 4.0, 2019, for children
+- [Drought, Floods, Climate Change, and Forest Loss in the Amazon Region: A Present and Future Danger?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00147), Jose A. Marengo. CC BY 4.0, 2020, for children
+- [What Is Blue Carbon and Why Is It Important?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00154), David K. A. Barnes. CC BY 4.0, 2020, for children
+- [Marine Copepods, The Wildebeest of the Ocean](https://kids.frontiersin.org/articles/10.3389/frym.2020.00018), Daniel J. Mayor, Kathryn B. Cook, Thomas R. Anderson et al.. CC BY 4.0, 2020, for children
+- [What Is the Best Way to Take Care of Buildings?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00028), Jamie Filer, Steven Schuldt, Andrew Hoisington. CC BY 4.0, 2020, for children
+- [Converting Sunlight Into Fuel Using a Unique Miniature System](https://kids.frontiersin.org/articles/10.3389/frym.2020.00039), Lilac Amirav. CC BY 4.0, 2020, for children
+- [DVM: The World’s Biggest Game of Hide-and-Seek](https://kids.frontiersin.org/articles/10.3389/frym.2020.00044), Jennifer J. Freer, Laura Hobbs. CC BY 4.0, 2020, for children
+- [Is Too Much Fertilizer a Problem?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00063), Christopher J. Sedlacek, Andrew T. Giguere, Petra Pjevac. CC BY 4.0, 2020, for children
+- [Microbial Life Deep Under the Seafloor—A Story of Not Giving Up](https://kids.frontiersin.org/articles/10.3389/frym.2020.00070), Man-Yin Tsang, Fumio Inagaki. CC BY 4.0, 2020, for children
+- [The Polar Sea Ice Melts: What Happens to the Fish Under the Ice?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00091), Leif Christian Stige. CC BY 4.0, 2020, for children
+- [How Table Sugar Is Produced From Sugar Beets](https://kids.frontiersin.org/articles/10.3389/frym.2020.00108), Matheus Thomas Kuska, Sabine von Tiedemann, Anne-Katrin Mahlein. CC BY 4.0, 2020, for children
+- [Taming Lithium: Making Future Batteries Safer](https://kids.frontiersin.org/articles/10.3389/frym.2020.00118), David Rehnlund, Julia Maibach. CC BY 4.0, 2020, for children
+- [Life Inside and Under Frozen Seawater](https://kids.frontiersin.org/articles/10.3389/frym.2020.537335), David N. Thomas, Hermanni Kaartokallio. CC BY 4.0, 2020, for children
+- [A Battle for the Forest: Spruce Castles and Bark Beetle Attacks](https://kids.frontiersin.org/articles/10.3389/frym.2020.00121), Melissa H. Mageroy, Paal Krokene. CC BY 4.0, 2020, for children
+- [How Can Studying Mucus Protect Coral Reefs?](https://kids.frontiersin.org/articles/10.3389/frym.2020.527874), Jacqueline Rivera-Ortega, Patricia E. Thomé. CC BY 4.0, 2020, for children
+- [Why Krill Swarms Are Important to the Global Climate](https://kids.frontiersin.org/articles/10.3389/frym.2020.518995), Anna Belcher, Emma L. Cavan, Geraint A. Tarling. CC BY 4.0, 2020, for children
+- [The Fascinating World of Belowground Communication](https://kids.frontiersin.org/articles/10.3389/frym.2020.547590), Cristiana Ariotti, Elena Giuliano, Paolina Garbeva et al.. CC BY 4.0, 2020, for children
+- [Freezing in the Sun](https://kids.frontiersin.org/articles/10.3389/frym.2020.509101), Giulia Castellani, Gaëlle Veyssiere, Frank Kauker et al.. CC BY 4.0, 2020, for children
+- [Non-wetting Materials](https://kids.frontiersin.org/articles/10.3389/frym.2020.621808), Valeri Frumkin, Moran Bercovici. CC BY 4.0, 2020, for children
+- [How Greenhouse Gases Can Be Used to Store Energy](https://kids.frontiersin.org/articles/10.3389/frym.2020.527039), Thomas Ruh, Verena Pramhaas, Patrizia Bartl et al.. CC BY 4.0, 2020, for children
+- [How Rare Are Rare-Earth Elements in Living Things?](https://kids.frontiersin.org/articles/10.3389/frym.2020.526870), Rocío Bustillos-Cristales, Yagul Pedraza-Pérez, Luis Ernesto Fuentes-Ramírez. CC BY 4.0, 2021, for children
+- [The Movement of CO2 Through the Frozen World of Sea Ice](https://kids.frontiersin.org/articles/10.3389/frym.2020.516072), Odile Crabeck, Karley Campbell, Sebastien Moreau et al.. CC BY 4.0, 2021, for children
+- [Understanding Differences Between Lakes and Reservoirs](https://kids.frontiersin.org/articles/10.3389/frym.2020.513858), Penny Beames, Stephanie Renee Januchowski-Hartley. CC BY 4.0, 2021, for children
+- [Capturing and Reusing CO2 by Converting It To Rocks](https://kids.frontiersin.org/articles/10.3389/frym.2020.592018), Caleb M. Woodall, Isabella Piccione, Michela Benazzi et al.. CC BY 4.0, 2021, for children
+- [Tiny But Powerful: How Tiny Amounts of Certain Gases Can Make a Big Difference in the Earth’s Climate](https://kids.frontiersin.org/articles/10.3389/frym.2021.516417), Hanna Campen, Hermann W. Bange. CC BY 4.0, 2021, for children
+- [How Much CO2 Will We Have in the Air This Year?](https://kids.frontiersin.org/articles/10.3389/frym.2021.546522), Chris D. Jones, Richard A. Betts. CC BY 4.0, 2021, for children
+- [Protecting Our Climate by Turning CO2 Into Stone](https://kids.frontiersin.org/articles/10.3389/frym.2021.579895), Sandra Ó. Snæbjörnsdóttir, Katrín Steinþórsdóttir, Selja Ósk Snorradóttir et al.. CC BY 4.0, 2021, for children
+- [Does Plant Biodiversity Influence Nutrient Cycles?](https://kids.frontiersin.org/articles/10.3389/frym.2021.557532), Eva Koller-France, Wolfgang Wilcke, Yvonne Oelmann. CC BY 4.0, 2021, for children
+- [Powering Life in the Water: Phytoplankton in the San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2021.611976), Alexander E. Parker, Peggy W. Lehman. CC BY 4.0, 2021, for children
+- [Engineering Plants to Improve Their Immune System](https://kids.frontiersin.org/articles/10.3389/frym.2021.647187), Meirav Leibman-Markus, Maya Bar. CC BY 4.0, 2021, for children
+- [Estuaries, Human Beings, and the Future](https://kids.frontiersin.org/articles/10.3389/frym.2021.611371), Steven D. Culberson. CC BY 4.0, 2021, for children
+- [Toxic Meals for Seabirds and Seals: Monitoring Mercury in the San Francisco Bay](https://kids.frontiersin.org/articles/10.3389/frym.2021.611288), Jennifer Cossaboon, Shawn Acuña, Bruce G. Hammock et al.. CC BY 4.0, 2021, for children
+- [When Nature Gets Thirsty](https://kids.frontiersin.org/articles/10.3389/frym.2021.610018), Rebecca H. Weissinger, David Thoma, Alice Wondrak Biel. CC BY 4.0, 2021, for children
+- [How Do Bacteria Produce Energy From Sunlight in the Deep Ocean?](https://kids.frontiersin.org/articles/10.3389/frym.2021.706125), Yuval Kolodny, Yossi Paltiel, Nir Keren. CC BY 4.0, 2021, for children
+- [Keeping Fruits And Vegetables Fresh By Limiting Respiration And Transpiration](https://kids.frontiersin.org/articles/10.3389/frym.2021.576906), Graziele G. Bovi, Werner B. Herppich. CC BY 4.0, 2021, for children
+- [Goldilocks And The San Francisco Estuary: How Scientists Determine When Water Is “Just Right”](https://kids.frontiersin.org/articles/10.3389/frym.2021.612572), Morgan N. Martinez, Theodore M. Flynn. CC BY 4.0, 2021, for children
+- [The Life of Volcanic Rocks During and After an Eruption](https://kids.frontiersin.org/articles/10.3389/frym.2021.575178), Christina Brennan, Vishnu Prithiv Bhathe, Stephanie Ellis et al.. CC BY 4.0, 2021, for children
+- [The True Superheroes: Microorganisms Survive it All!](https://kids.frontiersin.org/articles/10.3389/frym.2021.567078), Julia M. Otte, Katja Laufer-Meiser. CC BY 4.0, 2021, for children
+- [Cod’s Journey Back Home—From Birth to Nursery](https://kids.frontiersin.org/articles/10.3389/frym.2021.622088), Clarissa Akemi Kajiya Endo, Frode B. Vikebø, Natalia A. Yaragina et al.. CC BY 4.0, 2021, for children
+- [A Mythic Labyrinth Inside Your Vehicle Prevents Gasoline Leakage](https://kids.frontiersin.org/articles/10.3389/frym.2021.563843), Joel Gutiérrez-Martínez, Nguyen Esmeralda López-Lozano. CC BY 4.0, 2021, for children
+- [What Can We Do to Address Climate Change?](https://kids.frontiersin.org/articles/10.3389/frym.2021.672854), Paloma Trascasa-Castro, Christopher J. Smith. CC BY 4.0, 2021, for children
+- [Fermentation: Humanity’s Oldest Biotechnological Tool](https://kids.frontiersin.org/articles/10.3389/frym.2021.568656), Iasmin Cartaxo Taveira, Karoline Maria Vieira Nogueira, Débora Lemos Gadelha de Oliveira et al.. CC BY 4.0, 2021, for children
+- [How the Earth Recycles](https://kids.frontiersin.org/articles/10.3389/frym.2021.599596), Christine Newville, Donna L. Whitney, Patricia Kang et al.. CC BY 4.0, 2021, for children
+- [How Might the Ocean Change in the Future?](https://kids.frontiersin.org/articles/10.3389/frym.2021.700622), Denise Tyemi Fukai, Anna Beatriz Jones Oaquim, Mauro Cirano. CC BY 4.0, 2021, for children
+- [Tipping Points: Climate Surprises](https://kids.frontiersin.org/articles/10.3389/frym.2021.703610), Sofia Palazzo Corner, Chris D. Jones. CC BY 4.0, 2021, for children
+- [What Goes Up Must Come Down: The Influence of Climate on Caribou Populations](https://kids.frontiersin.org/articles/10.3389/frym.2021.631372), Kyle Joly. CC BY 4.0, 2021, for children
+- [How do Scientists Use Sound to Count Fish in The Deep Sea?](https://kids.frontiersin.org/articles/10.3389/frym.2021.598169), Alina M. Wieczorek, Amanda Schadeberg, David G. Reid. CC BY 4.0, 2021, for children
+- [What Is Causing Our Climate To Change So Quickly Now?](https://kids.frontiersin.org/articles/10.3389/frym.2022.668763), Rita Nogherotto, Clara Burgard, Chris D. Jones. CC BY 4.0, 2022, for children
+- [What Might the Future Climate Look Like?](https://kids.frontiersin.org/articles/10.3389/frym.2022.715603), Kine Onsum Moseid, Stefan Hofer, Michael Schulz. CC BY 4.0, 2022, for children
+- [Keeping an Eye on Water Quality From the Sky](https://kids.frontiersin.org/articles/10.3389/frym.2022.619716), Francine H. Mejia, Christian E. Torgersen, Cédric G. Fichot. CC BY 4.0, 2022, for children
+- [Fish Love Floods: Benefits of Floodplains in San Francisco Estuary](https://kids.frontiersin.org/articles/10.3389/frym.2022.612799), Catarina Pien, Amanda Casby, Ted Sommer et al.. CC BY 4.0, 2022, for children
+- [Microbial Mats: Primitive Structures That Could Help us Find Life on Other Worlds](https://kids.frontiersin.org/articles/10.3389/frym.2022.654148), Santiago Cadena, Paula Maza-Márquez, Sandra I. Ramírez Jiménez et al.. CC BY 4.0, 2022, for children
+- [The Dangerous Disappearance of Delta Dirt](https://kids.frontiersin.org/articles/10.3389/frym.2022.613190), Dylan Stern, Dylan Chapple, Cory Copeland. CC BY 4.0, 2022, for children
+- [The World’S Tallest Trees Can “Drink” Fog!](https://kids.frontiersin.org/articles/10.3389/frym.2022.676645), Salli F. Dymond. CC BY 4.0, 2022, for children
+- [What Ice Cores can Tell us About Earth’s Past](https://kids.frontiersin.org/articles/10.3389/frym.2022.712036), Anne L. Myers, Alison S. Criscitiello. CC BY 4.0, 2022, for children
+- [Tree Bark: A Surprising and Diverse Reservoir for Water](https://kids.frontiersin.org/articles/10.3389/frym.2022.692203), Courtney M. Siegert, Anna Ilek. CC BY 4.0, 2022, for children
+- [How can Enzymes Help us With Manufacturing?](https://kids.frontiersin.org/articles/10.3389/frym.2022.684678), David Roura Padrosa, Francesca Paradisi. CC BY 4.0, 2022, for children
+- [Bacterial Biofilms: Did You Know They Can Help Us?](https://kids.frontiersin.org/articles/10.3389/frym.2022.626305), Diana Gudynaite, Sofia Arnaouteli, Natalie C. Bamford et al.. CC BY 4.0, 2022, for children
+- [Two Degrees Matters](https://kids.frontiersin.org/articles/10.3389/frym.2022.719108), Pamela J. Sousanes, Ken Hill, David K. Swanson. CC BY 4.0, 2022, for children
+- [How Trees Make Tea](https://kids.frontiersin.org/articles/10.3389/frym.2022.703704), Aron Stubbins, Kevin A. Ryan, John Van Stan. CC BY 4.0, 2022, for children
+- [How Will Climate Change Affect Where You Live?](https://kids.frontiersin.org/articles/10.3389/frym.2022.702690), Carolina Viceto, Pat Wongpan, Alexander D. Fraser. CC BY 4.0, 2022, for children
+- [Groundwater: Discovering Our Hidden Resource](https://kids.frontiersin.org/articles/10.3389/frym.2022.723116), Andrew Pearson, Philippa Aitchison-Earl. CC BY 4.0, 2022, for children
+- [How Do Plants Defend Themselves From Root-Eating Creatures?](https://kids.frontiersin.org/articles/10.3389/frym.2022.660701), Axel J. Touw, Nicole M. van Dam. CC BY 4.0, 2022, for children
+- [Getting the “Good Stuff” Out of Berry Leaves](https://kids.frontiersin.org/articles/10.3389/frym.2022.716531), Kar Yeen Chong, Marianne Su-Ling Brooks. CC BY 4.0, 2022, for children
+- [Where Do Ocean Microbes With Nitrogen-Breathing Superpowers Live?](https://kids.frontiersin.org/articles/10.3389/frym.2022.766134), Emily J. Zakem, Jonathan M. Lauderdale, Michael J. Follows. CC BY 4.0, 2022, for children
+- [How Much Carbon Dioxide Goes From the Air Into the Oceans?](https://kids.frontiersin.org/articles/10.3389/frym.2022.699983), Leonie Esters, Brian Ward. CC BY 4.0, 2022, for children
+- [Fish Ear Stones Offer Climate Change Clues In Alaska’s Lakes](https://kids.frontiersin.org/articles/10.3389/frym.2022.726495), Krista K. Bartz, Vanessa R. von Biela, Bryan A. Black et al.. CC BY 4.0, 2022, for children
+- [Understanding the Climate of Ancient Earth](https://kids.frontiersin.org/articles/10.3389/frym.2022.684983), Edward Armstrong, Alexander Farnsworth, Vittoria Lauretano et al.. CC BY 4.0, 2022, for children
+- [Good or Bad? The Double Face of Iron in Plants](https://kids.frontiersin.org/articles/10.3389/frym.2022.718162), Francesca Marzorati, Alessia Midali, Piero Morandini et al.. CC BY 4.0, 2022, for children
+- [Harnessing Sunlight to Purify Water and Generate Fuel](https://kids.frontiersin.org/articles/10.3389/frym.2022.727138), Makenzie T. Nord, Samuel K. Wolff, Tanner Rookard et al.. CC BY 4.0, 2022, for children
+- [How Does Photosynthesis Wake up in the Morning?](https://kids.frontiersin.org/articles/10.3389/frym.2022.785172), Hope Townsend, Avery Imes, Xin Wang. CC BY 4.0, 2022, for children
+- [The Impacts of Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2022.716479), Andrew J. Hartley, Ayesha Tandon. CC BY 4.0, 2022, for children
+- [Coastal Lagoons: Important Ecosystems](https://kids.frontiersin.org/articles/10.3389/frym.2022.637578), Badr El Mahrad, Alice Newton, Nicholas Murray. CC BY 4.0, 2022, for children
+- [How Warm Gulf Stream Water Sustains a Cold Underwater Waterfall](https://kids.frontiersin.org/articles/10.3389/frym.2022.765740), Stefanie Semper, Mirjam S. Glessmer, Kjetil Våge et al.. CC BY 4.0, 2022, for children
+- [How to Control Frustration in Materials](https://kids.frontiersin.org/articles/10.3389/frym.2022.773189), Yair Shokef. CC BY 4.0, 2022, for children
+- [The Environmental Impact of Home Deliveries](https://kids.frontiersin.org/articles/10.3389/frym.2022.746593), Lynette Cheah, Qiuhong Huang. CC BY 4.0, 2022, for children
+- [Using Microbes to Produce Hydrogen From Garbage](https://kids.frontiersin.org/articles/10.3389/frym.2022.793814), José de Jesús Montoya-Rosales, Elías Razo-Flores. CC BY 4.0, 2022, for children
+- [Linking Past to Present - How History, Hurricanes, and Humans Impact Florida’s Urban Forests](https://kids.frontiersin.org/articles/10.3389/frym.2022.749805), Brooke Anderson, Andrew K. Koeser, Allyson B. Salisbury et al.. CC BY 4.0, 2022, for children
+- [Designing Materials: Perovskites As Construction Kits](https://kids.frontiersin.org/articles/10.3389/frym.2022.741392), Thomas Ruh, Verena Pramhaas, Patrizia Bartl et al.. CC BY 4.0, 2022, for children
+- [Where Land and Sea Meet: Brown Bears and Sea Otters](https://kids.frontiersin.org/articles/10.3389/frym.2022.715993), Heather Coletti, Grant Hilderbrand, James Bodkin et al.. CC BY 4.0, 2022, for children
+- [Ocean Noise: The Human Footprint on Underwater Soundscapes](https://kids.frontiersin.org/articles/10.3389/frym.2022.903742), Ellen L. White, Nikhil Mistry, Paul R. White. CC BY 4.0, 2022, for children
+- [How quickly would we see the effects of changing greenhouse gas emissions?](https://kids.frontiersin.org/articles/10.3389/frym.2022.695527), Naveen Chandra, Yosuke Niwa. CC BY 4.0, 2022, for children
+- [How Do Organisms Affect and Respond to Climate Change?](https://kids.frontiersin.org/articles/10.3389/frym.2022.703195), Gayane Asatryan, Marie Harbott, Sara Todorović et al.. CC BY 4.0, 2022, for children
+- [A Sea of Colors](https://kids.frontiersin.org/articles/10.3389/frym.2022.818636), Rafael Gonçalves-Araujo, Colin A. Stedmon, Astrid Bracher. CC BY 4.0, 2022, for children
+- [Ecosystem Restoration: What, Why, How, and Where?](https://kids.frontiersin.org/articles/10.3389/frym.2022.856833), Connor T. Panter, Oliver Baines, Eve L. Draper et al.. CC BY 4.0, 2022, for children
+
+## economics finance
+
+- [JuMPTutorials.jl: Tutorials on using JuMP for mathematical optimization in Julia](https://github.com/jump-dev/JuMPTutorials.jl/tree/20410e4920bc1e3ea58736c89d9c0f8b73103d21), jump-dev contributors. MIT
+- [An Inquiry into the Nature and Causes of the Wealth of Nations](https://www.gutenberg.org/ebooks/3300), Smith, Adam. Public domain, 1776
+- [Principles of Political Economy](https://www.gutenberg.org/ebooks/30107), Mill, John Stuart. Public domain, 1848
+- [Essays on some unsettled Questions of Political Economy](https://www.gutenberg.org/ebooks/12004), Mill, John Stuart. Public domain, 1844
+- [Lombard Street](https://www.gutenberg.org/ebooks/4359), Bagehot, Walter. Public domain, 1873
+- [The Economic Consequences of the Peace](https://www.gutenberg.org/ebooks/15776), Keynes, John Maynard. Public domain, 1919
+- [The Principles of Economics, with Applications to Practical Problems](https://www.gutenberg.org/ebooks/40077), Fetter, Frank A. (Frank Albert). Public domain, 1904
+- [Siyavula: Finance and growth, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/finance-and-growth), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Finance growth and decay, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/finance-growth-and-decay), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Finance, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/finance), Siyavula and volunteers. CC BY 3.0
+- [Assessing the value of screening tools: reviewing the challenges and opportunities of cost-effectiveness analysis](https://europepmc.org/article/PMC/PMC6043991), Iragorri N, Spackman E. CC BY, 2018
+- [Use of health economic evaluation in the implementation and improvement science fields-a systematic literature review](https://europepmc.org/article/PMC/PMC6631608), Roberts SLE, Healey A, Sevdalis N. CC BY, 2019
+- [Conditional cash transfers and the creation of equal opportunities of health for children in low and middle-income countries: a literature review](https://europepmc.org/article/PMC/PMC5580215), Cruz RCS, Moura LBA, Soares Neto JJ. CC BY, 2017
+- [The longitudinal integrated database for health insurance and labour market studies (LISA) and its use in medical research](https://europepmc.org/article/PMC/PMC6451717), Ludvigsson JF, Svedberg P, Olén O et al.. CC BY, 2019
+- [A systematic review of studies eliciting willingness-to-pay per quality-adjusted life year: does it justify CE threshold?](https://europepmc.org/article/PMC/PMC4391853), Nimdet K, Chaiyakunapruk N, Vichansavakul K et al.. CC BY, 2015
+- [Economic Burden of Obesity: A Systematic Literature Review](https://europepmc.org/article/PMC/PMC5409636), Tremmel M, Gerdtham UG, Nilsson PM et al.. CC BY, 2017
+- [Effects of tobacco taxation and pricing on smoking behavior in high risk populations: a knowledge synthesis](https://europepmc.org/article/PMC/PMC3228562), Bader P, Boisclair D, Ferrence R. CC BY, 2011
+- [Assessing the value of orphan drugs using conventional cost-effectiveness analysis: Is it fit for purpose?](https://europepmc.org/article/PMC/PMC8981887), Postma MJ, Noone D, Rozenbaum MH et al.. CC BY, 2022
+- [A systematic review of instruments for measuring outcomes in economic evaluation within aged care](https://europepmc.org/article/PMC/PMC4640110), Bulamu NB, Kaambwa B, Ratcliffe J. CC BY, 2015
+- [Barriers and facilitators to implementation, uptake and sustainability of community-based health insurance schemes in low- and middle-income countries: a systematic review](https://europepmc.org/article/PMC/PMC5789675), Fadlallah R, El-Jardali F, Hemadi N et al.. CC BY, 2018
+- [The Impact of Environmental Sustainability Labels on Willingness-to-Pay for Foods: A Systematic Review and Meta-Analysis of Discrete Choice Experiments](https://europepmc.org/article/PMC/PMC8398923), Bastounis A, Buckell J, Hartmann-Boyce J et al.. CC BY, 2021
+- [Economic burden of antibiotic resistance in ESKAPE organisms: a systematic review](https://europepmc.org/article/PMC/PMC6692939), Zhen X, Lundborg CS, Sun X et al.. CC BY, 2019
+- [CVD Prevention Through Policy: a Review of Mass Media, Food/Menu Labeling, Taxation/Subsidies, Built Environment, School Procurement, Worksite Wellness, and Marketing Standards to Improve Diet](https://europepmc.org/article/PMC/PMC4569662), Afshin A, Penalvo J, Del Gobbo L et al.. CC BY, 2015
+- [Cost effectiveness analysis of disease-modifying antirheumatic drugs in rheumatoid arthritis. A systematic review literature](https://europepmc.org/article/PMC/PMC3228304), Benucci M, Saviola G, Manfredi M et al.. CC BY, 2011
+- [Behavioral trainings and manipulations to reduce delay discounting: A systematic review](https://europepmc.org/article/PMC/PMC6863952), Scholten H, Scheres A, de Water E et al.. CC BY, 2019
+- [Nudge strategies to improve healthcare providers' implementation of evidence-based guidelines, policies and practices: a systematic review of trials included within Cochrane systematic reviews](https://europepmc.org/article/PMC/PMC7329401), Yoong SL, Hall A, Stacey F et al.. CC BY, 2020
+- [Beyond stereotypes of adolescent risk taking: Placing the adolescent brain in developmental context](https://europepmc.org/article/PMC/PMC5626621), Romer D, Reyna VF, Satterthwaite TD. CC BY, 2017
+- [Understanding Risky Behavior: The Influence of Cognitive, Emotional and Hormonal Factors on Decision-Making under Risk](https://europepmc.org/article/PMC/PMC5285332), Kusev P, Purser H, Heilman R et al.. CC BY, 2017
+- [Personal financial incentives for changing habitual health-related behaviors: A systematic review and meta-analysis](https://europepmc.org/article/PMC/PMC4728181), Mantzari E, Vogt F, Shemilt I et al.. CC BY, 2015
+- [Delay Discounting in Established and Proposed Behavioral Addictions: A Systematic Review and Meta-Analysis](https://europepmc.org/article/PMC/PMC8661136), Weinsztok S, Brassard S, Balodis I et al.. CC BY, 2021
+- [A systematic review of school meal nudge interventions to improve youth food behaviors](https://europepmc.org/article/PMC/PMC7304192), Metcalfe JJ, Ellison B, Hamdi N et al.. CC BY, 2020
+- [The role of dopamine in risk taking: a specific look at Parkinson's disease and gambling](https://europepmc.org/article/PMC/PMC4038955), Clark CA, Dagher A. CC BY, 2014
+- [The description-experience gap: a challenge for the neuroeconomics of decision-making under uncertainty](https://europepmc.org/article/PMC/PMC7815421), Garcia B, Cerrotti F, Palminteri S. CC BY, 2021
+- [Financial incentives and coverage of child health interventions: a systematic review and meta-analysis](https://europepmc.org/article/PMC/PMC3847540), Bassani DG, Arora P, Wazny K et al.. CC BY, 2013
+- [Can Money Buy You a Better Brain? What Do You Think?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00013), Kristina Uban, Megan Herting, Elizabeth R. Sowell. CC BY 4.0, 2016, for children
+- [Human Riddles in Behavioral Economics](https://kids.frontiersin.org/articles/10.3389/frym.2022.1014522), Daniel Kahneman. CC BY 4.0, 2022, for children
+
+## engineering physical
+
+- [Riscv isa manual: RISC-V Instruction Set Manual](https://github.com/riscv/riscv-isa-manual/tree/39221914b914b1b35abd252ed25004176b4fd0cd), riscv contributors. CC BY 4.0
+- [IoT For Beginners: 12 Weeks, 24 Lessons, IoT for All!](https://github.com/microsoft/IoT-For-Beginners/tree/8b17c911d49f248207555779cf4c74347fed3820), microsoft contributors. MIT
+- [AeroPython: Classical Aerodynamics of potential flow using Python and Jupyter Notebooks](https://github.com/barbagroup/AeroPython/tree/06894fc237b0e477e47948ecf78e21ef8f0ed97d), barbagroup contributors. CC BY 4.0
+- [How it Works](https://www.gutenberg.org/ebooks/28553), Williams, Archibald. Public domain, 1906
+- [Steam Engines](https://www.gutenberg.org/ebooks/34701), Anonymous. Public domain, 1840
+- [Electricity](https://www.gutenberg.org/ebooks/72062), McCormick, W. H. (William Henry). Public domain, 1915
+- [Electricity for Boys](https://www.gutenberg.org/ebooks/22766), Zerbe, James Slough. Public domain, 1914
+- [Life in a Railway Factory](https://www.gutenberg.org/ebooks/40975), Williams, Alfred. Public domain, 1915
+- [The Effect of Angle and Velocity on Change of Direction Biomechanics: An Angle-Velocity Trade-Off](https://europepmc.org/article/PMC/PMC6132493), Dos'Santos T, Thomas C, Comfort P et al.. CC BY, 2018
+- [Quantitative Computed Tomography (QCT) derived Bone Mineral Density (BMD) in finite element studies: a review of the literature](https://europepmc.org/article/PMC/PMC5234499), Knowles NK, Reeves JM, Ferreira LM. CC BY, 2016
+- [Fatigue crack closure: a review of the physical phenomena](https://europepmc.org/article/PMC/PMC5445565), Pippan R, Hohenwarter A. CC BY, 2017
+- [Control strategies for active lower extremity prosthetics and orthotics: a review](https://europepmc.org/article/PMC/PMC4326520), Tucker MR, Olivier J, Pagel A et al.. CC BY, 2015
+- [Gait analysis methods: an overview of wearable and non-wearable systems, highlighting clinical applications](https://europepmc.org/article/PMC/PMC3958266), Muro-de-la-Herran A, Garcia-Zapirain B, Mendez-Zorrilla A. CC BY, 2014
+- [Biomechanics and mechanobiology of the bone matrix](https://europepmc.org/article/PMC/PMC9427992), Ma C, Du T, Niu X et al.. CC BY, 2022
+- [Application of Finite Element Analysis in Oral and Maxillofacial Surgery-A Literature Review](https://europepmc.org/article/PMC/PMC7411758), Lisiak-Myszke M, Marciniak D, Bieliński M et al.. CC BY, 2020
+- [3D printing for soft robotics - a review](https://europepmc.org/article/PMC/PMC5917433), Gul JZ, Sajid M, Rehman MM et al.. CC BY, 2018
+- [Hand Rehabilitation Robotics on Poststroke Motor Recovery](https://europepmc.org/article/PMC/PMC5688261), Yue Z, Zhang X, Wang J. CC BY, 2017
+- [Understanding and Resolving Failures in Human-Robot Interaction: Literature Review and Model Development](https://europepmc.org/article/PMC/PMC6013580), Honig S, Oron-Gilad T. CC BY, 2018
+- [The Use of Drones in Emergency Medicine: Practical and Legal Aspects](https://europepmc.org/article/PMC/PMC6913347), Konert A, Smereka J, Szarpak L. CC BY, 2019
+- [Emotion Recognition for Human-Robot Interaction: Recent Advances and Future Perspectives](https://europepmc.org/article/PMC/PMC7806093), Spezialetti M, Placidi G, Rossi S. CC BY, 2020
+- [A review on powder-based additive manufacturing for tissue engineering: selective laser sintering and inkjet 3D printing](https://europepmc.org/article/PMC/PMC5099820), Shirazi SF, Gharehkhani S, Mehrali M et al.. CC BY, 2015
+- [3D-printing techniques in a medical setting: a systematic literature review](https://europepmc.org/article/PMC/PMC5073919), Tack P, Victor J, Gemmel P et al.. CC BY, 2016
+- [Durability Performance of Geopolymer Concrete: A Review](https://europepmc.org/article/PMC/PMC8912412), Wong LS. CC BY, 2022
+- [Chitosan composites for bone tissue engineering--an overview](https://europepmc.org/article/PMC/PMC2953403), Venkatesan J, Kim SK. CC BY, 2010
+- [Welding Fumes, a Risk Factor for Lung Diseases](https://europepmc.org/article/PMC/PMC7177922), Riccelli MG, Goldoni M, Poli D et al.. CC BY, 2020
+- [3D Printing in Digital Prosthetic Dentistry: An Overview of Recent Developments in Additive Manufacturing](https://europepmc.org/article/PMC/PMC8125828), Schweiger J, Edelhoff D, Güth JF. CC BY, 2021
+- [Recent trends in bioinks for 3D printing](https://europepmc.org/article/PMC/PMC5889544), Gopinathan J, Noh I. CC BY, 2018
+- [The Ecology of Acidophilic Microorganisms in the Corroding Concrete Sewer Environment](https://europepmc.org/article/PMC/PMC5397505), Li X, Kappler U, Jiang G et al.. CC BY, 2017
+- [Fiber-Reinforced Polymer Composites: Manufacturing, Properties, and Applications](https://europepmc.org/article/PMC/PMC6835861), Rajak DK, Pagar DD, Menezes PL et al.. CC BY, 2019
+- [Advances in Ultrasonic Welding of Thermoplastic Composites: A Review](https://europepmc.org/article/PMC/PMC7142629), Bhudolia SK, Gohel G, Leong KF et al.. CC BY, 2020
+- [Progress on lead-free metal halide perovskites for photovoltaic applications: a review](https://europepmc.org/article/PMC/PMC5387038), Hoefler SF, Trimmel G, Rath T. CC BY, 2017
+- [Efficiency of bulk-heterojunction organic solar cells](https://europepmc.org/article/PMC/PMC3837184), Scharber MC, Sariciftci NS. CC BY, 2013
+- [A review of wearable sensors and systems with application in rehabilitation](https://europepmc.org/article/PMC/PMC3354997), Patel S, Park H, Bonato P et al.. CC BY, 2012
+- [Piezoelectric Materials for Energy Harvesting and Sensing Applications: Roadmap for Future Smart Materials](https://europepmc.org/article/PMC/PMC8425885), Mahapatra SD, Mohapatra PC, Aria AI et al.. CC BY, 2021
+- [Integrated Triboelectric Nanogenerators in the Era of the Internet of Things](https://europepmc.org/article/PMC/PMC6918099), Ahmed A, Hassan I, El-Kady MF et al.. CC BY, 2019
+- [BN Embedded Polycyclic π-Conjugated Systems: Synthesis, Optoelectronic Properties, and Photovoltaic Applications](https://europepmc.org/article/PMC/PMC6090378), Huang J, Li Y. CC BY, 2018
+- [Dye-Sensitized Solar Cells: Fundamentals and Current Status](https://europepmc.org/article/PMC/PMC6261913), Sharma K, Sharma V, Sharma SS. CC BY, 2018
+- [Gait analysis using wearable sensors](https://europepmc.org/article/PMC/PMC3304165), Tao W, Liu T, Zheng R et al.. CC BY, 2012
+- [Thermoelectric materials and applications for energy harvesting power generation](https://europepmc.org/article/PMC/PMC6454408), Petsagkourakis I, Tybrandt K, Crispin X et al.. CC BY, 2018
+- [Applications of Wireless Sensor Networks and Internet of Things Frameworks in the Industry Revolution 4.0: A Systematic Literature Review](https://europepmc.org/article/PMC/PMC8950945), Majid M, Habib S, Javed AR et al.. CC BY, 2022
+
+## geography places
+
+- [R raster vector geospatial: Introduction to Geospatial Raster and Vector Data with R](https://github.com/datacarpentry/r-raster-vector-geospatial/tree/91104bcdc6842c65b7e2017dbdd6f36532ac3717), datacarpentry contributors. CC BY 4.0
+- [Organization geospatial: Introduction to Geospatial Concepts (Curriculum Retired)](https://github.com/datacarpentry/organization-geospatial/tree/a057fbdcc16da696a666696f2367b4f584bc736f), datacarpentry contributors. CC BY 4.0
+- [Osmnx examples: Gallery of OSMnx tutorials, usage examples, and feature demonstrations.](https://github.com/gboeing/osmnx-examples/tree/c27b0d07eddb4658ee5a012837d0d4341738ca60), gboeing contributors. MIT
+- [Ppde642: USC urban data science course series in Python](https://github.com/gboeing/ppde642/tree/fb4119b4d47dfbe5f5858900f139640557c1fbdf), gboeing contributors. MIT
+- [Factbook.json: World Factbook Country Profiles in JSON  - Free Open Public Domain Data - No API Key](https://github.com/factbook/factbook.json/tree/b47e284fda8d051cddab5d60b41ebd72e6410442), factbook contributors. CC0
+- [Modern Geography](https://www.gutenberg.org/ebooks/40187), Newbigin, Marion I. (Marion Isabel). Public domain, 1911
+- [Physical Geography](https://www.gutenberg.org/ebooks/61652), Somerville, Mary. Public domain, 1848
+- [South](https://www.gutenberg.org/ebooks/5199), Shackleton, Ernest Henry, Sir. Public domain, 1919
+- [Farthest North, Vol. I](https://www.gutenberg.org/ebooks/30197), Nansen, Fridtjof. Public domain, 1897
+- [Farthest North, Vol. II](https://www.gutenberg.org/ebooks/34120), Nansen, Fridtjof. Public domain, 1897
+- [Home Geography for Primary Grades](https://www.gutenberg.org/ebooks/12228), Long, C. C.. Public domain, 1894
+- [Where We Live](https://www.gutenberg.org/ebooks/22911), Jacobs, Emilie Van Beil. Public domain, 1909
+- [Mathematical Geography](https://www.gutenberg.org/ebooks/31344), Johnson, Willis E. (Willis Ernest). Public domain, 1907
+- [History of Geography](https://www.gutenberg.org/ebooks/58349), Keltie, John Scott, Sir. Public domain, 1913
+- [Garden Cities of To-Morrow](https://www.gutenberg.org/ebooks/46134), Howard, Ebenezer, Sir. Public domain, 1902
+- [The Face of the Earth as Seen from the Air](https://www.gutenberg.org/ebooks/62068), Lee, Willis T. (Willis Thomas). Public domain, 1922
+- [Urbanization and Disease Emergence: Dynamics at the Wildlife-Livestock-Human Interface](https://europepmc.org/article/PMC/PMC5214842), Hassell JM, Begon M, Ward MJ et al.. CC BY, 2017
+- [Ectomycorrhizal Networks in the Anthropocene: From Natural Ecosystems to Urban Planning](https://europepmc.org/article/PMC/PMC9280895), Authier L, Violle C, Richard F. CC BY, 2022
+- [Urban green space cooling effect in cities](https://europepmc.org/article/PMC/PMC6458494), Aram F, Higueras García E, Solgi E et al.. CC BY, 2019
+- [Walkability, Overweight, and Obesity in Adults: A Systematic Review of Observational Studies](https://europepmc.org/article/PMC/PMC6747269), Paulo Dos Anjos Souza Barbosa J, Henrique Guerra P, de Oliveira Santos C et al.. CC BY, 2019
+- [Reemergence of Human Monkeypox and Declining Population Immunity in the Context of Urbanization, Nigeria, 2017-2020](https://europepmc.org/article/PMC/PMC8007331), Nguyen PY, Ajisegiri WS, Costantino V et al.. CC BY, 2021
+- [Finding the "Heart" in the Green: Conducting a Bibliometric Analysis to Emphasize the Need for Connecting Emotions with Biophilic Urban Planning](https://europepmc.org/article/PMC/PMC8471215), Tirri C, Swanson H, Meenar M. CC BY, 2021
+- [City planning policies to support health and sustainability: an international comparison of policy indicators for 25 cities](https://europepmc.org/article/PMC/PMC9906636), Lowe M, Adlakha D, Sallis JF et al.. CC BY, 2022
+- [Using Geographic Information Systems (GIS) to assess the role of the built environment in influencing obesity: a glossary](https://europepmc.org/article/PMC/PMC3141619), Thornton LE, Pearce JR, Kavanagh AM. CC BY, 2011
+- [Is Population Density Associated with Non-Communicable Disease in Western Developed Countries? A Systematic Review](https://europepmc.org/article/PMC/PMC8910328), Carnegie ER, Inglis G, Taylor A et al.. CC BY, 2022
+- [A Scoping Review of Spatial Analysis Approaches Using Health Survey Data in Sub-Saharan Africa](https://europepmc.org/article/PMC/PMC7246597), Manda S, Haushona N, Bergquist R. CC BY, 2020
+- [Unmanned Aerial Vehicle Remote Sensing for Field-Based Crop Phenotyping: Current Status and Perspectives](https://europepmc.org/article/PMC/PMC5492853), Yang G, Liu J, Zhao C et al.. CC BY, 2017
+- [Recent trends in movement ecology of animals and human mobility](https://europepmc.org/article/PMC/PMC9134608), Joo R, Picardi S, Boone ME et al.. CC BY, 2022
+- [A scoping review of geographic information systems in maternal health](https://europepmc.org/article/PMC/PMC4996913), Makanga PT, Schuurman N, von Dadelszen P et al.. CC BY, 2016
+- [Environmental drivers of Cheirogaleidae population density: Remarkable resilience of Madagascar's smallest lemurs to habitat degradation](https://europepmc.org/article/PMC/PMC8207435), Hending D. CC BY, 2021
+- [A Comprehensive Review on Water Quality Parameters Estimation Using Remote Sensing Techniques](https://europepmc.org/article/PMC/PMC5017463), Gholizadeh MH, Melesse AM, Reddi L. CC BY, 2016
+- [A Meta-Synthesis of Policy Recommendations Regarding Human Mobility in the Context of Climate Change](https://europepmc.org/article/PMC/PMC7764877), Nayna Schwerdtle P, Stockemer J, Bowen KJ et al.. CC BY, 2020
+- [The Unseen World in the River](https://kids.frontiersin.org/articles/10.3389/frym.2018.00004), Kestin Schulz, Mariya W. Smit, Lydie Herfort et al.. CC BY 4.0, 2018, for children
+- [Mapping the Oceans](https://kids.frontiersin.org/articles/10.3389/frym.2019.00025), Jess I. T. Hillman. CC BY 4.0, 2019, for children
+- [Making a Map of the Earth’s Magnetic Field](https://kids.frontiersin.org/articles/10.3389/frym.2019.00042), Ciarán D. Beggan. CC BY 4.0, 2019, for children
+- [The Carbon Story of a Melting Arctic](https://kids.frontiersin.org/articles/10.3389/frym.2019.00136), Johan C. Faust, Christian März, Sian F. Henley. CC BY 4.0, 2019, for children
+- [A Long Way From Home—Industrial Chemicals in the Arctic That Really Should Not Be There](https://kids.frontiersin.org/articles/10.3389/frym.2020.00002), Roxana Sühring, Miriam L. Diamond, Martin Scheringer et al.. CC BY 4.0, 2020, for children
+- [How Do We Track Changing Arctic Sea Ice?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00068), Olivia Lee. CC BY 4.0, 2020, for children
+- [Reduce, Reuse, Recycle in the Arctic Ocean With the Power of Microbes](https://kids.frontiersin.org/articles/10.3389/frym.2020.00090), Birthe Zäncker, Rowena F. Stern, Elliott L. Price et al.. CC BY 4.0, 2020, for children
+- [How Nutritious Will the Future Arctic Ocean Be?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00093), Pearse J. Buchanan, Robyn E. Tuerena, Alessandro Tagliabue et al.. CC BY 4.0, 2020, for children
+- [How Is Climate Change Affecting Marine Life in the Arctic?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00103), Michael R. Heath, Deborah Benkort, Andrew S. Brierley et al.. CC BY 4.0, 2020, for children
+- [The Arctic: An Upside-Down Ocean](https://kids.frontiersin.org/articles/10.3389/frym.2020.00105), Yueng Djern Lenn, Benjamin Lincoln, Markus Janout. CC BY 4.0, 2020, for children
+- [Virtual Reality: Using Computer Models to Learn About Arctic Climate Change](https://kids.frontiersin.org/articles/10.3389/frym.2020.00125), James Ward, Felipe S. Freitas, Katharine Hendry et al.. CC BY 4.0, 2020, for children
+- [Are Warm Ocean Currents Melting the Ice in Antarctica?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00124), Mirjam S. Glessmer, Nadine Steiger, Elin Darelius et al.. CC BY 4.0, 2020, for children
+- [The Future of the Arctic: What Does It Mean for Sea Ice and Small Creatures?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00097), Hanna M. Kauko, Mar Fernández-Méndez, Amelie Meyer et al.. CC BY 4.0, 2020, for children
+- [Colorless Windows That Transform Sunlight Into Electricity](https://kids.frontiersin.org/articles/10.3389/frym.2021.552439), Varun Vohra, Takashi Sano. CC BY 4.0, 2021, for children
+- [How Can We Use Ocean Energy to Generate Electricity?](https://kids.frontiersin.org/articles/10.3389/frym.2021.609510), M. Luisa Martínez, Rodolfo Silva, Janaina Garcia. CC BY 4.0, 2021, for children
+- [A Message in a Bottle From the North Pole–How Plastic Pollutes the Arctic Ocean](https://kids.frontiersin.org/articles/10.3389/frym.2021.613577), Lisa W. von Friesen, Nanna B. Hartmann, Geir W. Gabrielsen et al.. CC BY 4.0, 2021, for children
+- [How Do Dark Streams of Arctic Glacial Meltwater Affect Plankton?](https://kids.frontiersin.org/articles/10.3389/frym.2022.745930), Marlena Szeligowska, Déborah Benkort, Emilia Trudnowska et al.. CC BY 4.0, 2022, for children
+- [The Antarctic Ice Sheet–A Sleeping Giant?](https://kids.frontiersin.org/articles/10.3389/frym.2022.702643), Ricarda Winkelmann, Lena Nicola, Dirk Notz. CC BY 4.0, 2022, for children
+- [Nutrients in Mountain Lakes: How Much Is too Much?](https://kids.frontiersin.org/articles/10.3389/frym.2022.716512), Andrea M. Heard, James O. Sickman, Linda S. Mutch. CC BY 4.0, 2022, for children
+- [How Beavers Are Changing Arctic Landscapes and Earth’s Climate](https://kids.frontiersin.org/articles/10.3389/frym.2022.719051), Jonathan A. O’Donnell, Michael P. Carey, Brett A. Poulin et al.. CC BY 4.0, 2022, for children
+- [Fluffy Rivers: How Our Clothes Can Harm Rivers and The Oceans](https://kids.frontiersin.org/articles/10.3389/frym.2022.743943), Thomas Stanton, Matthew Johnson, Rachel Louise Gomes et al.. CC BY 4.0, 2022, for children
+- [Permafrost and Draining Lakes in Arctic Alaska](https://kids.frontiersin.org/articles/10.3389/frym.2022.692218), David K. Swanson. CC BY 4.0, 2022, for children
+- [Polar Amplification: Stronger Warming in the Arctic and Antarctic](https://kids.frontiersin.org/articles/10.3389/frym.2022.703805), Irina Gorodetskaya, Melanie Lauer, Theresa Kiszler. CC BY 4.0, 2022, for children
+
+## history politics
+
+- [The History of the Peloponnesian War](https://www.gutenberg.org/ebooks/7142), Thucydides. Public domain, 411 BCE
+- [The Prince](https://www.gutenberg.org/ebooks/1232), Machiavelli, Niccolò. Public domain, 1532
+- [Democracy in America — Volume 1](https://www.gutenberg.org/ebooks/815), Tocqueville, Alexis de. Public domain, 1835
+- [Democracy in America — Volume 2](https://www.gutenberg.org/ebooks/816), Tocqueville, Alexis de. Public domain, 1840
+- [Autobiography of Benjamin Franklin](https://www.gutenberg.org/ebooks/20203), Franklin, Benjamin. Public domain, 1791
+- [Narrative of the Life of Frederick Douglass, an American Slave](https://www.gutenberg.org/ebooks/23), Douglass, Frederick. Public domain, 1845
+- [Up from Slavery](https://www.gutenberg.org/ebooks/2376), Washington, Booker T.. Public domain, 1901
+- [The French Revolution](https://www.gutenberg.org/ebooks/71551), Mallet, Charles Edward, Sir. Public domain, 1893
+- [Young Folks' History of Rome](https://www.gutenberg.org/ebooks/16667), Yonge, Charlotte M. (Charlotte Mary). Public domain, 1878
+- [Common Sense](https://www.gutenberg.org/ebooks/147), Paine, Thomas. Public domain, 1776
+- [The Writings of Thomas Paine — Volume 2 (1779-1792): The Rights of Man](https://www.gutenberg.org/ebooks/3742), Paine, Thomas. Public domain, 1791
+- [Twelve Years a Slave](https://www.gutenberg.org/ebooks/45631), Northup, Solomon. Public domain, 1853
+- [Incidents in the Life of a Slave Girl, Written by Herself](https://www.gutenberg.org/ebooks/11030), Jacobs, Harriet A. (Harriet Ann). Public domain, 1861
+- [The Case for India](https://www.gutenberg.org/ebooks/12820), Besant, Annie. Public domain, 1917
+- [Third class in Indian railways](https://www.gutenberg.org/ebooks/24461), Gandhi, Mahatma. Public domain, 1917
+- [Back to the Future: Lessons Learned From the 1918 Influenza Pandemic](https://europepmc.org/article/PMC/PMC6187080), Short KR, Kedzierska K, van de Sandt CE. CC BY, 2018
+- [Ancient DNA and the rewriting of human history: be sparing with Occam's razor](https://europepmc.org/article/PMC/PMC4707776), Haber M, Mezzavilla M, Xue Y et al.. CC BY, 2016
+- [Camphor--a fumigant during the Black Death and a coveted fragrant wood in ancient Egypt and Babylon--a review](https://europepmc.org/article/PMC/PMC6270224), Chen W, Vermaak I, Viljoen A. CC BY, 2013
+- [Medical Care or Disciplinary Discourses? Preventive Measures against the Black Death in Late Medieval Paris: A Brief Review](https://europepmc.org/article/PMC/PMC5395523), Hong YJ, Park SH. CC BY, 2017
+
+## language literature writing
+
+- [Styleguide: Style guides for Google-originated open-source projects](https://github.com/google/styleguide/tree/54aad34238e976293a6fe1a52ac72abd61dc9f6f), google contributors. CC BY 3.0
+- [Content guide: 18F Content Guide](https://github.com/18F/content-guide/tree/66441b70f91fee31a2fb82bf072f91510c4be0fc), 18F contributors. CC0
+- [Plainlanguage.gov: A resource to help federal employees write in plain language and comply with the Plain](https://github.com/GSA/plainlanguage.gov/tree/72adc55f3c65fdacf69a76de98959cf32a3bdd80), GSA contributors. CC0
+- [An English Grammar](https://www.gutenberg.org/ebooks/14006), Baskervill, William Malone. Public domain, 1895
+- [Composition-Rhetoric](https://www.gutenberg.org/ebooks/12088), Brooks, Stratton D. (Stratton Duluth). Public domain, 1911
+- [Pride and Prejudice](https://www.gutenberg.org/ebooks/1342), Austen, Jane. Public domain, 1813
+- [The Adventures of Sherlock Holmes](https://www.gutenberg.org/ebooks/1661), Doyle, Arthur Conan. Public domain, 1892
+- [The Hungry Stones, and Other Stories](https://www.gutenberg.org/ebooks/2518), Tagore, Rabindranath. Public domain, 1916
+- [Aesop's Fables; a new translation](https://www.gutenberg.org/ebooks/11339), Aesop. Public domain, 1912
+- [The Poetics of Aristotle](https://www.gutenberg.org/ebooks/1974), Aristotle. Public domain, 335 BCE
+- [Alice's Adventures in Wonderland](https://www.gutenberg.org/ebooks/11), Carroll, Lewis. Public domain, 1865
+- [The Art of Public Speaking](https://www.gutenberg.org/ebooks/16317), Esenwein, J. Berg (Joseph Berg). Public domain, 1915
+- [A Study of Poetry](https://www.gutenberg.org/ebooks/8221), Perry, Bliss. Public domain, 1920
+- [The effect of linguistic comprehension instruction on generalized language and reading comprehension skills: A systematic review](https://europepmc.org/article/PMC/PMC8356536), Rogde K, Hagen ÅM, Melby-Lervåg M et al.. CC BY, 2019
+- [Bilingualism and Cognitive Reserve: A Critical Overview and a Plea for Methodological Innovations](https://europepmc.org/article/PMC/PMC4709424), Calvo N, García AM, Manoiloff L et al.. CC BY, 2015
+- [Procedural learning is impaired in dyslexia: evidence from a meta-analysis of serial reaction time studies](https://europepmc.org/article/PMC/PMC3784964), Lum JA, Ullman MT, Conti-Ramsden G. CC BY, 2013
+- [The ubiquity of frequency effects in first language acquisition](https://europepmc.org/article/PMC/PMC4531466), Ambridge B, Kidd E, Rowland CF et al.. CC BY, 2015
+- [A complementary systems account of word learning: neural and behavioural evidence](https://europepmc.org/article/PMC/PMC2846311), Davis MH, Gaskell MG. CC BY, 2009
+- [Neural pathways for visual speech perception](https://europepmc.org/article/PMC/PMC4248808), Bernstein LE, Liebenthal E. CC BY, 2014
+- [A Review on Systems-Based Sensory Gloves for Sign Language Recognition State of the Art between 2007 and 2017](https://europepmc.org/article/PMC/PMC6069389), Ahmed MA, Zaidan BB, Zaidan AA et al.. CC BY, 2018
+- [The mystery of language evolution](https://europepmc.org/article/PMC/PMC4019876), Hauser MD, Yang C, Berwick RC et al.. CC BY, 2014
+- [Plasticity, Variability and Age in Second Language Acquisition and Bilingualism](https://europepmc.org/article/PMC/PMC5857581), Birdsong D. CC BY, 2018
+- [Prevalence of Developmental Dyslexia in Primary School Children: A Systematic Review and Meta-Analysis](https://europepmc.org/article/PMC/PMC8870220), Yang L, Li C, Li X et al.. CC BY, 2022
+- [Music and early language acquisition](https://europepmc.org/article/PMC/PMC3439120), Brandt A, Gebrian M, Slevc LR. CC BY, 2012
+- [The misuse of colour in science communication](https://europepmc.org/article/PMC/PMC7595127), Crameri F, Shephard GE, Heron PJ. CC BY, 2020
+- [Storytelling as a Research Tool Used to Explore Insights and as an Intervention in Public Health: A Systematic Narrative Review](https://europepmc.org/article/PMC/PMC8592844), McCall B, Shallcross L, Wilson M et al.. CC BY, 2021
+- [Assessing the Plain Language Planner for Communication About Common Palliative Care Medications](https://europepmc.org/article/PMC/PMC6167079), Wittenberg E, Ferrell B, Goldsmith J. CC BY, 2017
+- [The Internet and science communication: blurring the boundaries](https://europepmc.org/article/PMC/PMC3234032), Warden R. CC BY, 2010
+- [Digital Storytelling for Health-Related Outcomes in Older Adults: Systematic Review](https://europepmc.org/article/PMC/PMC8792772), Stargatt J, Bhar S, Bhowmik J et al.. CC BY, 2022
+- [The Functional Neuroanatomy of Developmental Dyslexia Across Languages and Writing Systems](https://europepmc.org/article/PMC/PMC7012805), Richlan F. CC BY, 2020
+- [How Digital Storytelling Applied in Health Profession Education: A Systematized Review](https://europepmc.org/article/PMC/PMC8106744), Mojtahedzadeh R, Mohammadi A, Hossein Emami A et al.. CC BY, 2021
+- [An Integrative Review Considering the Impact of Storytelling and Sharing Interventions in Stroke](https://europepmc.org/article/PMC/PMC8234102), Alawafi R, Rosewilliam S, Soundy A. CC BY, 2021
+- [The Brain and Language: How Our Brains Communicate](https://kids.frontiersin.org/articles/10.3389/frym.2014.00014), Jens Brauer. CC BY 4.0, 2014, for children
+- [The Reading Brain](https://kids.frontiersin.org/articles/10.3389/frym.2015.00005), Tanja Kassuba, Sabine Kastner. CC BY 4.0, 2015, for children
+- [Getting Lost in a Book: The Science of Reading Comprehension](https://kids.frontiersin.org/articles/10.3389/frym.2015.00015), Angela Nyhout, Agnieszka M. Fecica, Daniela K. O’Neill. CC BY 4.0, 2015, for children
+- [Does the Brain Read Chinese or Spanish the Same Way It Reads English?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00026), Nicole J. Conrad. CC BY 4.0, 2016, for children
+- [How We Read Emotions from Faces](https://kids.frontiersin.org/articles/10.3389/frym.2017.00011), Marianna Pogosyan, Jan Benjamin Engelmann. CC BY 4.0, 2017, for children
+- [How Do Little Kids Learn Language?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00045), Casey Lew-Williams, Adriana Weisleder. CC BY 4.0, 2017, for children
+- [Size Doesn’t Matter—What Can Handwriting Tell Us About the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00018), Naama Kadmon Harpaz, Tamar Flash. CC BY 4.0, 2018, for children
+- [Reading vs. Playing on a Tablet: Do They have Different Effects on the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00066), Tzipi Horowitz-Kraus. CC BY 4.0, 2018, for children
+- [How Do We Choose Words When We Speak?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00036), Elizabeth Jane Anderson, Stephanie Kathleen Ries. CC BY 4.0, 2019, for children
+- [What Did Language Grow From? Ape Hands, Mouths, or Both?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00061), Kristen Marie Gillespie-Lynch, Emily Sue Savage-Rumbaugh, Heidi Lyn et al.. CC BY 4.0, 2019, for children
+- [How Can You Get Better at Learning a Foreign Language?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00042), Charles E. Rojas, Elise W. M. Hopman, Maryellen C. MacDonald. CC BY 4.0, 2020, for children
+- [Why Do Some Children Struggle to Read?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00061), Eva Kimel, Merav Ahissar. CC BY 4.0, 2020, for children
+- [Want to Train Your Brain? Read This Article!](https://kids.frontiersin.org/articles/10.3389/frym.2020.00071), Dietsje Jolles, Linda Van Leijenhorst. CC BY 4.0, 2020, for children
+- [Forty-Two or Two-and-Forty: Learning Maths in Different Languages](https://kids.frontiersin.org/articles/10.3389/frym.2020.00084), Julia Bahnmueller, Hans-Christoph Nuerk, Krzysztof Cipora. CC BY 4.0, 2020, for children
+- [How Can We Learn Foreign Language Vocabulary More Easily?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00089), Brian Mathias, Christian Andrä, Katja M. Mayer et al.. CC BY 4.0, 2020, for children
+- [Developmental Dyslexia: When the Brain Struggles to Read](https://kids.frontiersin.org/articles/10.3389/frym.2020.538176), Gabrielle-Ann A. Torre, Cameron C. McKay. CC BY 4.0, 2020, for children
+- [Aphasia: How Our Language System Can “Break”](https://kids.frontiersin.org/articles/10.3389/frym.2022.626477), Maria V. Ivanova, Nina F. Dronkers. CC BY 4.0, 2022, for children
+- [Why Handwriting is Good for Your Brain](https://kids.frontiersin.org/articles/10.3389/frym.2022.623953), Daniel J. Plebanek, Karin H. James. CC BY 4.0, 2022, for children
+- [Left or Right? How Attention and Reading Develop Together](https://kids.frontiersin.org/articles/10.3389/frym.2022.734161), Patricia Maria Hoyos, Na Yeon Kim, Sabine Kastner. CC BY 4.0, 2022, for children
+
+## law ethics
+
+- [Opensource.guide: Community guides for open source creators](https://github.com/github/opensource.guide/tree/c97bd849cce0a13cc67228975294bbbadc1beb41), github contributors. CC BY 4.0
+- [Scihub manuscript: Manuscript for the Sci-Hub Coverage Study](https://github.com/greenelab/scihub-manuscript/tree/b7a5c3f80d23ecb53de321822e2a2239209e01c7), greenelab contributors. CC BY 4.0
+- [The Common Law](https://www.gutenberg.org/ebooks/2449), Holmes, Oliver Wendell. Public domain, 1881
+- [The Magna Carta](https://www.gutenberg.org/ebooks/10000), Anonymous. Public domain, 1215
+- [The Nicomachean ethics of Aristotle](https://www.gutenberg.org/ebooks/8438), Aristotle. Public domain, 340 BCE
+- [Fundamental Principles of the Metaphysic of Morals](https://www.gutenberg.org/ebooks/5682), Kant, Immanuel. Public domain, 1785
+- [Utilitarianism](https://www.gutenberg.org/ebooks/11224), Mill, John Stuart. Public domain, 1863
+- [Jurisprudence](https://www.gutenberg.org/ebooks/71297), Salmond, John W. (John William), Sir. Public domain, 1902
+- [International Law. A Treatise. Volume 1 (of 2): Peace. Second Edition](https://www.gutenberg.org/ebooks/41046), Oppenheim, L. (Lassa). Public domain, 1912
+- [The Future of International Law](https://www.gutenberg.org/ebooks/33302), Oppenheim, L. (Lassa). Public domain, 1911
+- [Studies in history and jurisprudence, volume 1 (of 2)](https://www.gutenberg.org/ebooks/78300), Bryce, James Bryce, Viscount. Public domain, 1901
+- [The United States Constitution](https://www.gutenberg.org/ebooks/5), United States. Public domain, 1787
+- [The United States Bill of Rights](https://www.gutenberg.org/ebooks/2), United States. Public domain, 1791
+- [A Vindication of the Rights of Woman](https://www.gutenberg.org/ebooks/3420), Wollstonecraft, Mary. Public domain, 1792
+- [A contribution to set a legal framework for biofertilisers](https://europepmc.org/article/PMC/PMC4108841), Malusá E, Vassilev N. CC BY, 2014
+- [Assessment of the Effects of Economic Sanctions on Iranians' Right to Health by Using Human Rights Impact Assessment Tool: A Systematic Review](https://europepmc.org/article/PMC/PMC5953521), Kokabisaghi F. CC BY, 2018
+- [Data Sharing Under the General Data Protection Regulation: Time to Harmonize Law and Research Ethics?](https://europepmc.org/article/PMC/PMC7968961), Vlahou A, Hallinan D, Apweiler R et al.. CC BY, 2021
+- [Antimicrobial Silver in Medicinal and Consumer Applications: A Patent Review of the Past Decade (2007⁻2017)](https://europepmc.org/article/PMC/PMC6315945), Sim W, Barnard RT, Blaskovich MAT et al.. CC BY, 2018
+- [Fusarium Toxins in Cereals: Occurrence, Legislation, Factors Promoting the Appearance and Their Management](https://europepmc.org/article/PMC/PMC6274039), Ferrigo D, Raiola A, Causin R. CC BY, 2016
+- [Legal and Ethical Consideration in Artificial Intelligence in Healthcare: Who Takes Responsibility?](https://europepmc.org/article/PMC/PMC8963864), Naik N, Hameed BMZ, Shetty DK et al.. CC BY, 2022
+- [Privacy protections to encourage use of health-relevant digital data in a learning health system](https://europepmc.org/article/PMC/PMC7782585), McGraw D, Mandl KD. CC BY, 2021
+- [What is the impact of intellectual property rules on access to medicines? A systematic review](https://europepmc.org/article/PMC/PMC9013034), Tenni B, Moir HVJ, Townsend B et al.. CC BY, 2022
+- [Call for a dedicated European legal framework for bacteriophage therapy](https://europepmc.org/article/PMC/PMC3950567), Verbeken G, Pirnay JP, Lavigne R et al.. CC BY, 2014
+- [Trans health care from a depathologization and human rights perspective](https://europepmc.org/article/PMC/PMC7031999), Suess Schwend A. CC BY, 2020
+- [International data-sharing norms: from the OECD to the General Data Protection Regulation (GDPR)](https://europepmc.org/article/PMC/PMC6132662), Phillips M. CC BY, 2018
+- [Participants' understanding of informed consent in clinical trials over three decades: systematic review and meta-analysis](https://europepmc.org/article/PMC/PMC4371493), Tam NT, Huy NT, Thoa le TB et al.. CC BY, 2015
+- [How do we know that research ethics committees are really working? The neglected role of outcomes assessment in research ethics review](https://europepmc.org/article/PMC/PMC2324094), Coleman CH, Bouësseau MC. CC BY, 2008
+- [Ethical issues in stem cell research and therapy](https://europepmc.org/article/PMC/PMC4097842), King NM, Perrin J. CC BY, 2014
+- [Genome editing with the CRISPR-Cas system: an art, ethics and global regulatory perspective](https://europepmc.org/article/PMC/PMC7336378), Zhang D, Hussain A, Manghwar H et al.. CC BY, 2020
+- [Is it possible to overcome issues of external validity in preclinical animal research? Why most animal models are bound to fail](https://europepmc.org/article/PMC/PMC6223056), Pound P, Ritskes-Hoitinga M. CC BY, 2018
+- [The reality of informed consent: empirical studies on patient comprehension-systematic review](https://europepmc.org/article/PMC/PMC7807905), Pietrzykowski T, Smilowska K. CC BY, 2021
+- [Research Ethics with Gender and Sexually Diverse Persons](https://europepmc.org/article/PMC/PMC7559910), Henrickson M, Giwa S, Hafford-Letchfield T et al.. CC BY, 2020
+- [Organoids: a systematic review of ethical issues](https://europepmc.org/article/PMC/PMC9308907), de Jongh D, Massey EK, VANGUARD consortium et al.. CC BY, 2022
+- [Ethics and biobanks](https://europepmc.org/article/PMC/PMC2634684), Hansson MG. CC BY, 2009
+- [Public Attitudes toward Animal Research: A Review](https://europepmc.org/article/PMC/PMC4494309), Ormandy EH, Schuppli CA. CC BY, 2014
+
+## linear algebra
+
+- [Numpy tutorials: NumPy tutorials & educational content in notebook format](https://github.com/numpy/numpy-tutorials/tree/49430a3df35d75d34c01d27b9c94a89e8fbd679a), numpy contributors. BSD-3-Clause
+- [Vector Analysis and Quaternions](https://www.gutenberg.org/ebooks/13609), Macfarlane, Alexander. Public domain, 1906
+- [A Systematic Review of Methods and Criteria Standard Proposal for the Use of Principal Component Analysis in Team's Sports Science](https://europepmc.org/article/PMC/PMC7727687), Rojas-Valverde D, Pino-Ortega J, Gómez-Carmona CD et al.. CC BY, 2020
+- [Neural correlates of sparse coding and dimensionality reduction](https://europepmc.org/article/PMC/PMC6597036), Beyeler M, Rounds EL, Carlson KD et al.. CC BY, 2019
+- [Nonnegative matrix factorization: an analytical and interpretive tool in computational biology](https://europepmc.org/article/PMC/PMC2447881), Devarajan K. CC BY, 2008
+- [Diffusion Tensor Imaging in Parkinson's Disease and Parkinsonian Syndrome: A Systematic Review](https://europepmc.org/article/PMC/PMC7546271), Zhang Y, Burock MA. CC BY, 2020
+- [Relevant Applications of Generative Adversarial Networks in Drug Design and Discovery: Molecular De Novo Design, Dimensionality Reduction, and De Novo Peptide and Protein Design](https://europepmc.org/article/PMC/PMC7397124), Lin E, Lin CH, Lane HY. CC BY, 2020
+- [Impact of Data Preprocessing on Integrative Matrix Factorization of Single Cell Data](https://europepmc.org/article/PMC/PMC7324639), Hsu LL, Culhane AC. CC BY, 2020
+- [Diffusion tensor imaging in Alzheimer's disease: insights into the limbic-diencephalic network and methodological considerations](https://europepmc.org/article/PMC/PMC4183111), Acosta-Cabronero J, Nestor PJ. CC BY, 2014
+- [Applications and Comparison of Dimensionality Reduction Methods for Microbiome Data](https://europepmc.org/article/PMC/PMC9580878), Armstrong G, Rahman G, Martino C et al.. CC BY, 2022
+
+## machine learning ai
+
+- [Machine learning novice sklearn: A Carpentry style lesson on machine learning with Python and scikit-learn.](https://github.com/carpentries-incubator/machine-learning-novice-sklearn/tree/182a53e6edee63f278d4039c66b945cc7edb8869), carpentries-incubator contributors. CC BY 4.0
+- [Data science ai senior researchers: Introduction to Data Science and AI for senior researchers](https://github.com/carpentries-incubator/data-science-ai-senior-researchers/tree/830fa42c064eefc658ddff83781805b718094060), carpentries-incubator contributors. CC BY 4.0
+- [Course content dl: NMA deep learning course](https://github.com/NeuromatchAcademy/course-content-dl/tree/4c8a8f2b7946b5ff100921eddaadd2dfbe2ffad7), NeuromatchAcademy contributors. CC BY 4.0
+- [Deep rl class: This repo contains the Hugging Face Deep Reinforcement Learning Course.](https://github.com/huggingface/deep-rl-class/tree/5d73a690a7c76db56e750e51555a080735b06fbc), huggingface contributors. Apache-2.0
+- [Diffusion models class: Materials for the Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class/tree/9ad3844d231d4813d6f98dee6d77f394cd05efe2), huggingface contributors. Apache-2.0
+- [ML For Beginners: 12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all](https://github.com/microsoft/ML-For-Beginners/tree/799efa6284391e124ffcbcb0b8dc193ef03be947), microsoft contributors. MIT
+- [AI For Beginners: 12 Weeks, 24 Lessons, AI for All!](https://github.com/microsoft/AI-For-Beginners/tree/927e678400dc7080010f5107e8d775d7acbc6791), microsoft contributors. MIT
+- [Tutorials: PyTorch tutorials.](https://github.com/pytorch/tutorials/tree/4be5bf01351131c192ac6576ba6e03a984c7e14a), pytorch contributors. BSD-3-Clause
+- [Nn zero to hero: Neural Networks: Zero to Hero](https://github.com/karpathy/nn-zero-to-hero/tree/74aac39aea9bd1c8405354bff08a6fe675d38788), karpathy contributors. MIT
+- [Python machine learning book 3rd edition: The "Python Machine Learning (3rd edition)" book code repository](https://github.com/rasbt/python-machine-learning-book-3rd-edition/tree/bf62496f44a92a21d23250d5ed13d2d2e617e0e2), rasbt contributors. MIT
+- [Jax: Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to](https://github.com/jax-ml/jax/tree/e7f53479e282e32afedf7ba17c11ca1f844a965b), jax-ml contributors. Apache-2.0
+- [Domain-specific introduction to machine learning terminology, pitfalls and opportunities in CRISPR-based gene editing](https://europepmc.org/article/PMC/PMC7820861), O'Brien AR, Burgio G, Bauer DC et al.. CC BY, 2021
+- [Opportunities and obstacles for deep learning in biology and medicine](https://europepmc.org/article/PMC/PMC5938574), Ching T, Himmelstein DS, Beaulieu-Jones BK et al.. CC BY, 2018
+- [Convolutional neural networks: an overview and application in radiology](https://europepmc.org/article/PMC/PMC6108980), Yamashita R, Nishio M, Do RKG et al.. CC BY, 2018
+- [Explainable AI: A Review of Machine Learning Interpretability Methods](https://europepmc.org/article/PMC/PMC7824368), Linardatos P, Papastefanopoulos V, Kotsiantis S. CC BY, 2020
+- [Does temporal discounting explain unhealthy behavior? A systematic review and reinforcement learning perspective](https://europepmc.org/article/PMC/PMC3950931), Story GW, Vlaev I, Seymour B et al.. CC BY, 2014
+- [Transfer learning for medical image classification: a literature review](https://europepmc.org/article/PMC/PMC9007400), Kim HE, Cosa-Linan A, Santhanam N et al.. CC BY, 2022
+- [Deep learning for computational biology](https://europepmc.org/article/PMC/PMC4965871), Angermueller C, Pärnamaa T, Parts L et al.. CC BY, 2016
+- [Convolutional Neural Networks for Image-Based High-Throughput Plant Phenotyping: A Review](https://europepmc.org/article/PMC/PMC7706326), Jiang Y, Li C. CC BY, 2020
+- [Computer-Aided Search for Materials to Store Natural Gas for Vehicles](https://kids.frontiersin.org/articles/10.3389/frym.2015.00011), Cory M. Simon, Jihan Kim, Diego A. Gomez-Gualdron et al.. CC BY 4.0, 2015, for children
+- [How Can Completely Locked-in Persons Communicate With a Brain–Computer Interface?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00024), Christoph Guger, Rossella Spataro, Brendan Z. Allison et al.. CC BY 4.0, 2018, for children
+- [Brain-Computer Interface Racing at the Cybathlon 2016](https://kids.frontiersin.org/articles/10.3389/frym.2019.00087), Domen Novak, Roland Sigrist, Robert Riener. CC BY 4.0, 2019, for children
+- [Computing the Climate: Building a Model World](https://kids.frontiersin.org/articles/10.3389/frym.2019.00161), Jonny Williams. CC BY 4.0, 2020, for children
+- [The Robat—A Robot That Senses the World and Maps It Using Sound, Like a Bat](https://kids.frontiersin.org/articles/10.3389/frym.2020.00007), Yossi Yovel, Itamar Eliakim. CC BY 4.0, 2020, for children
+- [Computers That Look Like the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.616270), Shahar Kvatinsky. CC BY 4.0, 2020, for children
+- [Using Computers to Discover Materials That Generate Non-polluting Fuels](https://kids.frontiersin.org/articles/10.3389/frym.2021.648750), Santu Biswas, Maytal Caspary Toroker. CC BY 4.0, 2021, for children
+- [Computers Can Help us Find Raccoons and Other Living Creatures](https://kids.frontiersin.org/articles/10.3389/frym.2021.595275), Gracielle Teixeira Higino, Norma Forero, Francis Banville et al.. CC BY 4.0, 2021, for children
+- [How Can We Use Computer Models to Learn About the San Francisco Estuary?](https://kids.frontiersin.org/articles/10.3389/frym.2022.611920), Michael L. MacWilliams, Eli S. Ateljevich, Stephen G. Monismith. CC BY 4.0, 2022, for children
+- [Using Computers to Improve Biofuel Production](https://kids.frontiersin.org/articles/10.3389/frym.2022.751195), Diego Mariano, Lucianna Helene Santos, Luana Parras Meleiro et al.. CC BY 4.0, 2022, for children
+- [Artificial Intelligence and Social Networks Can Help to Protect the Famous Dugong](https://kids.frontiersin.org/articles/10.3389/frym.2022.828597), Laura Mannocci, Frédérique Carcaillet, Marc Chaumont et al.. CC BY 4.0, 2022, for children
+- [Can Computers Understand Humor?](https://kids.frontiersin.org/articles/10.3389/frym.2022.982604), Chen Shani, Dafna Shahaf. CC BY 4.0, 2022, for children
+
+## medicine health
+
+- [SDC BIDS IntroMRI: Introduction to MRI and BIDS](https://github.com/carpentries-incubator/SDC-BIDS-IntroMRI/tree/b1324d08ad89c18af54e43b6adb289e9967079b3), carpentries-incubator contributors. CC BY 4.0
+- [Deep review: A collaboratively written review paper on deep learning, genomics, and precision medicine](https://github.com/greenelab/deep-review/tree/44ff95a2756bd03a32c046eb8983ac9c4f223b0a), greenelab contributors. CC BY 4.0
+- [Notes on Nursing](https://www.gutenberg.org/ebooks/12439), Nightingale, Florence. Public domain, 1859
+- [A Handbook of Health](https://www.gutenberg.org/ebooks/20294), Hutchinson, Woods. Public domain, 1911
+- [The Evolution of Modern Medicine](https://www.gutenberg.org/ebooks/1566), Osler, William, Sir. Public domain, 1913
+- [Makers of Modern Medicine](https://www.gutenberg.org/ebooks/35477), Walsh, James J. (James Joseph). Public domain, 1907
+- [Diabetes, Hypertension, and Cardiovascular Disease: Clinical Insights and Vascular Mechanisms](https://europepmc.org/article/PMC/PMC5953551), Petrie JR, Guzik TJ, Touyz RM. CC BY, 2018
+- [Inflammation - Cause or Consequence of Heart Failure or Both?](https://europepmc.org/article/PMC/PMC5527060), Van Linthout S, Tschöpe C. CC BY, 2017
+- [An Overview of Heart Rate Variability Metrics and Norms](https://europepmc.org/article/PMC/PMC5624990), Shaffer F, Ginsberg JP. CC BY, 2017
+- [Primary stroke prevention worldwide: translating evidence into action](https://europepmc.org/article/PMC/PMC8727355), Owolabi MO, Thrift AG, Mahal A et al.. CC BY, 2022
+- [Determinants of relapse periodicity in Plasmodium vivax malaria](https://europepmc.org/article/PMC/PMC3228849), White NJ. CC BY, 2011
+- [The Rise of Non-Tuberculosis Mycobacterial Lung Disease](https://europepmc.org/article/PMC/PMC7062685), Ratnatunga CN, Lutzky VP, Kupz A et al.. CC BY, 2020
+- [Consequences of the expanding global distribution of Aedes albopictus for dengue virus transmission](https://europepmc.org/article/PMC/PMC2876112), Lambrechts L, Scott TW, Gubler DJ. CC BY, 2010
+- [Vibrio cholerae Biofilms and Cholera Pathogenesis](https://europepmc.org/article/PMC/PMC4741415), Silva AJ, Benitez JA. CC BY, 2016
+- [A systematic review of interventions to reduce HIV-related stigma and discrimination from 2002 to 2013: how far have we come?](https://europepmc.org/article/PMC/PMC3833106), Stangl AL, Lloyd JK, Brady LM et al.. CC BY, 2013
+- [mRNA vaccine for cancer immunotherapy](https://europepmc.org/article/PMC/PMC7905014), Miao L, Zhang Y, Huang L. CC BY, 2021
+- [How sex and age affect immune responses, susceptibility to infections, and response to vaccination](https://europepmc.org/article/PMC/PMC4406660), Giefing-Kröll C, Berger P, Lepperdinger G et al.. CC BY, 2015
+- [Neoantigen vaccine: an emerging tumor immunotherapy](https://europepmc.org/article/PMC/PMC6708248), Peng M, Mo Y, Wang Y et al.. CC BY, 2019
+- [Depression in sleep disturbance: A review on a bidirectional relationship, mechanisms and treatment](https://europepmc.org/article/PMC/PMC6433686), Fang H, Tu S, Sheng J et al.. CC BY, 2019
+- [A systematic review of reviews on the prevalence of anxiety disorders in adult populations](https://europepmc.org/article/PMC/PMC4951626), Remes O, Brayne C, van der Linde R et al.. CC BY, 2016
+- [A systematic review of gut microbiota composition in observational studies of major depressive disorder, bipolar disorder and schizophrenia](https://europepmc.org/article/PMC/PMC9126816), McGuinness AJ, Davis JA, Dawson SL et al.. CC BY, 2022
+- [Media roles in suicide prevention: a systematic review](https://europepmc.org/article/PMC/PMC3315075), Sisask M, Värnik A. CC BY, 2012
+- [The association between nurse staffing and omissions in nursing care: A systematic review](https://europepmc.org/article/PMC/PMC6033178), Griffiths P, Recio-Saucedo A, Dall'Ora C et al.. CC BY, 2018
+- [Burnout in nursing: a theoretical review](https://europepmc.org/article/PMC/PMC7273381), Dall'Ora C, Ball J, Reinius M et al.. CC BY, 2020
+- [Role of Artificial Intelligence in Patient Safety Outcomes: Systematic Literature Review](https://europepmc.org/article/PMC/PMC7414411), Choudhury A, Asan O. CC BY, 2020
+- [Timely Palliative Care: Personalizing the Process of Referral](https://europepmc.org/article/PMC/PMC8870673), Hui D, Heung Y, Bruera E. CC BY, 2022
+- [Pathophysiology of Type 2 Diabetes Mellitus](https://europepmc.org/article/PMC/PMC7503727), Galicia-Garcia U, Benito-Vicente A, Jebari S et al.. CC BY, 2020
+- [Inflammation-Related Mechanisms in Chronic Kidney Disease Prediction, Progression, and Outcome](https://europepmc.org/article/PMC/PMC6146775), Mihai S, Codrici E, Popescu ID et al.. CC BY, 2018
+- [Prevalence of cardiovascular disease in type 2 diabetes: a systematic literature review of scientific evidence from across the world in 2007-2017](https://europepmc.org/article/PMC/PMC5994068), Einarson TR, Acs A, Ludwig C et al.. CC BY, 2018
+- [Pseudomonas aeruginosa: pathogenesis, virulence factors, antibiotic resistance, interaction with host, technology advances and emerging therapeutics](https://europepmc.org/article/PMC/PMC9233671), Qin S, Xiao W, Zhou C et al.. CC BY, 2022
+- [Bacterial Antibiotic Resistance: The Most Critical Pathogens](https://europepmc.org/article/PMC/PMC8541462), Mancuso G, Midiri A, Gerace E et al.. CC BY, 2021
+- [Heavy metal driven co-selection of antibiotic resistance in soil and water bodies impacted by agriculture and aquaculture](https://europepmc.org/article/PMC/PMC3522115), Seiler C, Berendonk TU. CC BY, 2012
+- [Breastfeeding and maternal health outcomes: a systematic review and meta-analysis](https://europepmc.org/article/PMC/PMC4670483), Chowdhury R, Sinha B, Sankar MJ et al.. CC BY, 2015
+- [Global report on preterm birth and stillbirth (1 of 7): definitions, description of the burden and opportunities to improve data](https://europepmc.org/article/PMC/PMC2841772), Lawn JE, Gravett MG, Nunes TM et al.. CC BY, 2010
+- [Reducing stunting by improving maternal, infant and young child nutrition in regions such as South Asia: evidence, challenges and opportunities](https://europepmc.org/article/PMC/PMC5084734), Dewey KG. CC BY, 2016
+- [Anaemia and malaria](https://europepmc.org/article/PMC/PMC6194647), White NJ. CC BY, 2018
+- [Born too soon: the global epidemiology of 15 million preterm births](https://europepmc.org/article/PMC/PMC3828585), Blencowe H, Cousens S, Chou D et al.. CC BY, 2013
+- [Low health literacy and evaluation of online health information: a systematic review of the literature](https://europepmc.org/article/PMC/PMC4468598), Diviani N, van den Putte B, Giani S et al.. CC BY, 2015
+- [Breast Cancer-Epidemiology, Risk Factors, Classification, Prognostic Markers, and Current Treatment Strategies-An Updated Review](https://europepmc.org/article/PMC/PMC8428369), Łukasiewicz S, Czeczelewski M, Forma A et al.. CC BY, 2021
+- [Can We Use Nanotechnology to Treat Cancer?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00012), Courtney R. Thomas. CC BY 4.0, 2016, for children
+- [Big Bad Biofilms: How Communities of Bacteria Cause Long-Term Infections](https://kids.frontiersin.org/articles/10.3389/frym.2016.00014), Mira Okshevsky, Rikke Louise Meyer. CC BY 4.0, 2016, for children
+- [Caring for Your Brain: What You Need to Know about Concussions](https://kids.frontiersin.org/articles/10.3389/frym.2016.00017), Caroline J. Ketcham, Eric E. Hall. CC BY 4.0, 2016, for children
+- [Why Is It Important to Improve Vaccines against Latent Tuberculosis?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00019), Mario Alberto Flores-Valdez. CC BY 4.0, 2016, for children
+- [Autoimmunity: Why the Body Attacks Itself](https://kids.frontiersin.org/articles/10.3389/frym.2016.00023), Ryan R. Davis, Thomas Hollis. CC BY 4.0, 2016, for children
+- [Be Aware of Ticks When Strolling through the Park](https://kids.frontiersin.org/articles/10.3389/frym.2016.00024), Alejandro Cabezas-Cruz, Agustín Estrada-Peña, James J. Valdés et al.. CC BY 4.0, 2016, for children
+- [How Does a Fruit Fly Say “Ouch”?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00027), Michelle T. Juarez. CC BY 4.0, 2016, for children
+- [Bacteriophages: The Enemies of Bad Bacteria Are Our Friends!](https://kids.frontiersin.org/articles/10.3389/frym.2016.00030), Diana Gutiérrez, Lucía Fernández, Beatriz Martínez et al.. CC BY 4.0, 2016, for children
+- [What Does Tinnitus Have to Do with Hearing Loss?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00002), Winfried Schlee, Giriraj Singh Shekhawat. CC BY 4.0, 2017, for children
+- [Get Off the Couch! Exercise Your Way to a Healthy Brain](https://kids.frontiersin.org/articles/10.3389/frym.2017.00020), Lindsay S. Nagamatsu. CC BY 4.0, 2017, for children
+- [Flu, Flu Vaccines, and Why We Need to Do Better](https://kids.frontiersin.org/articles/10.3389/frym.2017.00007), John S. Tregoning. CC BY 4.0, 2017, for children
+- [The Use of Stem Cells for Treatment of Diseases](https://kids.frontiersin.org/articles/10.3389/frym.2017.00009), Franka Luk, Elke Eggenhofer, Marc H. Dahlke et al.. CC BY 4.0, 2017, for children
+- [What Makes Your Dog Itch? Maybe It Is the Kennel Tick!](https://kids.frontiersin.org/articles/10.3389/frym.2017.00028), Joana Ferrolho, Gustavo S. Sanches, Joana Couto et al.. CC BY 4.0, 2017, for children
+- [How Does Aspirin Work in Plants and Humans?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00014), Dan Klessig. CC BY 4.0, 2017, for children
+- [Move!—Because Exercise Can Boost Your Brainpower](https://kids.frontiersin.org/articles/10.3389/frym.2017.00022), Valentin Benzig. CC BY 4.0, 2017, for children
+- [We Are Never Alone: Living with the Human Microbiota](https://kids.frontiersin.org/articles/10.3389/frym.2017.00035), Gabriela Jorge da Silva, Sara Domingues. CC BY 4.0, 2017, for children
+- [Why Is the Liver So Amazing?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00038), Blanca Delgado-Coello. CC BY 4.0, 2017, for children
+- [Good News from Immunotherapy: Our Immune Defense Stands Up to Cancer](https://kids.frontiersin.org/articles/10.3389/frym.2017.00040), Silvia A. Fuertes Marraco, Natalie J. Neubert, Daniel E. Speiser. CC BY 4.0, 2017, for children
+- [Treats and Tricks: The Magic World of Sweetness](https://kids.frontiersin.org/articles/10.3389/frym.2017.00044), Eleonora Asia Motti, Piero A. Temussi. CC BY 4.0, 2017, for children
+- [Grateful People Are Happy and Healthy—But Why?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00055), Anna Alkozei, Ryan Smith, William D. S. Killgore. CC BY 4.0, 2017, for children
+- [Why Babies Born Early Can Be Really Sick](https://kids.frontiersin.org/articles/10.3389/frym.2017.00060), Jessie Newville, Maria C. Ortega, Jessie R. Maxwell. CC BY 4.0, 2017, for children
+- [How Do Emotions Work?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00069), Ryan Smith, Anna Alkozei, William D. S. Killgore. CC BY 4.0, 2017, for children
+- [We Are What We Eat: True for Bacteria Too](https://kids.frontiersin.org/articles/10.3389/frym.2017.00054), Riti Mann, Leigh G. Monahan, Elizabeth J. Harry et al.. CC BY 4.0, 2017, for children
+- [Why Do Little Kids Ask to Hear the Same Story Over and Over?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00030), Zoe M. Flack, Jessica S. Horst. CC BY 4.0, 2017, for children
+- [Does Stress Change Who We Are?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00048), Katherine McKissick, Ann E. Stapleton. CC BY 4.0, 2017, for children
+- [Do Cigarettes Have Long-lasting Effects on Children’s Sleep?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00007), Jeremy C. Borniger, Reuben F. Don, R. Thomas Boyd et al.. CC BY 4.0, 2018, for children
+- [A Friend Is a Treasure and May Help You to Face Bullying](https://kids.frontiersin.org/articles/10.3389/frym.2018.00014), Raúl Navarro, Santiago Yubero, Elisa Larrañaga. CC BY 4.0, 2018, for children
+- [What is the Best Way to Train to Become a Star Endurance Athlete?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00017), Thomas Leonhard Stöggl. CC BY 4.0, 2018, for children
+- [Mending a Broken Heart—The Genetics of Heart Disease](https://kids.frontiersin.org/articles/10.3389/frym.2018.00019), Natasha Clark, Aziza Alibhai, Catrin Sian Rutland. CC BY 4.0, 2018, for children
+- [Can a Bitter Taste be Detected Outside the Tongue?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00028), Shuya Liu, Ann Kathleen Atzberger. CC BY 4.0, 2018, for children
+- [Function or Expansion: How to Investigate Cells of Human Blood Vessels](https://kids.frontiersin.org/articles/10.3389/frym.2018.00025), Tatyana Dubich, Dagmar Wirth. CC BY 4.0, 2018, for children
+- [Do You Know That Microbes Use Social Networks?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00031), Valeria Costantino, Germana Esposito. CC BY 4.0, 2018, for children
+- [Eating Worms to Treat Autoimmune Diseases?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00032), Nerissa Ora Zyskind Tunnessen, Michael H. Hsieh. CC BY 4.0, 2018, for children
+- [Can an Internet Program Help Mothers Lose Weight After Pregnancy?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00034), Adrian Mercado, Suzanne Phelan. CC BY 4.0, 2018, for children
+- [The Secret Life Inside Ticks](https://kids.frontiersin.org/articles/10.3389/frym.2018.00035), Joana Ferrolho, Joana Couto, Gustavo Seron Sanches et al.. CC BY 4.0, 2018, for children
+- [How Can We Diagnose Tuberculosis More Effectively?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00036), Mario Alberto Flores-Valdez. CC BY 4.0, 2018, for children
+- [Junk DNA and Cancer: Why the Trash in Your Cells is Very Important](https://kids.frontiersin.org/articles/10.3389/frym.2018.00037), Anna M. Rose. CC BY 4.0, 2018, for children
+- [Fighting Bacteria: How Can We Prevent Hospital-Acquired Infections?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00043), Meital Reches. CC BY 4.0, 2018, for children
+- [The 3Rs: What are Medical Scientists Doing about Animal Testing?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00044), Rachel Tanner. CC BY 4.0, 2018, for children
+- [The Immune System, in Sickness & in Health—Part 1: Microbes and Vaccines](https://kids.frontiersin.org/articles/10.3389/frym.2018.00049), Steven Karl Lundy. CC BY 4.0, 2018, for children
+- [Emulsions Can Replace Artificial Dyes in Beverages](https://kids.frontiersin.org/articles/10.3389/frym.2018.00048), Graziele G. Bovi, Samantha C. Pinho. CC BY 4.0, 2018, for children
+- [May Inflammation Be With You!](https://kids.frontiersin.org/articles/10.3389/frym.2018.00051), Trinidad Montero-Melendez. CC BY 4.0, 2018, for children
+- [Cyberbullying and Social Connectedness](https://kids.frontiersin.org/articles/10.3389/frym.2018.00054), Larisa T. McLoughlin, Daniel F. Hermens. CC BY 4.0, 2018, for children
+- [Fear, Fat, and Genes: New Answers to Old Questions](https://kids.frontiersin.org/articles/10.3389/frym.2018.00076), Hermona Soreq. CC BY 4.0, 2019, for children
+- [How Do Bacteria Fight Back Against Viruses?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00002), Madeline Clyne, Jeeyon Jeong. CC BY 4.0, 2019, for children
+- [What Is Multiple Sclerosis?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00007), Céline Caravagna. CC BY 4.0, 2019, for children
+- [Biomaterials for Organ and Tissue Repair](https://kids.frontiersin.org/articles/10.3389/frym.2019.00008), Caitlin Lazurko, Serena Harden, Erik J. Suuronen et al.. CC BY 4.0, 2019, for children
+- [Happy Gut Bacteria, Happy Brain: The Microbiota-Gut-Brain Axis](https://kids.frontiersin.org/articles/10.3389/frym.2019.00015), Juan M. Lima-Ojeda, Rainer Rupprecht, Thomas C. Baghai. CC BY 4.0, 2019, for children
+- [Why We Should Not Eat Red Meat at Every Single Meal](https://kids.frontiersin.org/articles/10.3389/frym.2019.00006), Marco Constante, Vinita Bharat, Amelia Walker et al.. CC BY 4.0, 2019, for children
+- [Vaccines, Shots That Protect You](https://kids.frontiersin.org/articles/10.3389/frym.2019.00031), Marie Neunez, Michel Goldman, Sylvie Goldman et al.. CC BY 4.0, 2019, for children
+- [Muscling Up on Mental Illness: How Exercise Can Help Both Body and Mind](https://kids.frontiersin.org/articles/10.3389/frym.2019.00035), Grace McKeon, Simon Rosenbaum. CC BY 4.0, 2019, for children
+- [Test of a New Drug to Treat Brain Cancer](https://kids.frontiersin.org/articles/10.3389/frym.2019.00043), Aurélie Soubéran. CC BY 4.0, 2019, for children
+- [When Bacteria Go to Sleep](https://kids.frontiersin.org/articles/10.3389/frym.2019.00045), Orit Gefen, Nathalie Q. Balaban. CC BY 4.0, 2019, for children
+- [Ways You Can Protect Your Genes From Mutations With a Healthy Lifestyle](https://kids.frontiersin.org/articles/10.3389/frym.2019.00046), Claire L. Slote, Ashley Luu, Niranjana Mariya George et al.. CC BY 4.0, 2019, for children
+- [Disarming A Transformer Fungus](https://kids.frontiersin.org/articles/10.3389/frym.2019.00047), Jesus A. Romo, Christopher G. Pierce, Ashok K. Chaturvedi et al.. CC BY 4.0, 2019, for children
+- [From Pavlov’s Dog to Rats Using Drugs](https://kids.frontiersin.org/articles/10.3389/frym.2019.00058), Shaun Yon-Seng Khoo. CC BY 4.0, 2019, for children
+- [Twins Can Help Us Understand How Genes and the Environment Shape Us](https://kids.frontiersin.org/articles/10.3389/frym.2019.00059), Adrian I. Campos, Brittany L. Mitchell, Miguel E. Rentería. CC BY 4.0, 2019, for children
+- [Let Us Use the Brain to Heal](https://kids.frontiersin.org/articles/10.3389/frym.2019.00060), Haitham Hajjo, Asya Rolls. CC BY 4.0, 2019, for children
+- [The Role of Calcium in the Human Heart: With Great Power Comes Great Responsibility](https://kids.frontiersin.org/articles/10.3389/frym.2019.00065), Henry Sutanto, Jordi Heijman. CC BY 4.0, 2019, for children
+- [The Importance of Keeping Time With Our Internal Clocks](https://kids.frontiersin.org/articles/10.3389/frym.2019.00072), Katie L. Birchard, Deborah M. Leigh. CC BY 4.0, 2019, for children
+- [Flu Fighters: How Children Who Get the Nasal Influenza Vaccine Protect Others From Flu](https://kids.frontiersin.org/articles/10.3389/frym.2019.00069), Alice Halliday, Mica Roan Tolosa-Wright, Aime Afua Boakye et al.. CC BY 4.0, 2019, for children
+- [Taking Regular Breaks From Sitting Prevents Reductions in Brain Blood Flow](https://kids.frontiersin.org/articles/10.3389/frym.2019.00077), Sophie E. Carter, Sophie M. Holder, Dick H. J. Thijssen et al.. CC BY 4.0, 2019, for children
+- [Nature’s Masterpiece: How Scientists Struggle to Replace the Human Hand](https://kids.frontiersin.org/articles/10.3389/frym.2019.00083), Leonard F. Engels, Christian Cipriani. CC BY 4.0, 2019, for children
+- [Developmental Language Disorder: The Childhood Condition We Need to Start Talking About](https://kids.frontiersin.org/articles/10.3389/frym.2019.00094), Alyssa Kuiack, Lisa Archibald. CC BY 4.0, 2019, for children
+- [Materializing! What Can Dentists Do With 3D Printers?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00088), Gunpreet Oberoi, Sophie Nitsch, Michael Edelmayer et al.. CC BY 4.0, 2019, for children
+- [Can Hot Baths Improve Health?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00098), Sven P. Hoekstra, Christof A. Leicht. CC BY 4.0, 2019, for children
+- [What Bacteria Do When They Get Sick](https://kids.frontiersin.org/articles/10.3389/frym.2019.00102), JL Weissman, Hao H. Yiu, Philip L. F. Johnson. CC BY 4.0, 2019, for children
+- [The Intestinal Universe—Full of Gut Heroes Who Need Sidekicks](https://kids.frontiersin.org/articles/10.3389/frym.2019.00111), Bahtiyar Yilmaz, Joana C. Carvalho, Marta Marialva. CC BY 4.0, 2019, for children
+- [Moving Mucus Matters for Lung Health](https://kids.frontiersin.org/articles/10.3389/frym.2019.00106), Mason Weupe, Jacelyn E. Peabody Lever, Jared P. Kennemur et al.. CC BY 4.0, 2019, for children
+- [Why Is Measles Vaccination So Important?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00119), Emma Slack, Markus Arnoldini, Daniela Latorre et al.. CC BY 4.0, 2019, for children
+- [Healing the Tooth: Important Advances in Tooth Repair](https://kids.frontiersin.org/articles/10.3389/frym.2019.00108), Gunpreet Oberoi, Klara Janjić, Hermann Agis. CC BY 4.0, 2019, for children
+- [How Can We Provide Better Healthcare for People With An Intellectual Disability?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00124), Simone Reppermund, Janelle Weise, Rachael Cvejic et al.. CC BY 4.0, 2019, for children
+- [Hitting Your Head Can Result in Invisible Disability That Affects Your Body and Beyond!](https://kids.frontiersin.org/articles/10.3389/frym.2019.00120), Janet Le, Sara Emily Morgan, Andrew W. Porter et al.. CC BY 4.0, 2019, for children
+- [Camouflaging in Autism](https://kids.frontiersin.org/articles/10.3389/frym.2019.00129), Laura Hull, Will Mandy. CC BY 4.0, 2019, for children
+- [X Marks the Spot: How X Chromosome Inactivation Gives Females an Advantage](https://kids.frontiersin.org/articles/10.3389/frym.2019.00134), Sarah Niemi, Hao Wu. CC BY 4.0, 2019, for children
+- [Why Alcohol Can Hurt Babies Before They Are Born](https://kids.frontiersin.org/articles/10.3389/frym.2019.00132), Nathaniel G. Pavlik, Jessie Newville, Jessie R. Maxwell. CC BY 4.0, 2019, for children
+- [What Is Obsessive Compulsive Disorder?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00138), Pedro Morgado. CC BY 4.0, 2019, for children
+- [Blood Vessels Under the Microscope](https://kids.frontiersin.org/articles/10.3389/frym.2019.00151), Maria J. C. Machado, Christopher A. Mitchell, Jemma Franklin et al.. CC BY 4.0, 2020, for children
+- [From Ouch to Ah-ha! Understanding Wounds, Healing, and Infections](https://kids.frontiersin.org/articles/10.3389/frym.2019.00157), Snehal Kadam, Karishma S. Kaushik. CC BY 4.0, 2020, for children
+- [Stuttering and Its Invisibility: Why Does My Classmate Only Stutter Sometimes?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00153), Hope Gerlach, Anu Subramanian, Elizabeth Wislar. CC BY 4.0, 2020, for children
+- [Alexander Fleming, The Discoverer of the Antibiotic Effects of Penicillin](https://kids.frontiersin.org/articles/10.3389/frym.2019.00159), Michal Letek. CC BY 4.0, 2020, for children
+- [Why Vaccines Do Not Work Without Trust](https://kids.frontiersin.org/articles/10.3389/frym.2019.00160), Laura Spinney. CC BY 4.0, 2020, for children
+- [Why Is It Difficult for Young People With HIV to Share Their Diagnosis?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00163), Michael Evangeli. CC BY 4.0, 2020, for children
+- [Superbugs Among Us: Who They Are and What Can You Do to Help Win the Fight?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00005), Maria Letícia Bonatelli, Laura Maria Andrade Oliveira, Tatiana Castro Abreu Pinto. CC BY 4.0, 2020, for children
+- [How Do We Define What Is Bad for Your Health? The Role of Epidemiology](https://kids.frontiersin.org/articles/10.3389/frym.2020.00015), Bruno Bonnechère. CC BY 4.0, 2020, for children
+- [Imatinib, The Magic Bullet for Treatment of Blood Cancer](https://kids.frontiersin.org/articles/10.3389/frym.2020.00017), Maria Teresa Esposito. CC BY 4.0, 2020, for children
+- [Behind a Great Drug There Is a Great Scientist: The Discovery of a Treatment for Parkinson’s Disease](https://kids.frontiersin.org/articles/10.3389/frym.2020.00021), Jolanta Opacka-Juffry. CC BY 4.0, 2020, for children
+- [Returning to School After a Concussion](https://kids.frontiersin.org/articles/10.3389/frym.2020.00020), Melissa McCart, Christina Karns, Meghan Ramirez et al.. CC BY 4.0, 2020, for children
+- [Albert Szent-Györgyi—The Scientist Who Discovered Vitamin C](https://kids.frontiersin.org/articles/10.3389/frym.2020.00019), Hana Shiref, Michelle A. Sahai. CC BY 4.0, 2020, for children
+- [Chronic Pain: A Poorly Understood Experience in Young People](https://kids.frontiersin.org/articles/10.3389/frym.2020.00024), Abbie Jordan, Line Caes. CC BY 4.0, 2020, for children
+- [Using Games to Train Doctors and Nurses to Save Babies at Birth](https://kids.frontiersin.org/articles/10.3389/frym.2020.00031), Simran K. Ghoman, Georg M. Schmölzer. CC BY 4.0, 2020, for children
+- [How Do We Make Sure Everybody in the World Has Access to Medicines?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00035), Thomas Collin-Lefebvre, Jayasree K. Iyer. CC BY 4.0, 2020, for children
+- [What Are Embryonic Stem Cells and How Can They Help Us?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00032), Eran Meshorer. CC BY 4.0, 2020, for children
+- [Toxoplasma gondii: A Microbe That Turns Mice Into Zombies](https://kids.frontiersin.org/articles/10.3389/frym.2020.00036), Flávia Costa Mendonça-Natividade, Rafael Ricci-Azevedo. CC BY 4.0, 2020, for children
+- [Allergy: Concepts and Treatments](https://kids.frontiersin.org/articles/10.3389/frym.2020.00043), Sarah de Oliveira Libório, Gabriela Gama Freire Alberca, Maria Notomi Sato et al.. CC BY 4.0, 2020, for children
+- [Dangerous Slimes: How Bacterial Biofilms Make You Sick and How to Combat Them](https://kids.frontiersin.org/articles/10.3389/frym.2020.00062), Hervé Poilvache, Françoise Van Bambeke. CC BY 4.0, 2020, for children
+- [What Is COVID-19?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00074), Gabriela Gama Freire Alberca, Iara Grigoletto Fernandes, Maria Notomi Sato et al.. CC BY 4.0, 2020, for children
+- [Hocus POCUS—Using the Magic of Ultrasound to Look Inside the Body](https://kids.frontiersin.org/articles/10.3389/frym.2020.00066), Mazen El-Baba, Joseph Jamnik, Claire Heslop. CC BY 4.0, 2020, for children
+- [Can Toothache Cause Heartbreak?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00087), Natasha Clark, Zoe Skinner, Catrin Sian Rutland. CC BY 4.0, 2020, for children
+- [COVID-19: Fighting a Virus Gone Viral](https://kids.frontiersin.org/articles/10.3389/frym.2020.00100), Daniel Montelongo-Jauregui, Ahmed S. Sultan, Taissa Vila et al.. CC BY 4.0, 2020, for children
+- [From Mice to Humans: The Study of Obesity](https://kids.frontiersin.org/articles/10.3389/frym.2020.00092), Katharina Weiper, Sabine Weiskirchen, Ralf Weiskirchen. CC BY 4.0, 2020, for children
+- [COVID-19, The Quarantine-Virus Disease](https://kids.frontiersin.org/articles/10.3389/frym.2020.00102), Hilde Stevens, Marie Neunez. CC BY 4.0, 2020, for children
+- [Do You Feel Like You Belong?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00099), Kelly-Ann Allen. CC BY 4.0, 2020, for children
+- [Biofortification: Battling Hidden Hunger](https://kids.frontiersin.org/articles/10.3389/frym.2020.00114), Christopher T. DaVeiga, Elizabeth M. Parsons, Jeeyon Jeong. CC BY 4.0, 2020, for children
+- [COVID-19: The New Immune Challenge](https://kids.frontiersin.org/articles/10.3389/frym.2020.582971), Suleman R. Sabir, Emma C. Thomson, Tomasz J. Guzik et al.. CC BY 4.0, 2020, for children
+- [Is Atherosclerosis a Disease of Modern Times?](https://kids.frontiersin.org/articles/10.3389/frym.2020.537255), Blanca Delgado-Coello. CC BY 4.0, 2020, for children
+- [How Do Scientists Develop Antibiotics?](https://kids.frontiersin.org/articles/10.3389/frym.2020.532921), Sanskruti Karwa, Snehal Kadam, Karishma S. Kaushik. CC BY 4.0, 2020, for children
+- [Hearts, and the Heartless, in the Animal Kingdom](https://kids.frontiersin.org/articles/10.3389/frym.2020.540440), Aziza Alibhai, Kelly Stanford, Sharon Rutland et al.. CC BY 4.0, 2020, for children
+- [Taking a Bite Out of Eating Disorders: Facts and Myths](https://kids.frontiersin.org/articles/10.3389/frym.2020.545034), Kara A. Christensen, Kelsey E. Hagan. CC BY 4.0, 2020, for children
+- [Closing Wounds With Light?](https://kids.frontiersin.org/articles/10.3389/frym.2020.539007), Irene Guzmán-Soto, Christopher D. McTiernan, Emilio I. Alarcon. CC BY 4.0, 2020, for children
+- [The Fungus Among Us: Why the Treatment of Fungal Infections Is So Problematic](https://kids.frontiersin.org/articles/10.3389/frym.2020.557533), Katrin Haupt, Lysett Wagner, Antje Häder et al.. CC BY 4.0, 2020, for children
+- [Antimicrobial Resistance: A Tale of Nasty Enemies and Powerful Weapons](https://kids.frontiersin.org/articles/10.3389/frym.2020.554493), Fabiola Vacca, Dario Cardamone, Marco Troisi et al.. CC BY 4.0, 2020, for children
+- [What Is Whooping Cough and How Can We Protect Ourselves?](https://kids.frontiersin.org/articles/10.3389/frym.2020.543329), Nicole Guiso. CC BY 4.0, 2020, for children
+- [The Superpowers of Our Sleep](https://kids.frontiersin.org/articles/10.3389/frym.2020.540052), Laetitia S. Gaspar, Bárbara Santos, Ana Teresa Barros-Viegas et al.. CC BY 4.0, 2020, for children
+- [Cancer Persisters: How Playing Dead Helps Cancer Cells Survive Treatment](https://kids.frontiersin.org/articles/10.3389/frym.2020.549100), Prashant Karki, Mehmet A. Orman. CC BY 4.0, 2020, for children
+- [Eating Healthy Might Help the Immune System Fight Cancer](https://kids.frontiersin.org/articles/10.3389/frym.2020.415743), Marvin Huynhle, Kawaljit Kaur. CC BY 4.0, 2020, for children
+- [Organ-on-Chip: Playing LEGO® With Mini-Organs to Reduce Animal Testing and Make Medicines Safer](https://kids.frontiersin.org/articles/10.3389/frym.2020.544390), Julia Rogal, Madalena Cipriano, Peter Loskill. CC BY 4.0, 2020, for children
+- [The Importance of Anatomy](https://kids.frontiersin.org/articles/10.3389/frym.2020.546763), Kelly Stanford, Sharon Rutland, Craig J. Sturrock et al.. CC BY 4.0, 2020, for children
+- [Human Papillomavirus Is Dangerous—But a Vaccine Can Save You!](https://kids.frontiersin.org/articles/10.3389/frym.2020.558213), Marie Neunez, Susan Nasif, Pierre R. Smeesters et al.. CC BY 4.0, 2021, for children
+- [Say Wart???](https://kids.frontiersin.org/articles/10.3389/frym.2020.560890), Meihua Yu, Janin Chandra. CC BY 4.0, 2021, for children
+- [How Can Bacteria Help Us Fight Back Against Bacteria?](https://kids.frontiersin.org/articles/10.3389/frym.2020.558681), Enriqueta Garcia-Gutierrez, Sara Arbulu. CC BY 4.0, 2021, for children
+- [Drug Repurposing: A Quick and Easy Way of Finding New Medicines](https://kids.frontiersin.org/articles/10.3389/frym.2020.553424), Álvaro Mourenza, Natalia Bravo-Santano, José A. Gil et al.. CC BY 4.0, 2021, for children
+- [Eccentric Exercise Is Powerful but Can Be Painful](https://kids.frontiersin.org/articles/10.3389/frym.2020.566235), Pierre Clos, Yoann M. Garnier, Romuald Lepers. CC BY 4.0, 2021, for children
+- [What Are Poop Transplants and How Do They Work?](https://kids.frontiersin.org/articles/10.3389/frym.2021.571389), Sushmita Patwardhan, Christian Diener, Stephanie Swegle et al.. CC BY 4.0, 2021, for children
+- [Breaking the Marathon World Record With Your Father? The Superpower of Lifelong Endurance Training](https://kids.frontiersin.org/articles/10.3389/frym.2021.559620), Julien Louis, Bastien Bontemps, Romuald Lepers. CC BY 4.0, 2021, for children
+- [Meningococcal Vaccines: A Technological Revolution](https://kids.frontiersin.org/articles/10.3389/frym.2020.560305), Simone Pecetta, Vega Masignani, Mariagrazia Pizza et al.. CC BY 4.0, 2021, for children
+- [Bacteria in the Reproductive Tract: They Are Not All Bad!](https://kids.frontiersin.org/articles/10.3389/frym.2021.550269), Taylor B. Seay, Brooke A. Clemmons, Phillip R. Myer et al.. CC BY 4.0, 2021, for children
+- [What Is PTSD? Diagnosis, Treatment, and Challenges](https://kids.frontiersin.org/articles/10.3389/frym.2021.579592), Prarthana Pilla, Janet Y. Le, Phoebe Lay et al.. CC BY 4.0, 2021, for children
+- [Skeleton Growth in Guinea Pigs and Humans](https://kids.frontiersin.org/articles/10.3389/frym.2021.561416), Zoe Skinner, Natasha Clark, Sharon Rutland et al.. CC BY 4.0, 2021, for children
+- [Antimicrobial Peptides and How to Find Them](https://kids.frontiersin.org/articles/10.3389/frym.2021.567875), Barbara Spellerberg, Ludger Ständker, Rüdiger Groß et al.. CC BY 4.0, 2021, for children
+- [How the Gut Microbiota Influences Our Health and How We Can Influence It](https://kids.frontiersin.org/articles/10.3389/frym.2021.576428), Markus Arnoldini, Verena Lentsch, Daniela Latorre et al.. CC BY 4.0, 2021, for children
+- [Are Your Muscles or Your Brain Making You Feel Tired After Exercise?](https://kids.frontiersin.org/articles/10.3389/frym.2021.578431), Derek Zhang, Juana Li, Ryan Miller et al.. CC BY 4.0, 2021, for children
+- [Working Out Your Pain: Why Intense Exercise Is Painful](https://kids.frontiersin.org/articles/10.3389/frym.2021.566420), Marcel Berger, Daniel Henning, Michael C. Hout. CC BY 4.0, 2021, for children
+- [Leveling Up Injury Recovery: Video Games for Good!](https://kids.frontiersin.org/articles/10.3389/frym.2021.552774), Sean Cochran, Michael C. Hout. CC BY 4.0, 2021, for children
+- [Electronics: The Enemy of Posture and How to Protect Yourself](https://kids.frontiersin.org/articles/10.3389/frym.2021.553496), Erica Patterson, Emily Katheryn Brown, Christine Ruminski et al.. CC BY 4.0, 2021, for children
+- [The “ARTS” of Cell Death in Service of Life: How Do We Force Cancer Cells to Commit Suicide?](https://kids.frontiersin.org/articles/10.3389/frym.2021.633011), Sarit Larisch. CC BY 4.0, 2021, for children
+- [Do Smartphones Hurt Our Eyes by Causing Shortsightedness?](https://kids.frontiersin.org/articles/10.3389/frym.2021.569850), Saoirse McCrann, James Loughman, John S. Butler et al.. CC BY 4.0, 2021, for children
+- [Sugar, Dogs, Cows, and Insulin—The Story of How Diabetes Stopped Being Deadly](https://kids.frontiersin.org/articles/10.3389/frym.2021.585489), Astrid Christine Hauge-Evans. CC BY 4.0, 2021, for children
+- [Why Is Grandma Walking Strangely?](https://kids.frontiersin.org/articles/10.3389/frym.2021.572765), Tamaya Van Criekinge, Ann Hallemans. CC BY 4.0, 2021, for children
+- [Understanding Melanoma in Kids and Adults](https://kids.frontiersin.org/articles/10.3389/frym.2021.570445), Holly Neale, Jillian M. Richmond. CC BY 4.0, 2021, for children
+- [Bats, Blood, and the Biology of Iron: It Is All About Balance](https://kids.frontiersin.org/articles/10.3389/frym.2021.575121), Leah J. Kim, Jeeyon Jeong. CC BY 4.0, 2021, for children
+- [Daily Rhythms of the Body and the Biological Clock](https://kids.frontiersin.org/articles/10.3389/frym.2021.645707), Tamar Shochat, Eran Tauber. CC BY 4.0, 2021, for children
+- [What Is Albinism?](https://kids.frontiersin.org/articles/10.3389/frym.2021.570230), Ista A. Egbeto, Jillian M. Richmond. CC BY 4.0, 2021, for children
+- [Clostridium difficile: Bacteria That Can Infect People Taking Antibiotics](https://kids.frontiersin.org/articles/10.3389/frym.2021.587832), Michel Delmée. CC BY 4.0, 2021, for children
+- [Sepsis: When a Simple Infection Becomes Deadly](https://kids.frontiersin.org/articles/10.3389/frym.2021.639681), Andrew G. Farthing, Jessie Howell, J. Kenneth Baillie et al.. CC BY 4.0, 2021, for children
+- [Vaccination of Pregnant Women: Protecting Babies Even Before Birth!](https://kids.frontiersin.org/articles/10.3389/frym.2021.588591), Kirsten Maertens, Marjolein Orije, Elke Leuridan. CC BY 4.0, 2021, for children
+- [What is Vitiligo and How Can it Teach Us a Crucial Life Lesson?](https://kids.frontiersin.org/articles/10.3389/frym.2021.584941), Nicholas Leonard, Jillian M. Richmond. CC BY 4.0, 2021, for children
+- [What Happens to the Lungs When They Get Hurt?](https://kids.frontiersin.org/articles/10.3389/frym.2021.582902), Alexandra Jacqueline Boni, Willy Roque, Freddy Romero. CC BY 4.0, 2021, for children
+- [Coeliac Disease—What is it and How Can People Deal With it?](https://kids.frontiersin.org/articles/10.3389/frym.2021.555959), Magdalena Osial, Agnieszka Pregowska. CC BY 4.0, 2021, for children
+- [One Hundred Years of BCG: The World’s Most Widely Used Vaccine](https://kids.frontiersin.org/articles/10.3389/frym.2021.681024), Rachel Tanner, Helen McShane. CC BY 4.0, 2021, for children
+- [Rituximab: A “Magic Bullet” for Treating Some Blood Cancers](https://kids.frontiersin.org/articles/10.3389/frym.2021.594532), Robert Busch. CC BY 4.0, 2021, for children
+- [Can Bees Help us Find New Antibiotics?](https://kids.frontiersin.org/articles/10.3389/frym.2021.611604), Kirstie A. Goggin, Les Baillie. CC BY 4.0, 2021, for children
+- [How Do Gut Bacteria Regulate Our Immune System?](https://kids.frontiersin.org/articles/10.3389/frym.2021.721325), Dana Kadosh, Naama Geva-Zatorsky. CC BY 4.0, 2021, for children
+- [Let There be Light—A Rare Glimpse Into the Lives of Our gut Bacteria](https://kids.frontiersin.org/articles/10.3389/frym.2021.654760), Anna Golberg, Naama Geva-Zatorsky. CC BY 4.0, 2021, for children
+- [“It’s Time To Get Leave,” Says Fetuin-A to Calcium Phosphate](https://kids.frontiersin.org/articles/10.3389/frym.2021.551203), Willi Jahnen-Dechent, Irina Moshkova. CC BY 4.0, 2021, for children
+- [Treating Cancer With X-ray Radiation Therapy](https://kids.frontiersin.org/articles/10.3389/frym.2021.428516), Kristopher A. Lyons, Theodore H. Arsenault, Zi Ouyang. CC BY 4.0, 2021, for children
+- [Lessons From Lizards: How Scaly Superhealers Can Help Humans](https://kids.frontiersin.org/articles/10.3389/frym.2021.606902), Noeline Subramaniam, Kathy Jacyniak, Rebecca P. McDonald et al.. CC BY 4.0, 2021, for children
+- [What Teeth Can Tell Us](https://kids.frontiersin.org/articles/10.3389/frym.2021.605903), Klara Janjić, Fabian Kanz, Hermann Agis. CC BY 4.0, 2021, for children
+- [Healthy Meal, Happy Brain: How Diet Affects Brain Functioning](https://kids.frontiersin.org/articles/10.3389/frym.2021.578214), Fatima Ahmad, Hiba Hasan, Samar Abdelhady et al.. CC BY 4.0, 2021, for children
+- [Vaccines and Antibodies: Weapons in the Fight Against Ebola Virus](https://kids.frontiersin.org/articles/10.3389/frym.2021.593713), Patrice Debré, Marie Neunez, Michel Goldman. CC BY 4.0, 2021, for children
+- [Gut Coaching: How Immune Cells Become Superheroes…or Villains!](https://kids.frontiersin.org/articles/10.3389/frym.2021.619702), José Garrido-Mesa, Maria Garrido-Barros. CC BY 4.0, 2021, for children
+- [The Transcription of Life: From DNA to RNA](https://kids.frontiersin.org/articles/10.3389/frym.2020.599460), Roger D. Kornberg. CC BY 4.0, 2021, for children
+- [Targeted Degradation of Proteins — The Ubiquitin System](https://kids.frontiersin.org/articles/10.3389/frym.2021.662619), Aaron Ciechanover. CC BY 4.0, 2021, for children
+- [How Do Broken Bones Heal?](https://kids.frontiersin.org/articles/10.3389/frym.2021.579201), Magdalena Warczak, Katarzyna Krajewska, Justyna Chałubińska-Fendler et al.. CC BY 4.0, 2021, for children
+- [How the Innate Immune System Fights for Your Health](https://kids.frontiersin.org/articles/10.3389/frym.2021.609074), Mieke C. Louwe, Pål Aukrust. CC BY 4.0, 2021, for children
+- [Examining Blood Vessels Using Sound Waves](https://kids.frontiersin.org/articles/10.3389/frym.2021.618465), Christine M. Tallon, Kurt J. Smith, Nia Lewis et al.. CC BY 4.0, 2021, for children
+- [The Millions of Microbial Reasons You Need to Brush Your Teeth](https://kids.frontiersin.org/articles/10.3389/frym.2021.605224), Abigail Shahar Gancz, Sterling Wright, Nicole E. Moore et al.. CC BY 4.0, 2021, for children
+- [Ready, Set, Go! How the Heart and Lungs Respond to Exercise](https://kids.frontiersin.org/articles/10.3389/frym.2021.682141), Eleanor D. Muise, Rachel Gordon, Dawn A. Ericson Woods. CC BY 4.0, 2021, for children
+- [CRISPR: A New Way for Scientists to Edit DNA](https://kids.frontiersin.org/articles/10.3389/frym.2021.600133), Elisabeth A. Marnik, Carla Bautista, Anna Drangowska-Way et al.. CC BY 4.0, 2021, for children
+- [The Recycling System in Cells That Helps to Prevent Obesity](https://kids.frontiersin.org/articles/10.3389/frym.2021.593935), Carla Narro, Patricia Rivera, Eugenia Morselli. CC BY 4.0, 2021, for children
+- [Treating Bacterial Infections With a Protein From a Virus](https://kids.frontiersin.org/articles/10.3389/frym.2021.648764), Hugo Oliveira, Joana Azeredo. CC BY 4.0, 2021, for children
+- [How Can Dogs and Cats Help to Cure Human Cancers?](https://kids.frontiersin.org/articles/10.3389/frym.2021.700432), Laura Bongiovanni, Philip J. Bergman, Alain de Bruin. CC BY 4.0, 2022, for children
+- [Are Noisy Hospitals Making Us Sick?](https://kids.frontiersin.org/articles/10.3389/frym.2021.704123), Georgios Chatzilampri, Frank Stevens. CC BY 4.0, 2022, for children
+- [Chlorpromazine: Paving the Way for a Better Understanding of Schizophrenia](https://kids.frontiersin.org/articles/10.3389/frym.2022.676273), Sandhra Sushilkumar, Addison Claire Allen, Nico Steel Osier. CC BY 4.0, 2022, for children
+- [What Is Vaping?](https://kids.frontiersin.org/articles/10.3389/frym.2022.685883), Shawn H. Kelly, Sharon Levy. CC BY 4.0, 2022, for children
+- [Lise Meitner, the Scientist Who Changed Medicine by Splitting Atoms](https://kids.frontiersin.org/articles/10.3389/frym.2022.722112), Rebecca Drake, Samantha Y. A. Terry, Sophie Langdon. CC BY 4.0, 2022, for children
+- [The Secrets in our Teeth](https://kids.frontiersin.org/articles/10.3389/frym.2022.749555), Hannah F. James, Jacob I. Griffith, Kelsie Long et al.. CC BY 4.0, 2022, for children
+- [Why Is Skin Cancer Risk Elevated at Higher Altitudes?](https://kids.frontiersin.org/articles/10.3389/frym.2022.615634), Ilana D. Breen, Jillian M. Richmond. CC BY 4.0, 2022, for children
+- [Why Does Movement Help? The Remarkable Science of Physical Therapy](https://kids.frontiersin.org/articles/10.3389/frym.2022.639052), Joshua W. Pate, Verity Pacey. CC BY 4.0, 2022, for children
+- [Disease in a Dish: Using Stem Cells to Study Human Diseases](https://kids.frontiersin.org/articles/10.3389/frym.2022.800682), Roni Sarel-Gallily, Dan Vershkov. CC BY 4.0, 2022, for children
+- [Pump It Up!—Strong Muscles Can Make You Healthier](https://kids.frontiersin.org/articles/10.3389/frym.2022.672766), Javier Peña, Anna M. Señé-Mir, Iván Chulvi-Medrano et al.. CC BY 4.0, 2022, for children
+- [The Many Faces of Lyme Disease](https://kids.frontiersin.org/articles/10.3389/frym.2022.662665), Eva Gerlach, Tristan A. Nowak, Yi-Pin Lin et al.. CC BY 4.0, 2022, for children
+- [Can Personalized Nutrition Improve People’s Diets?](https://kids.frontiersin.org/articles/10.3389/frym.2022.718748), Katherine M. Livingstone, Carlos Celis-Morales, John C. Mathers. CC BY 4.0, 2022, for children
+- [The Power of Your Adrenal Glands to Help You Cope With Stress](https://kids.frontiersin.org/articles/10.3389/frym.2022.683150), Gerard Ruiz-Babot, Miriam Veiras Becerra. CC BY 4.0, 2022, for children
+- [How Can New Personalized Nutrition Tools Improve Health?](https://kids.frontiersin.org/articles/10.3389/frym.2022.738922), Katherine J. Li, Kathryn J. Burton-Pimentel, Elske M. Brouwer-Brolsma et al.. CC BY 4.0, 2022, for children
+- [Can Vitamins Slow Down the Body’s Aging Process?](https://kids.frontiersin.org/articles/10.3389/frym.2022.707514), Chanachai Sae-Lee, Julien De Biasi, John C. Mathers. CC BY 4.0, 2022, for children
+- [Using Self-Compassion to Manage Difficult Sport Experiences](https://kids.frontiersin.org/articles/10.3389/frym.2022.672376), Leah J. Ferguson, Tara-Leigh F. McHugh. CC BY 4.0, 2022, for children
+- [Does It Matter What Kind of Dairy Products We Eat?](https://kids.frontiersin.org/articles/10.3389/frym.2022.701607), Amanda Rundblad, Kirsten B. Holven, Linn K. L. Øyri et al.. CC BY 4.0, 2022, for children
+- [Helping People Hear Better With “Smart” Hearing Devices](https://kids.frontiersin.org/articles/10.3389/frym.2022.703643), Tobias Goehring, Jessica Monaghan. CC BY 4.0, 2022, for children
+- [Hungry? How What You Eat Affects Your Skin](https://kids.frontiersin.org/articles/10.3389/frym.2022.741580), Alice A. Amudzi, Jillian M. Richmond. CC BY 4.0, 2022, for children
+- [How Sports Can Prepare You for Life](https://kids.frontiersin.org/articles/10.3389/frym.2022.666078), Corliss Bean, Sara Kramers. CC BY 4.0, 2022, for children
+- [What Is Eczema?](https://kids.frontiersin.org/articles/10.3389/frym.2022.764748), Margaret E. Scollan, Christine T. Lauren. CC BY 4.0, 2022, for children
+- [Acute Appendicitis: What Is It and How Do Doctors Treat It?](https://kids.frontiersin.org/articles/10.3389/frym.2022.720179), Nuno Gonçalves, Olga Oliveira, Joaquim Costa Pereira. CC BY 4.0, 2022, for children
+- [Vitamin D: How the “Sunshine Vitamin” Affects Our Health](https://kids.frontiersin.org/articles/10.3389/frym.2022.763513), Harshini Rajendran, Sahana Vasudevan, Adline Princy Solomon. CC BY 4.0, 2022, for children
+- [The Human-Microbial Partnership: Even Our Brains Benefit!](https://kids.frontiersin.org/articles/10.3389/frym.2022.714243), Jeanette C. Perron, Joanne M. Carroll. CC BY 4.0, 2022, for children
+- [Are Eggs a Superpower for the Brain and Memory?](https://kids.frontiersin.org/articles/10.3389/frym.2022.697754), Maija P. T. Ylilauri, Jyrki K. Virtanen. CC BY 4.0, 2022, for children
+- [The Pop and Color of Our Electrified Muscles](https://kids.frontiersin.org/articles/10.3389/frym.2022.742590), Tiffany Hamstreet, Silvia Muceli. CC BY 4.0, 2022, for children
+- [Can We Help Teeth to Repair Themselves?](https://kids.frontiersin.org/articles/10.3389/frym.2022.716966), Caroline Amaro da Silva, Luciano Aparecido de Almeida-Júnior, Francisco Wanderley Garcia Paula-Silva. CC BY 4.0, 2022, for children
+- [Looking Inside the Human Body Using Radioactive Atoms](https://kids.frontiersin.org/articles/10.3389/frym.2022.689970), M. Grace O’Malley, James A. H. Inkster. CC BY 4.0, 2022, for children
+- [How Does Light Affect the Body’s Internal Clock?](https://kids.frontiersin.org/articles/10.3389/frym.2022.748342), Ashika D. Kuchhangi, Ethan D. Buhr. CC BY 4.0, 2022, for children
+- [What Worms Can Tell Us About Cocaine](https://kids.frontiersin.org/articles/10.3389/frym.2022.738523), Soren Emerson, Ricky Granger. CC BY 4.0, 2022, for children
+- [Can Eating Bacteria In Dairy Products Support Your Health?](https://kids.frontiersin.org/articles/10.3389/frym.2022.721939), Thomas Roder, Grégory Pimentel, Cornelia Bär et al.. CC BY 4.0, 2022, for children
+- [Diabetes Changes Your Lifestyle, But it Does not Change You](https://kids.frontiersin.org/articles/10.3389/frym.2022.819497), Artur Rydosz, Agnieszka Pregowska, Magdalena Osial. CC BY 4.0, 2022, for children
+- [Eat Fruits In-Season to Give Rhythm to Your Life](https://kids.frontiersin.org/articles/10.3389/frym.2022.754655), Álvaro Cruz-Carrión, Ma Josefina Ruiz de Azua, Francisca Isabel Bravo et al.. CC BY 4.0, 2022, for children
+- [Can We Heal A Broken Heart With Cells?](https://kids.frontiersin.org/articles/10.3389/frym.2022.746884), Ana Spasojevic, Marc Ruel, Erik J. Suuronen et al.. CC BY 4.0, 2022, for children
+- [Are Red and Processed Meats Bad For Our Health?](https://kids.frontiersin.org/articles/10.3389/frym.2022.720495), Lieselot Y. Hemeryck, Sophie Goethals, Lieven Van Meulebroek et al.. CC BY 4.0, 2022, for children
+- [What Is Acne and What Causes It?](https://kids.frontiersin.org/articles/10.3389/frym.2022.787466), Jenna Mulhearn, Jillian M. Richmond. CC BY 4.0, 2022, for children
+- [What Is Next-Generation Sequencing and Why do we Need it?](https://kids.frontiersin.org/articles/10.3389/frym.2022.746502), Subhrajit Barua, Shinjini Bandopadhyay, Soham Biswas et al.. CC BY 4.0, 2022, for children
+- [Zoonoses—Diseases Naturally Transmitted From Animals to Humans](https://kids.frontiersin.org/articles/10.3389/frym.2022.833893), Paolo Zucca, Alessandra Scagliarini, Yashwantrao Ramma et al.. CC BY 4.0, 2022, for children
+- [Why Does My Prosthetic Hand Not Always Do What It Is Told?](https://kids.frontiersin.org/articles/10.3389/frym.2022.786663), Alix Chadwell, Michael Prince, John Head et al.. CC BY 4.0, 2022, for children
+- [Brain Disorders: When One Bad Protein Spoils the Whole Bunch](https://kids.frontiersin.org/articles/10.3389/frym.2022.755262), Mohammad Amine Reslan, Maha Tabet, Rachel Nickles et al.. CC BY 4.0, 2022, for children
+- [How Is Brain Aging Influenced by Where We Live?](https://kids.frontiersin.org/articles/10.3389/frym.2022.793224), Jeanne Duchesne, Marion Mortamais, Claudine Berr et al.. CC BY 4.0, 2022, for children
+- [Could a Medication Help With Bleeding Between the Skull and the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2022.789786), Aswin Chari, Keng Siang Lee, Alexander Alamri et al.. CC BY 4.0, 2022, for children
+- [What Is Good About Blood?](https://kids.frontiersin.org/articles/10.3389/frym.2022.854233), Addie B. Spier, Colin E. Evans. CC BY 4.0, 2022, for children
+- [Refining Research to Improve the Lives of Laboratory Mice](https://kids.frontiersin.org/articles/10.3389/frym.2022.954413), Paulin Jirkof. CC BY 4.0, 2022, for children
+- [Reducing the Number of Research Animals: How Imaging Technologies Can Help](https://kids.frontiersin.org/articles/10.3389/frym.2022.953662), Jordi L. Tremoleda. CC BY 4.0, 2022, for children
+- [Multiple Sclerosis in Children](https://kids.frontiersin.org/articles/10.3389/frym.2022.791562), Danny A. Kwong, Jonathan D. Santoro, Jillian M. Richmond. CC BY 4.0, 2022, for children
+- [How Physical Activity Can Help You Listen to Your Body](https://kids.frontiersin.org/articles/10.3389/frym.2022.832483), Amie Wallman-Jones, Mirko Schmidt. CC BY 4.0, 2022, for children
+- [Obstructive Lung Disease Is About More Than Just Airways: Blood Supply Matters](https://kids.frontiersin.org/articles/10.3389/frym.2022.782218), Amanda S. Paynter, Vanessa Lai, Reggie Smyth et al.. CC BY 4.0, 2022, for children
+- [What Are the Health Benefits of Organized Sports?](https://kids.frontiersin.org/articles/10.3389/frym.2022.817366), Connor Claus, Jami Miller, Tamara B. Miller. CC BY 4.0, 2022, for children
+- [Aids: Facts, Fiction, and Future](https://kids.frontiersin.org/articles/10.3389/frym.2022.912547), Françoise Barré-Sinoussi. CC BY 4.0, 2022, for children
+- [How Does Lifestyle Affect Colorectal Cancer Risk?](https://kids.frontiersin.org/articles/10.3389/frym.2022.733901), Fiona C. Malcomson, Naomi D. Willis, John C. Mathers. CC BY 4.0, 2022, for children
+- [The Smell of the Kitchen](https://kids.frontiersin.org/articles/10.3389/frym.2022.914163), Fabrizio Masciulli, Donatella Ambroselli, Enrico Romano et al.. CC BY 4.0, 2022, for children
+- [Brain Training Games: An Effective Tool in the Fight Against Dementia](https://kids.frontiersin.org/articles/10.3389/frym.2022.904425), Bruno Bonnechère. CC BY 4.0, 2022, for children
+- [How a Component of Marijuana Can Be Used to Treat Epilepsy](https://kids.frontiersin.org/articles/10.3389/frym.2022.817939), Aline de Castro Santos, Ana Clara Matoso Montuori de Andrade, Eliza Mathias Melo et al.. CC BY 4.0, 2022, for children
+- [Dental Plaque: Bacterial Shenanigans Above and Below the Gumline](https://kids.frontiersin.org/articles/10.3389/frym.2022.811463), Jason T. F. Wing, J. Christopher Fenno, Betsy Foxman et al.. CC BY 4.0, 2022, for children
+- [Why Is There Iodine in Table Salt?](https://kids.frontiersin.org/articles/10.3389/frym.2022.873610), Ayla Secio-Silva, Tatienne N. Figueira-Costa, Felipe Emrich et al.. CC BY 4.0, 2022, for children
+- [What Is Fructose and How Does It Make Sweet Drinks Dangerous for Your Health?](https://kids.frontiersin.org/articles/10.3389/frym.2022.890406), Elizabeth Nieto-Mazzocco, Elena Franco-Robles, Osmar A. Jaramillo-Morales et al.. CC BY 4.0, 2022, for children
+- [The Sounds Around Us in Cities and Buildings](https://kids.frontiersin.org/articles/10.3389/frym.2022.910059), Francesco Aletta, Simone Torresin. CC BY 4.0, 2022, for children
+- [Feed Your Mitochondria and Shape Your Body!](https://kids.frontiersin.org/articles/10.3389/frym.2022.718698), Laura Bordoni, Rosita Gabbianelli. CC BY 4.0, 2022, for children
+- [Replacing Animal Testing: How and When?](https://kids.frontiersin.org/articles/10.3389/frym.2022.959496), Thomas Hartung. CC BY 4.0, 2022, for children
+- [MedlinePlus Genetics: health conditions](https://medlineplus.gov/download/ghr-summaries.xml), US National Library of Medicine. Public domain
+
+## philosophy reasoning
+
+- [Forallx yyc: UCalgary version of forallx, an introduction to formal logic](https://github.com/rzach/forallx-yyc/tree/e1996fc1175539d8752ec3f7c062c034eeed393e), rzach contributors. CC BY 4.0
+- [The Republic](https://www.gutenberg.org/ebooks/150), Plato. Public domain, 375 BCE
+- [Apology](https://www.gutenberg.org/ebooks/1656), Plato. Public domain, 390 BCE
+- [Meditations](https://www.gutenberg.org/ebooks/2680), Marcus Aurelius, Emperor of Rome. Public domain, 180
+- [An Enquiry Concerning Human Understanding](https://www.gutenberg.org/ebooks/9662), Hume, David. Public domain, 1748
+- [Discourse on the Method of Rightly Conducting One's Reason and of Seeking Truth in the Sciences](https://www.gutenberg.org/ebooks/59), Descartes, René. Public domain, 1637
+- [How We Think](https://www.gutenberg.org/ebooks/37423), Dewey, John. Public domain, 1910
+- [A System of Logic, Ratiocinative and Inductive](https://www.gutenberg.org/ebooks/27942), Mill, John Stuart. Public domain, 1843
+- [Pragmatism](https://www.gutenberg.org/ebooks/5116), James, William. Public domain, 1907
+- [Essays of Michel de Montaigne — Complete](https://www.gutenberg.org/ebooks/3600), Montaigne, Michel de. Public domain, 1580
+- [Essays by Ralph Waldo Emerson](https://www.gutenberg.org/ebooks/16643), Emerson, Ralph Waldo. Public domain, 1841
+- [The Essays or Counsels, Civil and Moral](https://www.gutenberg.org/ebooks/575), Bacon, Francis. Public domain, 1625
+- [Sadhana : the realisation of life](https://www.gutenberg.org/ebooks/6842), Tagore, Rabindranath. Public domain, 1913
+- [Walden, and On The Duty Of Civil Disobedience](https://www.gutenberg.org/ebooks/205), Thoreau, Henry David. Public domain, 1854
+- [Philosophy of the Spike: Rate-Based vs. Spike-Based Theories of the Brain](https://europepmc.org/article/PMC/PMC4639701), Brette R. CC BY, 2015
+- [Mendelian randomization: genetic anchors for causal inference in epidemiological studies](https://europepmc.org/article/PMC/PMC4170722), Davey Smith G, Hemani G. CC BY, 2014
+- [Consciousness: here, there and everywhere?](https://europepmc.org/article/PMC/PMC4387509), Tononi G, Koch C. CC BY, 2015
+- [Nature and Consequences of Biological Reductionism for the Immunological Study of Infectious Diseases](https://europepmc.org/article/PMC/PMC5449438), Rivas AL, Leitner G, Jankowski MD et al.. CC BY, 2017
+- [Big data: the end of the scientific method?](https://europepmc.org/article/PMC/PMC6388004), Succi S, Coveney PV. CC BY, 2019
+- [Causal inference with observational data: the need for triangulation of evidence](https://europepmc.org/article/PMC/PMC8020490), Hammerton G, Munafò MR. CC BY, 2021
+- [From Reductionism Toward Integration: Understanding How Social Behavior Emerges From Integrated Circuits](https://europepmc.org/article/PMC/PMC9010670), Dickinson SY, Kelly DA, Padilla SL et al.. CC BY, 2022
+
+## physics
+
+- [ComputationalPhysics: Introductory course in Computational Physics, including linear algebra, eigenvalue](https://github.com/CompPhysics/ComputationalPhysics/tree/be73eb8bbb989a69fb27e87d7d2686451e7e81f9), CompPhysics contributors. CC0
+- [ComputationalPhysics2: Advanced course in Computational Physics, see texbook at](https://github.com/CompPhysics/ComputationalPhysics2/tree/b058d366ea8ceea41e3343d09b1c722d514ebe96), CompPhysics contributors. CC0
+- [CFDPython: A sequence of Jupyter notebooks featuring the "12 Steps to Navier-Stokes"](https://github.com/barbagroup/CFDPython/tree/92c8220070824e95402d83f193c4e496f4308dcb), barbagroup contributors. CC BY 4.0
+- [Opticks](https://www.gutenberg.org/ebooks/33504), Newton, Isaac. Public domain, 1704
+- [Six Lectures on Light](https://www.gutenberg.org/ebooks/14000), Tyndall, John. Public domain, 1873
+- [Sound](https://www.gutenberg.org/ebooks/54969), Tyndall, John. Public domain, 1867
+- [Soap-Bubbles and the Forces Which Mould Them](https://www.gutenberg.org/ebooks/33370), Boys, C. V. (Charles Vernon). Public domain, 1890
+- [Physics](https://www.gutenberg.org/ebooks/40175), Tower, Willis E. (Willis Eugene). Public domain, 1920
+- [Siyavula: Energy and change glossary, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-and-change-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Energy transfer to surroundings, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/energy-transfer-to-surroundings), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Heat energy transfer, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/heat-energy-transfer), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Heat insulation and energy saving, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/heat-insulation-and-energy-saving), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Historical development of astronomy, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/historical-development-of-astronomy), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Life and living glossary, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/life-and-living-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Potential and kinetic energy, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/potential-and-kinetic-energy), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Properties of materials, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/properties-of-materials), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Sources of energy, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/sources-of-energy), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The national electricity supply system, natural sciences grade 7](https://www.siyavula.com/read/za/natural-sciences/grade-7/the-national-electricity-supply-system), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Energy and change glossary, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-and-change-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Energy transfer in electrical systems, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/energy-transfer-in-electrical-systems), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Interactions and interdependence within the environment, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/interactions-and-interdependence-within-the-environment), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Life and living glossary, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/life-and-living-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Series and parallel circuits, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/series-and-parallel-circuits), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Static electricity, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/static-electricity), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Visible light, natural sciences grade 8](https://www.siyavula.com/read/za/natural-sciences/grade-8/visible-light), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Compounds, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/compounds), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Forces, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/forces), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Life and living glossary, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/life-and-living-glossary), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Resistance, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/resistance), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Safety with electricity, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/safety-with-electricity), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Series and parallel circuits, natural sciences grade 9](https://www.siyavula.com/read/za/natural-sciences/grade-9/series-and-parallel-circuits), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electric circuits, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/electric-circuits), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electromagnetic radiation, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/electromagnetic-radiation), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electrostatics, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/electrostatics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Longitudinal waves, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/longitudinal-waves), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Magnetism, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/magnetism), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Skills for science, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/skills-for-science), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Sound, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/sound), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The particles that substances are made of, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/the-particles-that-substances-are-made-of), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Transverse pulses, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/transverse-pulses), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Transverse waves, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/transverse-waves), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Vectors and scalars, physical sciences grade 10](https://www.siyavula.com/read/za/physical-sciences/grade-10/vectors-and-scalars), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: 2d and 3d wavefronts, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/2d-and-3d-wavefronts), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electric circuits, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/electric-circuits), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electromagnetism, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/electromagnetism), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electrostatics, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/electrostatics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Geometrical optics, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/geometrical-optics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Ideal gases, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/ideal-gases), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Newtons laws, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/newtons-laws), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Vectors in two dimensions, physical sciences grade 11](https://www.siyavula.com/read/za/physical-sciences/grade-11/vectors-in-two-dimensions), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Doppler effect, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/doppler-effect), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electric circuits, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/electric-circuits), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Electrodynamics, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/electrodynamics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Momentum and impulse, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/momentum-and-impulse), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Skills for science, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/skills-for-science), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Vertical projectile motion in one dimension, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/vertical-projectile-motion-in-one-dimension), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Work energy and power, physical sciences grade 12](https://www.siyavula.com/read/za/physical-sciences/grade-12/work-energy-and-power), Siyavula and volunteers. CC BY 3.0
+- [Computational fluid dynamics modelling in cardiovascular medicine](https://europepmc.org/article/PMC/PMC4717410), Morris PD, Narracott A, von Tengg-Kobligk H et al.. CC BY, 2016
+- [Quantum mechanical effects in plasmonic structures with subnanometre gaps](https://europepmc.org/article/PMC/PMC4895716), Zhu W, Esteban R, Borisov AG et al.. CC BY, 2016
+- [Optical Tweezers in Studies of Red Blood Cells](https://europepmc.org/article/PMC/PMC7140472), Zhu R, Avsievich T, Popov A et al.. CC BY, 2020
+- [Optical meta-waveguides for integrated photonics and beyond](https://europepmc.org/article/PMC/PMC8608813), Meng Y, Chen Y, Lu L et al.. CC BY, 2021
+- [Thermodynamics and Kinetics of Drug-Target Binding by Molecular Simulation](https://europepmc.org/article/PMC/PMC8011912), Decherchi S, Cavalli A. CC BY, 2020
+- [A hitchhiker's guide to diffusion tensor imaging](https://europepmc.org/article/PMC/PMC3594764), Soares JM, Marques P, Alves V et al.. CC BY, 2013
+- [Ultrasound Neuromodulation: A Review of Results, Mechanisms and Safety](https://europepmc.org/article/PMC/PMC6996285), Blackmore J, Shrivastava S, Shrivastava S et al.. CC BY, 2019
+- [Measuring acoustic habitats](https://europepmc.org/article/PMC/PMC4413749), Merchant ND, Fristrup KM, Johnson MP et al.. CC BY, 2015
+- [Cerebrospinal fluid dynamics and intracranial pressure elevation in neurological diseases](https://europepmc.org/article/PMC/PMC6456952), Bothwell SW, Janigro D, Patabendige A. CC BY, 2019
+- [Quantum dots for live cell and in vivo imaging](https://europepmc.org/article/PMC/PMC2660663), Walling MA, Novak JA, Shepard JRE. CC BY, 2009
+- [Optical Tweezers: Phototoxicity and Thermal Stress in Cells and Biomolecules](https://europepmc.org/article/PMC/PMC6722566), Blázquez-Castro A. CC BY, 2019
+- [Recent advances in 2D, 3D and higher-order topological photonics](https://europepmc.org/article/PMC/PMC7371865), Kim M, Jacob Z, Rho J. CC BY, 2020
+- [Are There Other Earths Out There? Astronomers’ First Clues to an Answer Date Back 100 Years](https://kids.frontiersin.org/articles/10.3389/frym.2016.00006), Benjamin Zuckerman. CC BY 4.0, 2016, for children
+- [Seeing the Shadow of Rings around a “Super Saturn”](https://kids.frontiersin.org/articles/10.3389/frym.2016.00025), Matthew Kenworthy. CC BY 4.0, 2016, for children
+- [Using Bright Streams to Learn about Dark Matter](https://kids.frontiersin.org/articles/10.3389/frym.2017.00029), Wayne Ngan. CC BY 4.0, 2017, for children
+- [How Do Scientists Know Dark Matter Exists?](https://kids.frontiersin.org/articles/10.3389/frym.2021.576034), Vishnu Prithiv Bhathe, Christina Brennan, Stephanie Ellis et al.. CC BY 4.0, 2021, for children
+- [Levitating Objects Using Sound](https://kids.frontiersin.org/articles/10.3389/frym.2021.678021), Bruce W. Drinkwater. CC BY 4.0, 2021, for children
+- [Acoustics Of Classrooms](https://kids.frontiersin.org/articles/10.3389/frym.2022.804634), Stephen Dance, Eric Ballestero. CC BY 4.0, 2022, for children
+
+## practical skills
+
+- [Lc data intro: Library Carpentry: Introduction to Working with Data (Regular Expressions)](https://github.com/LibraryCarpentry/lc-data-intro/tree/eabbf35370e0bf2330469c3e783c2b914c2e39cb), LibraryCarpentry contributors. CC BY 4.0
+- [Curriculum development: DEPRECATED The Curriculum Development Handbook. How to assemble and maintain a](https://github.com/carpentries/curriculum-development/tree/8b855636482fbfce3faa8c0a9b0166bd4de2efcf), carpentries contributors. CC BY 4.0
+- [The turing way: Book repository for The Turing Way: a how to guide for reproducible, ethical and](https://github.com/the-turing-way/the-turing-way/tree/070b3124f6ae75bd9ac6019e1e7e345e32e21d4b), the-turing-way contributors. CC BY 4.0
+- [Knots, Splices and Rope Work](https://www.gutenberg.org/ebooks/13510), Verrill, A. Hyatt (Alpheus Hyatt). Public domain, 1912
+- [Woodwork joints](https://www.gutenberg.org/ebooks/21531), Fairham, William. Public domain, 1920
+- [How to Study](https://www.gutenberg.org/ebooks/30309), Swain, George Fillmore. Public domain, 1917
+- [Chess Fundamentals](https://www.gutenberg.org/ebooks/33870), Capablanca, José Raúl. Public domain, 1921
+- [Elements of woodwork](https://www.gutenberg.org/ebooks/69019), King, Charles A. (Charles Albert). Public domain, 1911
+- [Carpentry](https://www.gutenberg.org/ebooks/70226), Griffith, Ira Samuel. Public domain, 1916
+- [The Cooking Manual of Practical Directions for Economical Every-Day Cookery](https://www.gutenberg.org/ebooks/31605), Corson, Juliet. Public domain, 1877
+- [The Art of War](https://www.gutenberg.org/ebooks/132), Sunzi, active 6th century B.C.. Public domain, 450 BCE
+- [The impact of the FIFA 11+ training program on injury prevention in football players: a systematic review](https://europepmc.org/article/PMC/PMC4245655), Barengo NC, Meneses-Echávez JF, Ramírez-Vélez R et al.. CC BY, 2014
+- [What are the main running-related musculoskeletal injuries? A Systematic Review](https://europepmc.org/article/PMC/PMC4269925), Lopes AD, Hespanhol Júnior LC, Yeung SS et al.. CC BY, 2012
+- [Effects of Strength Training on the Physiological Determinants of Middle- and Long-Distance Running Performance: A Systematic Review](https://europepmc.org/article/PMC/PMC5889786), Blagrove RC, Howatson G, Hayes PR. CC BY, 2018
+- [Effectiveness of Warm-Up Intervention Programs to Prevent Sports Injuries among Children and Adolescents: A Systematic Review and Meta-Analysis](https://europepmc.org/article/PMC/PMC9140806), Ding L, Luo J, Smith DM et al.. CC BY, 2022
+- [Inertial Sensor Technology for Elite Swimming Performance Analysis: A Systematic Review](https://europepmc.org/article/PMC/PMC4732051), Mooney R, Corley G, Godfrey A et al.. CC BY, 2015
+- [Coaching and guidance with patient decision aids: A review of theoretical and empirical evidence](https://europepmc.org/article/PMC/PMC4045677), Stacey D, Kryworuchko J, Belkora J et al.. CC BY, 2013
+- [The Use of Microtechnology to Quantify the Peak Match Demands of the Football Codes: A Systematic Review](https://europepmc.org/article/PMC/PMC6182461), Whitehead S, Till K, Weaving D et al.. CC BY, 2018
+- [Incidence of Running-Related Injuries Per 1000 h of running in Different Types of Runners: A Systematic Review and Meta-Analysis](https://europepmc.org/article/PMC/PMC4473093), Videbæk S, Bueno AM, Nielsen RO et al.. CC BY, 2015
+- [Effects of Strength Training Using Unstable Surfaces on Strength, Power and Balance Performance Across the Lifespan: A Systematic Review and Meta-analysis](https://europepmc.org/article/PMC/PMC4656700), Behm DG, Muehlbauer T, Kibele A et al.. CC BY, 2015
+- [The Efficacy of Re-Warm-Up Practices during Half-Time: A Systematic Review](https://europepmc.org/article/PMC/PMC8466564), González-Devesa D, Vaquera A, Suárez-Iglesias D et al.. CC BY, 2021
+- [A systematic literature review on first aid provided by laypeople to trauma victims](https://europepmc.org/article/PMC/PMC3495299), Tannvik TD, Bakke HK, Wisborg T. CC BY, 2012
+- [A deep learning based system for handwashing procedure evaluation](https://europepmc.org/article/PMC/PMC9022899), Greco A, Percannella G, Ritrovato P et al.. CC BY, 2022
+- [Evidence on physical activity and falls prevention for people aged 65+ years: systematic review to inform the WHO guidelines on physical activity and sedentary behaviour](https://europepmc.org/article/PMC/PMC7689963), Sherrington C, Fairhall N, Kwok W et al.. CC BY, 2020
+- [Extracorporeal Cardiopulmonary Resuscitation for Out-of-Hospital Cardiac Arrest in Adult Patients](https://europepmc.org/article/PMC/PMC7428656), Inoue A, Hifumi T, Sakamoto T et al.. CC BY, 2020
+- [Evidence-based treatment recommendations for neck and low back pain across Europe: A systematic review of guidelines](https://europepmc.org/article/PMC/PMC7839780), Corp N, Mansell G, Stynes S et al.. CC BY, 2021
+- [Vision zero: a toolkit for road safety in the modern era](https://europepmc.org/article/PMC/PMC5219975), Kim E, Muennig P, Rosen Z. CC BY, 2017
+- [Psychological First Aid Training: A Scoping Review of Its Application, Outcomes and Implementation](https://europepmc.org/article/PMC/PMC8123604), Wang L, Norman I, Xiao T et al.. CC BY, 2021
+- [Effectiveness of Creatine Supplementation on Aging Muscle and Bone: Focus on Falls Prevention and Inflammation](https://europepmc.org/article/PMC/PMC6518405), Candow DG, Forbes SC, Chilibeck PD et al.. CC BY, 2019
+- [Ten simple rules for reporting a bug](https://europepmc.org/article/PMC/PMC9562159), Haller BC. CC BY, 2022
+- [Ten simple rules for unbiased teaching](https://europepmc.org/article/PMC/PMC9536547), Mobbs D, Tashjian SM. CC BY, 2022
+- [Ten simple rules for writing a Registered Report](https://europepmc.org/article/PMC/PMC9612468), Henderson EL, Chambers CD. CC BY, 2022
+- [Ten simple rules for developing visualization tools in genomics](https://europepmc.org/article/PMC/PMC9648702), Durant E, Rouard M, Ganko EW et al.. CC BY, 2022
+- [Ten simple rules for running a summer research program](https://europepmc.org/article/PMC/PMC9632878), Ayoob JC, Ramírez-Lugo JS. CC BY, 2022
+- [Ten simple rules for teaching yourself R](https://europepmc.org/article/PMC/PMC9436135), Lawlor J, Banville F, Forero-Muñoz NR et al.. CC BY, 2022
+- [Ten simple rules for good leadership](https://europepmc.org/article/PMC/PMC9182262), Bourne PE. CC BY, 2022
+- [Ten simple rules for funding scientific open source software](https://europepmc.org/article/PMC/PMC9671312), Strasser C, Hertweck K, Greenberg J et al.. CC BY, 2022
+- [Ten simple rules to host an inclusive conference](https://europepmc.org/article/PMC/PMC9302732), Joo R, Sánchez-Tapia A, Mortara S et al.. CC BY, 2022
+- [Ten simple rules for creating a global network in computational biology](https://europepmc.org/article/PMC/PMC9612568), Adams JI, Ferebee T, Minto M et al.. CC BY, 2022
+- [Ten simple rules for good research practice](https://europepmc.org/article/PMC/PMC9223329), Schwab S, Janiaud P, Dayan M et al.. CC BY, 2022
+- [Ten simple rules on how to develop a stakeholder engagement plan](https://europepmc.org/article/PMC/PMC9560496), Hollmann S, Regierer B, Bechis J et al.. CC BY, 2022
+- [Ten simple rules for reporting information on species interactions](https://europepmc.org/article/PMC/PMC9371290), Kita CA, Florez-Montero G, Montoya-Bustamante S et al.. CC BY, 2022
+- [Ten simple rules in biomedical engineering to improve healthcare equity](https://europepmc.org/article/PMC/PMC9560067), Lanier OL, Green MD, Barabino GA et al.. CC BY, 2022
+- [Ten simple rules for creating and sustaining antiracist graduate programs](https://europepmc.org/article/PMC/PMC9560489), Perez-Lopez E, Gavrilova L, Disla J et al.. CC BY, 2022
+- [Ten simple rules for establishing a mentorship programme](https://europepmc.org/article/PMC/PMC9098017), Treasure AM, Hall SM, Lesko I et al.. CC BY, 2022
+- [Ten simple rules for organizing a special session at a scientific conference](https://europepmc.org/article/PMC/PMC9409505), Chicco D, Bourne PE. CC BY, 2022
+- [Ten simple rules for a successful international consortium in big data omics](https://europepmc.org/article/PMC/PMC9584380), Stobbe MD, Gonzalez-Perez A, Lopez-Bigas N et al.. CC BY, 2022
+- [Ten simple rules for improving communication among scientists](https://europepmc.org/article/PMC/PMC9223317), Bautista C, Alfuraiji N, Drangowska-Way A et al.. CC BY, 2022
+- [Ten simple rules to ruin a collaborative environment](https://europepmc.org/article/PMC/PMC9009642), Lawrence-Dill CJ, Allscheid RL, Boaitey A et al.. CC BY, 2022
+- [Ten simple rules for succeeding as an underrepresented STEM undergraduate](https://europepmc.org/article/PMC/PMC9182298), Massey MDB, Arif S, Embuldeniya S et al.. CC BY, 2022
+- [Ten simple rules for principled simulation modelling](https://europepmc.org/article/PMC/PMC8970361), Fogarty L, Ammar M, Holding T et al.. CC BY, 2022
+- [Ten simple rules to cultivate belonging in collaborative data science research teams](https://europepmc.org/article/PMC/PMC9632775), Gaynor KM, Azevedo T, Boyajian C et al.. CC BY, 2022
+- [Ten simple rules for initial data analysis](https://europepmc.org/article/PMC/PMC8870512), Baillie M, le Cessie S, Schmidt CO et al.. CC BY, 2022
+- [Ten simple rules for managing communications with a large number of coauthors](https://europepmc.org/article/PMC/PMC9246131), Muscarella R, Poorter L. CC BY, 2022
+- [Ten simple rules for navigating the reference letter seeking process](https://europepmc.org/article/PMC/PMC9135290), Peña C, Steele LJ, Karhson DS et al.. CC BY, 2022
+- [Ten simple rules for finding and selecting R packages](https://europepmc.org/article/PMC/PMC8946669), Wendt CJ, Anderson GB. CC BY, 2022
+- [Ten simple rules for building an enthusiastic iGEM team](https://europepmc.org/article/PMC/PMC8896677), Morales LG, Savelkoul NHA, Robaey Z et al.. CC BY, 2022
+- [Ten simple rules for getting started with statistics in graduate school](https://europepmc.org/article/PMC/PMC9022819), Zitomer RA, Karr J, Kerstens M et al.. CC BY, 2022
+- [Ten simple rules for effective presentation slides](https://europepmc.org/article/PMC/PMC8638955), Naegle KM. CC BY, 2021
+- [Ten simple rules for large-scale data processing](https://europepmc.org/article/PMC/PMC8830682), Fungtammasan A, Lee A, Taroni J et al.. CC BY, 2022
+- [Ten simple rules for improving research data discovery](https://europepmc.org/article/PMC/PMC8830647), Contaxis N, Clark J, Dellureficio A et al.. CC BY, 2022
+- [Ten simple rules for maximizing the recommendations of the NIH data management and sharing plan](https://europepmc.org/article/PMC/PMC9348704), Gonzales S, Carson MB, Holmes K. CC BY, 2022
+- [Ten simple rules for building a successful science start-up](https://europepmc.org/article/PMC/PMC8989209), Reichmuth T, Ewald CY. CC BY, 2022
+- [Ten simple rules for designing and running a computing minor for bio/chem students](https://europepmc.org/article/PMC/PMC9282537), Reyes RJ, Hosmane N, Ihorn S et al.. CC BY, 2022
+- [Ten simple rules for making a software tool workflow-ready](https://europepmc.org/article/PMC/PMC8946750), Brack P, Crowther P, Soiland-Reyes S et al.. CC BY, 2022
+
+## probability statistics
+
+- [Probabilistic Programming and Bayesian Methods for Hackers: aka "Bayesian Methods for Hackers": An introduction to Bayesian methods + probabilistic](https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/tree/ffb460e2281322b501a8c1ec31d6fe59c7bd5745), CamDavidsonPilon contributors. MIT
+- [Pymc examples: Examples of PyMC models, including a library of Jupyter notebooks.](https://github.com/pymc-devs/pymc-examples/tree/fed95b2d300b9f0ec39027631095b5accbcfc69c), pymc-devs contributors. MIT
+- [High dimensional stats r: High-dimensional statistics with R](https://github.com/carpentries-incubator/high-dimensional-stats-r/tree/5bbc69288f429f1e225a170b367bef3f02864585), carpentries-incubator contributors. CC BY 4.0
+- [Data Science For Beginners: 10 Weeks, 20 Lessons, Data Science for All!](https://github.com/microsoft/Data-Science-For-Beginners/tree/eb71226f3038092fc3c96335b1bd756c29b20421), microsoft contributors. MIT
+- [A Philosophical Essay on Probabilities](https://www.gutenberg.org/ebooks/58881), Laplace, Pierre Simon, marquis de. Public domain, 1814
+- [The Logic of Chance, 3rd edition](https://www.gutenberg.org/ebooks/57359), Venn, John. Public domain, 1888
+- [Siyavula: Probability, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/probability), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Statistics, mathematics grade 10](https://www.siyavula.com/read/za/mathematics/grade-10/statistics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Probability, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/probability), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Statistics, mathematics grade 11](https://www.siyavula.com/read/za/mathematics/grade-11/statistics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Probability, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/probability), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Statistics, mathematics grade 12](https://www.siyavula.com/read/za/mathematics/grade-12/statistics), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Collect organise and summarise data, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/collect-organise-and-summarise-data), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Interpret analyse and report data, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/interpret-analyse-and-report-data), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Probability, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/probability), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Represent data, mathematics grade 8](https://www.siyavula.com/read/za/mathematics/grade-8/represent-data), Siyavula and volunteers. CC BY 3.0
+- [An investigation of the false discovery rate and the misinterpretation of p-values](https://europepmc.org/article/PMC/PMC4448847), Colquhoun D. CC BY, 2014
+- [Sample size determination and power analysis using the G*Power software](https://europepmc.org/article/PMC/PMC8441096), Kang H. CC BY, 2021
+- [Weighted multiple testing procedures for genomic studies](https://europepmc.org/article/PMC/PMC3458887), Gui J, Tosteson TD, Borsuk M. CC BY, 2012
+- [The JASP guidelines for conducting and reporting a Bayesian analysis](https://europepmc.org/article/PMC/PMC8219590), van Doorn J, van den Bergh D, Böhm U et al.. CC BY, 2021
+- [Missing Data in Clinical Research: A Tutorial on Multiple Imputation](https://europepmc.org/article/PMC/PMC8499698), Austin PC, White IR, Lee DS et al.. CC BY, 2021
+- [Age at onset of mental disorders worldwide: large-scale meta-analysis of 192 epidemiological studies](https://europepmc.org/article/PMC/PMC8960395), Solmi M, Radua J, Olivola M et al.. CC BY, 2022
+- [Linear mixed-effects models for within-participant psychology experiments: an introductory tutorial and free, graphical user interface (LMMgui)](https://europepmc.org/article/PMC/PMC4302710), Magezi DA. CC BY, 2015
+- [Replication unreliability in psychology: elusive phenomena or "elusive" statistical power?](https://europepmc.org/article/PMC/PMC3389376), Tressoldi PE. CC BY, 2012
+- [Rotavirus vaccine and diarrhea mortality: quantifying regional variation in effect size](https://europepmc.org/article/PMC/PMC3231889), Fischer Walker CL, Black RE. CC BY, 2011
+- [Don't Be Fooled by Randomness: Valid p-Values for Single Molecule Microscopy](https://europepmc.org/article/PMC/PMC9580918), Schneider MC, Schütz GJ. CC BY, 2022
+- [A Step-by-Step Process on Sample Size Determination for Medical Research](https://europepmc.org/article/PMC/PMC8075593), Bujang MA. CC BY, 2021
+- [Multiple Testing, Cut-Point Optimization, and Signs of Publication Bias in Prognostic FDG-PET Imaging Studies of Head and Neck and Lung Cancer: A Review and Meta-Analysis](https://europepmc.org/article/PMC/PMC7761090), Clausen MM, Vogelius IR, Kjær A et al.. CC BY, 2020
+- [Bayesian Analysis Reporting Guidelines](https://europepmc.org/article/PMC/PMC8526359), Kruschke JK. CC BY, 2021
+- [Estimating and reporting treatment effects in clinical trials for weight management: using estimands to interpret effects of intercurrent events and missing data](https://europepmc.org/article/PMC/PMC8081661), Wharton S, Astrup A, Endahl L et al.. CC BY, 2021
+- [Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis](https://europepmc.org/article/PMC/PMC6133005), Patterson R, McNamara E, Tainio M et al.. CC BY, 2018
+- [A review of mixed-effects models of tumor growth and effects of anticancer drug treatment used in population analysis](https://europepmc.org/article/PMC/PMC4050233), Ribba B, Holford NH, Magni P et al.. CC BY, 2014
+- [Game Theory and Cooperation: How Putting Others First Can Help Everyone](https://kids.frontiersin.org/articles/10.3389/frym.2017.00066), David McAdams. CC BY 4.0, 2017, for children
+- [Prime Numbers–Why are They So Exciting?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00040), Ehud de Shalit. CC BY 4.0, 2018, for children
+- [Infinity and Trying To Do Maths With It](https://kids.frontiersin.org/articles/10.3389/frym.2018.00061), Florian Bouyer. CC BY 4.0, 2018, for children
+- [Who Is the Most Important Character in Frozen? What Networks Can Tell Us About the World](https://kids.frontiersin.org/articles/10.3389/frym.2019.00099), Petter Holme, Mason A. Porter, Hiroki Sayama. CC BY 4.0, 2019, for children
+- [How Scientists Use Statistics, Samples, and Probability to Answer Research Questions](https://kids.frontiersin.org/articles/10.3389/frym.2019.00118), Jessica Sendef, Arryn Robbins. CC BY 4.0, 2019, for children
+- [Hero From the East: How Zero Came to the West](https://kids.frontiersin.org/articles/10.3389/frym.2019.00128), Miriam R. Aczel, Debra Aczel, Marina Ville. CC BY 4.0, 2019, for children
+- [What Does It Mean to Choose Rationally?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00162), Isabelle Brocas, Juan D. Carrillo. CC BY 4.0, 2020, for children
+- [The Real Numbers: Not All Decimals Are Fractions](https://kids.frontiersin.org/articles/10.3389/frym.2020.00004), Kristin A. Camenga, Rebekah B. Johnson Yates. CC BY 4.0, 2020, for children
+- [What to Do? Let’s Think It Through! Using the Analytic Hierarchy Process to Make Decisions](https://kids.frontiersin.org/articles/10.3389/frym.2020.00078), Jeneé A. Jagoda, Steven J. Schuldt, Andrew J. Hoisington. CC BY 4.0, 2020, for children
+- [How Many Ways Are There to Make a Black Hole?](https://kids.frontiersin.org/articles/10.3389/frym.2020.467994), Shamit Kachru. CC BY 4.0, 2020, for children
+- [The Algebra Detective: If Snape Is a Snake, Then P = K!](https://kids.frontiersin.org/articles/10.3389/frym.2020.524026), Per Bäck, Gizem Karaali. CC BY 4.0, 2020, for children
+- [Disease Detectives: Using Mathematics to Forecast the Spread of Infectious Diseases](https://kids.frontiersin.org/articles/10.3389/frym.2020.577741), Heather Z. Brooks, Unchitta Kanjanasaratool, Yacoub H. Kureh et al.. CC BY 4.0, 2021, for children
+- [The Waiting-Time Paradox](https://kids.frontiersin.org/articles/10.3389/frym.2020.582433), Naoki Masuda, Mason A. Porter. CC BY 4.0, 2021, for children
+- [Connecting the Dots: Discovering the “Shape” of Data](https://kids.frontiersin.org/articles/10.3389/frym.2021.551557), Michelle Feng, Abigail Hickok, Yacoub H. Kureh et al.. CC BY 4.0, 2021, for children
+- [Cooking Up Knowledge From Big Data Using Data Science](https://kids.frontiersin.org/articles/10.3389/frym.2021.632923), Andrea Rau. CC BY 4.0, 2021, for children
+- [Shapes Determine Elections](https://kids.frontiersin.org/articles/10.3389/frym.2021.663461), Erika L. Ward. CC BY 4.0, 2021, for children
+- [Why Do We Need Maths in Medicine?](https://kids.frontiersin.org/articles/10.3389/frym.2021.678802), James Cockcroft, Mariam Saigar, Andrew Dawkins et al.. CC BY 4.0, 2021, for children
+- [Tackling Noise Pollution With Slow Sound](https://kids.frontiersin.org/articles/10.3389/frym.2021.703592), William J. Parnell, William D. Rowley, Naomi R. M. Curati. CC BY 4.0, 2021, for children
+- [Finding Your Way: Shortest Paths on Networks](https://kids.frontiersin.org/articles/10.3389/frym.2021.631045), Teresa Rexin, Mason A. Porter. CC BY 4.0, 2021, for children
+- [The Circle of Life: The Mathematics of Predator-Prey Relationships](https://kids.frontiersin.org/articles/10.3389/frym.2021.651131), Rebecca M. Brady, John S. Butler. CC BY 4.0, 2021, for children
+- [How Math Helps us Predict Water Flows in Forests](https://kids.frontiersin.org/articles/10.3389/frym.2022.762009), Katarina Zabret, Mojca Šraj, John T. Van Stan. CC BY 4.0, 2022, for children
+- [Using Mathematics to Become in Sync With the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2022.741510), Micah Swartz, Leonid L. Rubchinsky. CC BY 4.0, 2022, for children
+- [How Engineers Use Evolution to Invent Things](https://kids.frontiersin.org/articles/10.3389/frym.2022.776918), Sean P. Walton, Ben Evans, Ben Smith et al.. CC BY 4.0, 2022, for children
+- [Games and How Math Can Help Us Win Them](https://kids.frontiersin.org/articles/10.3389/frym.2022.932214), Eilon Solan. CC BY 4.0, 2022, for children
+
+## programming algorithms
+
+- [Scientific python lectures: Tutorial material on the scientific Python ecosystem](https://github.com/scipy-lectures/scientific-python-lectures/tree/0cb5f1e183e6e13f51ede01e53a82dc8b77da339), scipy-lectures contributors. CC BY 4.0
+- [Python novice inflammation: Programming with Python](https://github.com/swcarpentry/python-novice-inflammation/tree/bd43195089b552f0fe7577dfc07e32fc54868aa7), swcarpentry contributors. CC BY 4.0
+- [Shell novice: The Unix Shell](https://github.com/swcarpentry/shell-novice/tree/05f69f66bdaa13c3756c8c1b591cfa871bcba13c), swcarpentry contributors. CC BY 4.0
+- [R novice gapminder: R for Reproducible Scientific Analysis](https://github.com/swcarpentry/r-novice-gapminder/tree/3bbc907ca6e25a017386aa1fe6150a09db4f0aae), swcarpentry contributors. CC BY 4.0
+- [Sql novice survey: Databases and SQL](https://github.com/swcarpentry/sql-novice-survey/tree/a0003262fb3ea25bdd7ac64fc2000f2031f7a163), swcarpentry contributors. CC BY 4.0
+- [Web Dev For Beginners: 24 Lessons, 12 Weeks, Get Started as a Web Developer](https://github.com/microsoft/Web-Dev-For-Beginners/tree/aa9373c6338c0b195a1534044731a2ce3a2f82b5), microsoft contributors. MIT
+- [Website: (mirror) Home of the go.dev and golang.org websites](https://github.com/golang/website/tree/05f06604c6df29052082c6f653ebb1a92666a06b), golang contributors. BSD-3-Clause
+- [Julia: The Julia Programming Language](https://github.com/JuliaLang/julia/tree/328dd578958d9c2a22ddb11970324ecd04e94314), JuliaLang contributors. MIT
+- [Flask: The Python micro framework for building web applications.](https://github.com/pallets/flask/tree/b5ec83b6970fe94450310d8fecd811a22d6287a7), pallets contributors. BSD-3-Clause
+- [Training kit: Open source courseware for Git and GitHub](https://github.com/github/training-kit/tree/21e634862d1e725e8c906e4f7b4d96bcf1588d57), github contributors. CC BY 4.0
+- [Rust by example: Learn Rust with examples (Live code editor included)](https://github.com/rust-lang/rust-by-example/tree/a9869b4a3c4cac3bc6099b41f088679e268400b8), rust-lang contributors. Apache-2.0
+- [Siyavula: Basic concepts of computing, information technology grade 10](https://www.siyavula.com/read/za/information-technology/grade-10/basic-concepts-of-computing), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Basic concepts of hardware, information technology grade 10](https://www.siyavula.com/read/za/information-technology/grade-10/basic-concepts-of-hardware), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Basic concepts of system software, information technology grade 10](https://www.siyavula.com/read/za/information-technology/grade-10/basic-concepts-of-system-software), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Networks, information technology grade 10](https://www.siyavula.com/read/za/information-technology/grade-10/networks), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: The internet and the world wide web, information technology grade 10](https://www.siyavula.com/read/za/information-technology/grade-10/the-internet-and-the-world-wide-web), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Computer management, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/computer-management), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Database design, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/database-design), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Database management, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/database-management), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Hardware, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/hardware), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Internet and www, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/internet-and-www), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Internet services technologies, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/internet-services-technologies), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Networks, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/networks), Siyavula and volunteers. CC BY 3.0
+- [Siyavula: Software, information technology grade 11](https://www.siyavula.com/read/za/information-technology/grade-11/software), Siyavula and volunteers. CC BY 3.0
+
+## proof discrete maths
+
+- [OpenLogic: An open-source, customizable teaching resource for intermediate and advanced logic,](https://github.com/OpenLogicProject/OpenLogic/tree/5a4c202d06f7627f967f6063b87e4cb8b8693509), OpenLogicProject contributors. CC BY 4.0
+- [Theorem proving in lean: Theorem proving in Lean](https://github.com/leanprover/theorem_proving_in_lean/tree/6cd7dd5d5c225a46a29bedd0081468c5b097c424), leanprover contributors. Apache-2.0
+- [Logic and proof lean3: CMU Undergrad Course](https://github.com/leanprover/logic_and_proof_lean3/tree/1c687e36886ad5ce317af92234da5a6f0f6e5011), leanprover contributors. Apache-2.0
+- [Nx guides: Examples and Jupyter Notebooks about NetworkX](https://github.com/networkx/nx-guides/tree/da6fd053488105faaf2cea379534957ee88bf562), networkx contributors. CC0
+- [Symbolic Logic](https://www.gutenberg.org/ebooks/28696), Carroll, Lewis. Public domain, 1896
+- [The Game of Logic](https://www.gutenberg.org/ebooks/4763), Carroll, Lewis. Public domain, 1886
+- [Flatland](https://www.gutenberg.org/ebooks/97), Abbott, Edwin Abbott. Public domain, 1884
+- [A Short Account of the History of Mathematics](https://www.gutenberg.org/ebooks/31246), Ball, W. W. Rouse (Walter William Rouse). Public domain, 1888
+- [Network analysis: a brief overview and tutorial](https://europepmc.org/article/PMC/PMC8114409), Hevey D. CC BY, 2018
+- [Using graph theory to analyze biological networks](https://europepmc.org/article/PMC/PMC3101653), Pavlopoulos GA, Secrier M, Moschopoulos CN et al.. CC BY, 2011
+- [Influenza interaction with cocirculating pathogens and its impact on surveillance, pathogenesis, and epidemic profile: A key role for mathematical modelling](https://europepmc.org/article/PMC/PMC5814058), Opatowski L, Baguelin M, Eggo RM. CC BY, 2018
+- [The Contribution of Evolutionary Game Theory to Understanding and Treating Cancer](https://europepmc.org/article/PMC/PMC9117378), Wölfl B, Te Rietmole H, Salvioli M et al.. CC BY, 2022
+- [A Tutorial for Information Theory in Neuroscience](https://europepmc.org/article/PMC/PMC6131830), Timme NM, Lapish C. CC BY, 2018
+- [Predictive landscapes hidden beneath biological cellular automata](https://europepmc.org/article/PMC/PMC8603977), Koopmans L, Youk H. CC BY, 2021
+- [Network analysis methods for studying microbial communities: A mini review](https://europepmc.org/article/PMC/PMC8131268), Matchado MS, Lauber M, Reitmeier S et al.. CC BY, 2021
+- [Graph theory approaches to functional network organization in brain disorders: A critique for a brave new small-world](https://europepmc.org/article/PMC/PMC6326733), Hallquist MN, Hillary FG. CC BY, 2019
+- [The need for mathematical modelling of spatial drug distribution within the brain](https://europepmc.org/article/PMC/PMC6521438), Vendel E, Rottschäfer V, de Lange ECM. CC BY, 2019
+- [The role of evolutionary game theory in spatial and non-spatial models of the survival of cooperation in cancer: a review](https://europepmc.org/article/PMC/PMC9382458), Coggan H, Page KM. CC BY, 2022
+
+## psychology social science
+
+- [Spreadsheets socialsci: Data Organization in Spreadsheets for Social Scientists](https://github.com/datacarpentry/spreadsheets-socialsci/tree/9c04426238bb0e1da2c8248856d84d64b33f8489), datacarpentry contributors. CC BY 4.0
+- [R socialsci: R for Social Scientists](https://github.com/datacarpentry/r-socialsci/tree/008f29c3d43edc674ee37d3b017c45a518e04b75), datacarpentry contributors. CC BY 4.0
+- [Instructor training: Instructor Training](https://github.com/carpentries/instructor-training/tree/fff02f85d3c5d24c745269311799f884fecd05c1), carpentries contributors. CC BY 4.0
+- [Course content: NMA Computational Neuroscience course](https://github.com/NeuromatchAcademy/course-content/tree/343ef04a427e55a1adaa16a235899dad1aa57c06), NeuromatchAcademy contributors. CC BY 4.0
+- [The Principles of Psychology, Volume 1 (of 2)](https://www.gutenberg.org/ebooks/57628), James, William. Public domain, 1890
+- [Psychology](https://www.gutenberg.org/ebooks/31382), Woodworth, Robert Sessions. Public domain, 1921
+- [Democracy and Education](https://www.gutenberg.org/ebooks/852), Dewey, John. Public domain, 1916
+- [The Souls of Black Folk](https://www.gutenberg.org/ebooks/408), Du Bois, W. E. B. (William Edward Burghardt). Public domain, 1903
+- [The Theory of the Leisure Class](https://www.gutenberg.org/ebooks/833), Veblen, Thorstein. Public domain, 1899
+- [Role of sleep deprivation in immune-related disease risk and outcomes](https://europepmc.org/article/PMC/PMC8602722), Garbarino S, Lanteri P, Bragazzi NL et al.. CC BY, 2021
+- [Improving sleep quality leads to better mental health: A meta-analysis of randomised controlled trials](https://europepmc.org/article/PMC/PMC8651630), Scott AJ, Webb TL, Martyn-St James M et al.. CC BY, 2021
+- [Effects of light on human circadian rhythms, sleep and mood](https://europepmc.org/article/PMC/PMC6751071), Blume C, Garbazza C, Spitschan M. CC BY, 2019
+- ['Activity-silent' working memory in prefrontal cortex: a dynamic coding framework](https://europepmc.org/article/PMC/PMC4509720), Stokes MG. CC BY, 2015
+- [The Influences of Emotion on Learning and Memory](https://europepmc.org/article/PMC/PMC5573739), Tyng CM, Amin HU, Saad MNM et al.. CC BY, 2017
+- [Retrieval practice enhances new learning: the forward effect of testing](https://europepmc.org/article/PMC/PMC3983480), Pastötter B, Bäuml KH. CC BY, 2014
+- [The Anterior Cingulate Gyrus and Social Cognition: Tracking the Motivation of Others](https://europepmc.org/article/PMC/PMC4885021), Apps MA, Rushworth MF, Chang SW. CC BY, 2016
+- [How to measure metacognition](https://europepmc.org/article/PMC/PMC4097944), Fleming SM, Lau HC. CC BY, 2014
+- [Working Memory From the Psychological and Neurosciences Perspectives: A Review](https://europepmc.org/article/PMC/PMC5881171), Chai WJ, Abd Hamid AI, Abdullah JM. CC BY, 2018
+- [Cancer across the tree of life: cooperation and cheating in multicellularity](https://europepmc.org/article/PMC/PMC4581024), Aktipis CA, Boddy AM, Jansen G et al.. CC BY, 2015
+- [A Critical Appraisal of the Social Norms Approach as an Interventional Strategy for Health-Related Behavior and Attitude Change](https://europepmc.org/article/PMC/PMC6232455), Dempsey RC, McAlaney J, Bewick BM. CC BY, 2018
+- [Understanding Healthcare Students' Experiences of Racial Bias: A Narrative Review of the Role of Implicit Bias and Potential Interventions in Educational Settings](https://europepmc.org/article/PMC/PMC8657581), Joseph OR, Flint SW, Raymond-Williams R et al.. CC BY, 2021
+- [Prevalence of Health Misinformation on Social Media: Systematic Review](https://europepmc.org/article/PMC/PMC7857950), Suarez-Lledo V, Alvarez-Galvez J. CC BY, 2021
+- [The Role of Empathy in Health and Social Care Professionals](https://europepmc.org/article/PMC/PMC7151200), Moudatsou M, Stavropoulou A, Philalithis A et al.. CC BY, 2020
+- [Does parenting affect children's eating and weight status?](https://europepmc.org/article/PMC/PMC2276506), Ventura AK, Birch LL. CC BY, 2008
+- [The impact of obesity on skeletal muscle strength and structure through adolescence to old age](https://europepmc.org/article/PMC/PMC4889641), Tomlinson DJ, Erskine RM, Morse CI et al.. CC BY, 2016
+- [Food Insecurity and Child Development: A State-of-the-Art Review](https://europepmc.org/article/PMC/PMC8431639), Gallegos D, Eivers A, Sondergeld P et al.. CC BY, 2021
+- [Parenting Styles, Feeding Styles, Feeding Practices, and Weight Status in 4-12 Year-Old Children: A Systematic Review of the Literature](https://europepmc.org/article/PMC/PMC4677105), Shloim N, Edelson LR, Martin N et al.. CC BY, 2015
+- [Effect of classroom-based physical activity interventions on academic and physical activity outcomes: a systematic review and meta-analysis](https://europepmc.org/article/PMC/PMC5574081), Watson A, Timperio A, Brown H et al.. CC BY, 2017
+- [A review of active learning approaches to experimental design for uncovering biological networks](https://europepmc.org/article/PMC/PMC5453429), Sverchkov Y, Craven M. CC BY, 2017
+- [Financial stress and mental health among higher education students in the UK up to 2018: rapid review of evidence](https://europepmc.org/article/PMC/PMC6817692), McCloud T, Bann D. CC BY, 2019
+- [Learning and memory under stress: implications for the classroom](https://europepmc.org/article/PMC/PMC6380371), Vogel S, Schwabe L. CC BY, 2016
+- [Active Learning in Psychiatry Education: Current Practices and Future Perspectives](https://europepmc.org/article/PMC/PMC7190786), Sandrone S, Berthaud JV, Carlson C et al.. CC BY, 2020
+- [Summary Measures of Health Inequality: A Review of Existing Measures and Their Application](https://europepmc.org/article/PMC/PMC8992138), Schlotheuber A, Hosseinpoor AR. CC BY, 2022
+- ["Brave Men" and "Emotional Women": A Theory-Guided Literature Review on Gender Bias in Health Care and Gendered Norms towards Patients with Chronic Pain](https://europepmc.org/article/PMC/PMC5845507), Samulowitz A, Gremyr I, Eriksson E et al.. CC BY, 2018
+- [Neglected infections of poverty in the United States of America](https://europepmc.org/article/PMC/PMC2430531), Hotez PJ. CC BY, 2008
+- [Quick fix for care, productivity, hygiene and inequality: reframing the entrenched problem of antibiotic overuse](https://europepmc.org/article/PMC/PMC6703303), Denyer Willis L, Chandler C. CC BY, 2019
+- [Dad Can Do Time Travel … But Grandpa Can't!](https://kids.frontiersin.org/articles/10.3389/frym.2014.00018), William Jagust. CC BY 4.0, 2014, for children
+- [Feeling Your Way and Knowing by Touch](https://kids.frontiersin.org/articles/10.3389/frym.2013.00011), Edward de Haan, Chris Dijkerman. CC BY 4.0, 2013, for children
+- [Cognitive Development](https://kids.frontiersin.org/articles/10.3389/frym.2014.00001), Manuel C. Voelkle, Ulman Lindenberger. CC BY 4.0, 2014, for children
+- [Seeing with Your Ears: A Wondrous Journey Across the Senses](https://kids.frontiersin.org/articles/10.3389/frym.2013.00012), Shelly Levy-Tzedek, Maayan Halimi, Amir Amedi. CC BY 4.0, 2013, for children
+- [The Amazing History of Neuroscience](https://kids.frontiersin.org/articles/10.3389/frym.2013.00014), Stefano Sandrone. CC BY 4.0, 2013, for children
+- [How Do We See Color?](https://kids.frontiersin.org/articles/10.3389/frym.2013.00010), Alex R. Wade, Alex V. Benjamin. CC BY 4.0, 2013, for children
+- [When Bed Goes Bad: How the Brain Can Fix Mistakes in Speech While They Happen](https://kids.frontiersin.org/articles/10.3389/frym.2014.00002), Carrie Niziolek. CC BY 4.0, 2014, for children
+- [When Your Brain Cannot Do 2 + 2: A Case of Developmental Dyscalculia](https://kids.frontiersin.org/articles/10.3389/frym.2014.00008), Stephanie Bugden, Daniel Ansari. CC BY 4.0, 2014, for children
+- [Building the Roads in the City of Your Brain](https://kids.frontiersin.org/articles/10.3389/frym.2014.00017), Daniel Simmonds, Margot Goldberg, Beatriz Luna. CC BY 4.0, 2014, for children
+- [White Matter Counts: Brain Connections Help Us Do 2 + 2](https://kids.frontiersin.org/articles/10.3389/frym.2014.00019), Anna Matejko. CC BY 4.0, 2014, for children
+- [Why Sleep?](https://kids.frontiersin.org/articles/10.3389/frym.2013.00003), Dara S. Manoach, Robert Stickgold. CC BY 4.0, 2013, for children
+- [Going to School to Sculpt the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2013.00001), Javier DeFelipe. CC BY 4.0, 2013, for children
+- [The Truth about a Bird's Eye View](https://kids.frontiersin.org/articles/10.3389/frym.2013.00002), Anna Vlasits, Ryan Morrie. CC BY 4.0, 2013, for children
+- [Facebook, Being Cool, and Your Brain: What Science Tells Us](https://kids.frontiersin.org/articles/10.3389/frym.2013.00004), Dar Meshi, Carmen Morawetz, Hauke R. Heekeren. CC BY 4.0, 2013, for children
+- [Seeing Things That are Not There: Illusions Reveal How Our Brain Constructs What We See](https://kids.frontiersin.org/articles/10.3389/frym.2013.00006), Christoph S. Herrmann, Micah M. Murray. CC BY 4.0, 2013, for children
+- [Our Brain Enjoys Making Friends](https://kids.frontiersin.org/articles/10.3389/frym.2013.00005), Ezequiel Gleichgerrcht, Florencia Salvarezza, Facundo Manes. CC BY 4.0, 2013, for children
+- [Brain–Machine Interfaces: Your Brain in Action](https://kids.frontiersin.org/articles/10.3389/frym.2013.00007), Jose M. Carmena, José del R. Millán. CC BY 4.0, 2013, for children
+- [Brain Projects Think Big](https://kids.frontiersin.org/articles/10.3389/frym.2013.00008), Idan Segev, Felix Schürmann. CC BY 4.0, 2013, for children
+- [Do You Feel Lonely? You are Not Alone: Lessons from Social Neuroscience](https://kids.frontiersin.org/articles/10.3389/frym.2013.00009), Stephanie Cacioppo, John T. Cacioppo. CC BY 4.0, 2013, for children
+- [Specialization of Functions in the Human Brain](https://kids.frontiersin.org/articles/10.3389/frym.2013.00013), Josef Parvizi. CC BY 4.0, 2013, for children
+- [The Human Toolmaker](https://kids.frontiersin.org/articles/10.3389/frym.2014.00003), Tanja Kassuba, Sabine Kastner. CC BY 4.0, 2014, for children
+- [How Ventriloquism Works](https://kids.frontiersin.org/articles/10.3389/frym.2014.00004), Michael S. A. Graziano. CC BY 4.0, 2014, for children
+- [Stop! How We Inhibit Acts](https://kids.frontiersin.org/articles/10.3389/frym.2014.00007), Nicole Swann, Ian Greenhouse. CC BY 4.0, 2014, for children
+- [Your Brain is Like a Muscle: Use it and Make it Strong](https://kids.frontiersin.org/articles/10.3389/frym.2014.00005), Jesse C. Niebaum, Silvia A. Bunge. CC BY 4.0, 2014, for children
+- [The Brain Never Stops](https://kids.frontiersin.org/articles/10.3389/frym.2014.00006), Sepideh Sadaghiani. CC BY 4.0, 2014, for children
+- [Scientific Significance of Sleep Talking](https://kids.frontiersin.org/articles/10.3389/frym.2014.00009), David Peeters, Martin Dresler. CC BY 4.0, 2014, for children
+- [Meg for Kids: Listening to Your Brain with Super-Cool SQUIDs](https://kids.frontiersin.org/articles/10.3389/frym.2014.00010), Jon Brock, Paul Sowman. CC BY 4.0, 2014, for children
+- [Your Left-Handed Brain](https://kids.frontiersin.org/articles/10.3389/frym.2014.00013), Roel M. Willems, Clyde Francks. CC BY 4.0, 2014, for children
+- [Drama in the Teenage Brain](https://kids.frontiersin.org/articles/10.3389/frym.2014.00016), Kathryn L. Mills, Anne-Lise Goddings, Sarah-Jayne Blakemore. CC BY 4.0, 2014, for children
+- [Have Your Parents Ever Complained That They Think You are â€œAddictedâ€ to Video Games? Have You Ever Worried about it Yourself?](https://kids.frontiersin.org/articles/10.3389/frym.2014.00015), Douglas Gentile, Shawn Green. CC BY 4.0, 2014, for children
+- [Thanks for the Memories …](https://kids.frontiersin.org/articles/10.3389/frym.2014.00023), Lila Davachi, Daphna Shohamy. CC BY 4.0, 2014, for children
+- [Hitting a Baseball Needs the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2014.00020), Dan Brooks. CC BY 4.0, 2014, for children
+- [What is Déjà vu?](https://kids.frontiersin.org/articles/10.3389/frym.2015.00001), Julia C. Teale, Akira R. O’Connor. CC BY 4.0, 2015, for children
+- [Are Adolescents Really Risk-Takers? Most Adults Say Yes, but the Science is Starting to Say No](https://kids.frontiersin.org/articles/10.3389/frym.2015.00003), Agnieszka Anna Tymula, Paul William Glimcher. CC BY 4.0, 2015, for children
+- [Now You See it, Now You Don’t: Interacting with Invisible Objects](https://kids.frontiersin.org/articles/10.3389/frym.2015.00004), Apoorva Rajiv Madipakkam, Karin Ludwig, Marcus Rothkirch et al.. CC BY 4.0, 2015, for children
+- [The Brain and Ethics: An Introduction to Research in Neuroethics](https://kids.frontiersin.org/articles/10.3389/frym.2015.00002), Edel Mc Glanaghy, Nina Di Pietro, Judy Illes. CC BY 4.0, 2015, for children
+- [Twenty Tips for High-School Students Engaging in Research with Scientists](https://kids.frontiersin.org/articles/10.3389/frym.2015.00007), Berta Andújar, Gerard Campderrós, María García et al.. CC BY 4.0, 2015, for children
+- [The Brain and Thinking Across Cultures](https://kids.frontiersin.org/articles/10.3389/frym.2015.00012), C. Dominik Güss. CC BY 4.0, 2015, for children
+- [Oops – That was a Mistake! How Toddler Brains React to Feedback](https://kids.frontiersin.org/articles/10.3389/frym.2015.00013), Marlene Meyer, Suhas Hassan Vijayakumar, Harold Bekkering et al.. CC BY 4.0, 2015, for children
+- [Blocking Our Brain: How We Can Avoid Repetitive Mistakes!](https://kids.frontiersin.org/articles/10.3389/frym.2015.00017), Lorie-Marlène Brault Foisy, Emmanuel Ahr, Steve Masson et al.. CC BY 4.0, 2015, for children
+- [Reindeer Vision Explains the Benefits of a Glowing Nose](https://kids.frontiersin.org/articles/10.3389/frym.2015.00018), Nathaniel J. Dominy. CC BY 4.0, 2015, for children
+- [Understanding and Decoding Thoughts in the Human Brain](https://kids.frontiersin.org/articles/10.3389/frym.2016.00004), Stephanie Martin, Christian Mikutta, Robert T. Knight et al.. CC BY 4.0, 2016, for children
+- [How Brain Cells Make Memories](https://kids.frontiersin.org/articles/10.3389/frym.2016.00005), Elizabeth L. Johnson, Randolph F. Helfrich. CC BY 4.0, 2016, for children
+- [Our Brains are Wired for Morality: Evolution, Development, and Neuroscience](https://kids.frontiersin.org/articles/10.3389/frym.2016.00003), Jean Decety, Jason M. Cowell. CC BY 4.0, 2016, for children
+- [Oxytocin: How Does This Neuropeptide Change Our Social Behavior?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00007), Daniel S. Quintana, Gail A. Alvares. CC BY 4.0, 2016, for children
+- [I Want It Now! The Neuroscience of Teenage Impulsivity](https://kids.frontiersin.org/articles/10.3389/frym.2016.00008), Christina Leuker, Wouter van den Bos. CC BY 4.0, 2016, for children
+- [Deep Brain Stimulation](https://kids.frontiersin.org/articles/10.3389/frym.2014.00012), Reuben R. Shamir, Angela Noecker, Cameron C. McIntyre. CC BY 4.0, 2014, for children
+- [Treating Parkinson’s Disease with Brain-Controlled Electrical Stimulation](https://kids.frontiersin.org/articles/10.3389/frym.2016.00010), Coralie de Hemptinne, Nicole C. Swann. CC BY 4.0, 2016, for children
+- [When One Is More Than Two: Increasing Our Memory](https://kids.frontiersin.org/articles/10.3389/frym.2016.00011), Roni Tibon, Elisa Cooper. CC BY 4.0, 2016, for children
+- [Can Children See Emotions in Faces?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00015), Kate Lawrence, Ruth Campbell, David Henry Skuse. CC BY 4.0, 2016, for children
+- [Emotions and the Brain – Or How to Master “The Force”](https://kids.frontiersin.org/articles/10.3389/frym.2016.00016), Nora Maria Raschle, Ebongo Tshomba, Willeke Martine Menks et al.. CC BY 4.0, 2016, for children
+- [How Do We Understand Other People?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00018), Jennifer Stiso, Anat Perry. CC BY 4.0, 2016, for children
+- [What Are Neural Stem Cells, and Why Are They Important?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00020), Leigh Anne Swayne, Juan C. Sanchez-Arias, Andrew Agbay et al.. CC BY 4.0, 2016, for children
+- [Training Your Emotional Brain: From Science Fiction to Neuroscience](https://kids.frontiersin.org/articles/10.3389/frym.2016.00021), Patricia Bado, Maria Stewart, Jorge Moll. CC BY 4.0, 2016, for children
+- [Why Doesn’t Your Brain Heal Like Your Skin?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00022), Nina Weishaupt, Angela Zhang. CC BY 4.0, 2016, for children
+- [How Can I Make My Younger Sibling Stop Crying?](https://kids.frontiersin.org/articles/10.3389/frym.2016.00028), Gianluca Esposito, Keegan B. Coppola, Anna Truzzi. CC BY 4.0, 2016, for children
+- [Itsy Bitsy Spider? It Depends…](https://kids.frontiersin.org/articles/10.3389/frym.2016.00029), Tali Leibovich, Noga Cohen, Avishai Henik. CC BY 4.0, 2016, for children
+- [When Kicking the Doctor Is Good—A Simple Reflex](https://kids.frontiersin.org/articles/10.3389/frym.2017.00010), Jennifer M. Jakobi, Sienna Kohn, Samantha Kuzyk et al.. CC BY 4.0, 2017, for children
+- [Getting Out of the Laboratory to Make Experiments Real: Can Sports Fans Influence Muay Thai Judges?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00013), Tony D. Myers. CC BY 4.0, 2017, for children
+- [What Is Spinal Cord Injury?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00017), Madeleine O’Higgins, Anna Badner, Michael G. Fehlings. CC BY 4.0, 2017, for children
+- [Knowing What We See](https://kids.frontiersin.org/articles/10.3389/frym.2017.00015), Chris B. Martin, Celia Fidalgo, Morgan D. Barense. CC BY 4.0, 2017, for children
+- [Connecting the Dots: Your Brain and Creativity](https://kids.frontiersin.org/articles/10.3389/frym.2017.00019), Dita Cavdarbasha, Jake Kurczek. CC BY 4.0, 2017, for children
+- [What Are Different Brains Made Of?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00021), Kleber Neves, Felipe daCunha, Suzana Herculano-Houzel. CC BY 4.0, 2017, for children
+- [Too Much Information, Too Little Time: How the Brain Separates Important from Unimportant Things in Our Fast-Paced Media World](https://kids.frontiersin.org/articles/10.3389/frym.2017.00023), Sabine Heim, Andreas Keil. CC BY 4.0, 2017, for children
+- [Why Studying Rare Diseases Is So Important: Do You Know of This Disease?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00003), Federica Lupoli, Annalisa Pastore. CC BY 4.0, 2017, for children
+- [The Wandering Mind: How the Brain Allows Us to Mentally Wander Off to Another Time and Place](https://kids.frontiersin.org/articles/10.3389/frym.2017.00025), Julia W. Y. Kam. CC BY 4.0, 2017, for children
+- [Humans and Caffeine—A Very Long Relationship](https://kids.frontiersin.org/articles/10.3389/frym.2017.00027), Edgar Angelats, Eva Martínez-Pinilla, Ainhoa Oñatibia-Astibia et al.. CC BY 4.0, 2017, for children
+- [Remembering or forgetting: the lifetime of memories](https://kids.frontiersin.org/articles/10.3389/frym.2017.00004), Pablo Mendez. CC BY 4.0, 2017, for children
+- [How Do Kids and Grown-Ups Get Distracted in Everyday Situations?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00008), Nora Turoman. CC BY 4.0, 2017, for children
+- [Human Communication and the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2017.00012), Arjen Stolk. CC BY 4.0, 2017, for children
+- [Focusing Is Hard! Brain Responses to Reward in Attention Deficit Hyperactivity Disorder](https://kids.frontiersin.org/articles/10.3389/frym.2017.00018), Emi Furukawa. CC BY 4.0, 2017, for children
+- [How Is Building Lego Models Related to Math Skills?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00024), Swiya Murti. CC BY 4.0, 2017, for children
+- [Precommitment: A Way around Temptation](https://kids.frontiersin.org/articles/10.3389/frym.2017.00026), Zeb Kurth-Nelson. CC BY 4.0, 2017, for children
+- [Taste: Links in the Chain from Tongue to Brain](https://kids.frontiersin.org/articles/10.3389/frym.2017.00033), Lucy A. Vera, Stephen P. Wooding. CC BY 4.0, 2017, for children
+- [How Do We Feel the Emotions of Others?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00036), Giacomo Rizzolatti, Fausto Caruana. CC BY 4.0, 2017, for children
+- [How Your Brain Cells Talk to Each Other—Whispered Secrets and Public Announcements](https://kids.frontiersin.org/articles/10.3389/frym.2017.00039), Mike Ludwig. CC BY 4.0, 2017, for children
+- [How to Exercise by Imagining Movements](https://kids.frontiersin.org/articles/10.3389/frym.2017.00042), Silvia Erika Kober, Guilherme Wood. CC BY 4.0, 2017, for children
+- [Why Are We Not More Selfish? What the Study of Brain and Behavior Can Tell Us](https://kids.frontiersin.org/articles/10.3389/frym.2017.00047), Mirre Stallen, Nastasia Griffioen, Alan Gerard Sanfey. CC BY 4.0, 2017, for children
+- [Do Teenagers Really Make Bad Decisions?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00053), Stacey A. Bedwell. CC BY 4.0, 2017, for children
+- [Who Is Afraid of Math? What Is Math Anxiety? And What Can You Do about It?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00057), H. Moriah Sokolowski, Daniel Ansari. CC BY 4.0, 2017, for children
+- [The Jump-Roping Brain](https://kids.frontiersin.org/articles/10.3389/frym.2017.00061), Kate R. Zha, Jennifer Hyman, James M. Hyman. CC BY 4.0, 2017, for children
+- [Fruit Flies Can Teach Us How We Forget](https://kids.frontiersin.org/articles/10.3389/frym.2017.00063), Isaac Cervantes-Sandoval, Ronald L. Davis. CC BY 4.0, 2017, for children
+- [A Face Scavenger Hunt: Why We See Faces in Objects without Faces](https://kids.frontiersin.org/articles/10.3389/frym.2017.00067), Mary Nevins, Ashleigh Maxcey, Isabel Gauthier. CC BY 4.0, 2017, for children
+- [Have No Fear, the Brain is Here! How Your Brain Responds to Stress](https://kids.frontiersin.org/articles/10.3389/frym.2017.00071), Kylie Garber Bezdek, Eva H. Telzer. CC BY 4.0, 2017, for children
+- [Ever Wondered What Playing Video Games Does to Your Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2013.00015), Daphne Bavelier. CC BY 4.0, 2013, for children
+- [Why Time Slows Down during an Accident](https://kids.frontiersin.org/articles/10.3389/frym.2017.00032), Marc Wittmann, Virginie van Wassenhove. CC BY 4.0, 2017, for children
+- [What Happens in Your Mind and Brain When You Are Excluded from a Social Activity?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00046), Taishi Kawamoto. CC BY 4.0, 2017, for children
+- [Waves of Perception](https://kids.frontiersin.org/articles/10.3389/frym.2017.00049), Bhargavi Ram, Randolph F. Helfrich. CC BY 4.0, 2017, for children
+- [What Is Optogenetics and How Can We Use It to Discover More About the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2017.00051), Diana H. Lim, Jeffrey LeDue. CC BY 4.0, 2017, for children
+- [Yawns Are Cool](https://kids.frontiersin.org/articles/10.3389/frym.2017.00052), Andrew C. Gallup, Omar Tonsi Eldakar. CC BY 4.0, 2017, for children
+- [Can Teenagers Feel the Pain of Others? Peeking into the Teenage Brain to Find Empathy](https://kids.frontiersin.org/articles/10.3389/frym.2017.00059), Jonathan Levy, Ruth Feldman. CC BY 4.0, 2017, for children
+- [How Does Social Context Influence Our Brain and Behavior?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00003), Sandra Baez, Adolfo M. García, Agustín Ibáñez. CC BY 4.0, 2018, for children
+- [Why We Can’t Replace Our Brains with the Internet](https://kids.frontiersin.org/articles/10.3389/frym.2018.00011), Audrey Wittrup, Daniel T. Willingham. CC BY 4.0, 2018, for children
+- [What Is the Key to Success? And How Do We Get There?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00012), Nellie Kamkar, Niki H. Kamkar, Daniel Ansari. CC BY 4.0, 2018, for children
+- [How Many Different Kinds of Emotion are There?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00015), Alan Cowen. CC BY 4.0, 2018, for children
+- [Who Should Jump First? Three Peoples’ Teamwork in a Symmetrical and Asymmetrical Game Space](https://kids.frontiersin.org/articles/10.3389/frym.2018.00005), Akifumi Kijima, Hiroyuki Shima, Motoki Okumura et al.. CC BY 4.0, 2018, for children
+- [Babies Born Early Can Have Brain Injury](https://kids.frontiersin.org/articles/10.3389/frym.2018.00020), Jessie Newville, Maria C. Ortega, Jessie R. Maxwell. CC BY 4.0, 2018, for children
+- [Crime Solving: Can You Correctly Report What You Saw?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00021), Rachel Bell, Ashleigh M. Maxcey, Elizabeth F. Loftus. CC BY 4.0, 2018, for children
+- [Can Brain Training Train Your Brain? Using the Scientific Method to Get the Answer](https://kids.frontiersin.org/articles/10.3389/frym.2018.00026), Celia Goffin, Daniel Ansari. CC BY 4.0, 2018, for children
+- [Making Neurons from Human Stem Cells](https://kids.frontiersin.org/articles/10.3389/frym.2018.00027), Christopher S. Ahuja, Mohamad Khazaei, Priscilla Chan et al.. CC BY 4.0, 2018, for children
+- [Do House-Elves Clean Your Brain While You Sleep?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00023), Ken A. Paller. CC BY 4.0, 2018, for children
+- [Hand Gestures and How They Help Children Learn](https://kids.frontiersin.org/articles/10.3389/frym.2018.00029), Sharice Clough, Caitlin Hilverman. CC BY 4.0, 2018, for children
+- [Why is it Difficult to Cross the Street While Talking?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00030), Sabine Schaefer. CC BY 4.0, 2018, for children
+- [Fakes and Forgeries in the Brain Scanner](https://kids.frontiersin.org/articles/10.3389/frym.2018.00039), Andrew J. Parker. CC BY 4.0, 2018, for children
+- [Amnesia and the Multiple Memory Systems of the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2018.00045), Natalie V. Covington, Melissa C. Duff. CC BY 4.0, 2018, for children
+- [Shhhh… Danger is Out There](https://kids.frontiersin.org/articles/10.3389/frym.2018.00042), Maria I. Vicente, Ana G. Pereira, Raquel A. Gomes et al.. CC BY 4.0, 2018, for children
+- [How People Spoke in Prehistory](https://kids.frontiersin.org/articles/10.3389/frym.2018.00046), Antonio Benítez-Burraco. CC BY 4.0, 2018, for children
+- [Big Surprise: The Brain Can Recover Many Years After a Stroke](https://kids.frontiersin.org/articles/10.3389/frym.2018.00041), J. David Spence. CC BY 4.0, 2018, for children
+- [Exercising the Right Side of the Brain Might Help Protect against Alzheimer’s Disease](https://kids.frontiersin.org/articles/10.3389/frym.2018.00057), Méadhbh B. Brosnan, Paul M. Dockree, Ian H. Robertson et al.. CC BY 4.0, 2018, for children
+- [People Who Rarely Forget](https://kids.frontiersin.org/articles/10.3389/frym.2018.00055), Navid Reza Ghaffari, James Lafayette McGaugh. CC BY 4.0, 2018, for children
+- [How Do We Understand Sarcasm?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00056), Penny M. Pexman. CC BY 4.0, 2018, for children
+- [Making Reality Virtual: How VR “Tricks” Your Brain](https://kids.frontiersin.org/articles/10.3389/frym.2018.00062), Rebecca A. Penn, Michael C. Hout. CC BY 4.0, 2018, for children
+- [Equation Invasion! How Math can Explain How the Brain Learns](https://kids.frontiersin.org/articles/10.3389/frym.2018.00065), Kate Nussenbaum, Alexandra O. Cohen. CC BY 4.0, 2018, for children
+- [Hear and There: Sounds from Everywhere!](https://kids.frontiersin.org/articles/10.3389/frym.2018.00063), Daniel Henning, Edin Sabic, Michael C. Hout. CC BY 4.0, 2018, for children
+- [What are Neurodegenerative Diseases and How Do They Affect the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2018.00070), Taryn Berman, Armin Bayati. CC BY 4.0, 2018, for children
+- [Getting Emotional: How the Amygdala Learns the Difference Between Good and Bad](https://kids.frontiersin.org/articles/10.3389/frym.2018.00069), Gwendolyn G. Calhoon, Kay M. Tye. CC BY 4.0, 2018, for children
+- [Eye Spy: Why We Need to Move Our Eyes to Gather Information About The World](https://kids.frontiersin.org/articles/10.3389/frym.2018.00071), Jessica Madrid, Michael C. Hout. CC BY 4.0, 2018, for children
+- [I Spy With My Little Eye: What Visual Search Can Tell Us About How We See the World](https://kids.frontiersin.org/articles/10.3389/frym.2019.00004), Allison Joanna Lewis, Isabella Noel Nemer, Jay Hegdé. CC BY 4.0, 2019, for children
+- [How Do Our Cells Tell Time?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00005), Katharine F. Addison, Julia J. Harris. CC BY 4.0, 2019, for children
+- [Pupils: A Window Into the Mind](https://kids.frontiersin.org/articles/10.3389/frym.2019.00003), Alexis Torres, Michael C. Hout. CC BY 4.0, 2019, for children
+- [What Happens When You Have A Speech Disorder?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00013), Evelien Heyselaar, Sophie Heijselaar. CC BY 4.0, 2019, for children
+- [Action Recognition Happens Very Quickly in the Human Brain](https://kids.frontiersin.org/articles/10.3389/frym.2019.00009), Andrea Tacchetti, Leyla Isik. CC BY 4.0, 2019, for children
+- [How to See Into the Brain Without Surgery!](https://kids.frontiersin.org/articles/10.3389/frym.2019.00014), Christine L. Mac Donald, Pratik Mukherjee, Esther Yuh. CC BY 4.0, 2019, for children
+- [What Can Zebrafish Teach Us About Fear?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00012), Maryana Pereira Pyterson, Pedro de Tarcio Guedes, Saulo Rivera Ikeda et al.. CC BY 4.0, 2019, for children
+- [How Can We Trick the Brain Into Seeing Rainbows and Faces?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00016), Christoph Guger, Christoph Kapeller, Hiroshi Ogawa et al.. CC BY 4.0, 2019, for children
+- [Preventing the Brain From Being Injured](https://kids.frontiersin.org/articles/10.3389/frym.2019.00018), Daniela Flores, Sabine Delouche, Gillian Hotz. CC BY 4.0, 2019, for children
+- [Can the Brain of a Patient in a Coma React to Sounds?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00019), Athina Tzovara, Marzia De Lucia. CC BY 4.0, 2019, for children
+- [Recovery After a Stroke—Five Tips for Rehabilitation](https://kids.frontiersin.org/articles/10.3389/frym.2019.00021), Alana B. McCambridge. CC BY 4.0, 2019, for children
+- [Using Magnets to Stimulate the Brain Helps People With Depression](https://kids.frontiersin.org/articles/10.3389/frym.2019.00026), Manreena Kaur, Karyn E. Richardson, Paul B. Fitzgerald. CC BY 4.0, 2019, for children
+- [Studying Brain Injury Through the Blood: The Promise of Biomarkers](https://kids.frontiersin.org/articles/10.3389/frym.2019.00027), Stephany Kim, Preston Klein, Mindy Nguyen et al.. CC BY 4.0, 2019, for children
+- [How the Arms Help the Legs Get Better at Walking After Stroke](https://kids.frontiersin.org/articles/10.3389/frym.2019.00030), Gregory E. P. Pearcey, E. Paul Zehr. CC BY 4.0, 2019, for children
+- [The Physics of MRI and How We Use It to Reveal the Mysteries of the Mind](https://kids.frontiersin.org/articles/10.3389/frym.2019.00023), Kathryn Mary Broadhouse. CC BY 4.0, 2019, for children
+- [A Gym Workout for Your Brain: How Mindfulness Can Help Improve Mental Health](https://kids.frontiersin.org/articles/10.3389/frym.2019.00034), Ben Isbel. CC BY 4.0, 2019, for children
+- [What Is Going on in Babies’ Brains When They Learn to Do Something?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00044), Kelsey L. Frewin, Emma McEwen, Sarah A. Gerson et al.. CC BY 4.0, 2019, for children
+- [Trick or Treat? How Artificial Sweeteners Affect the Brain and Body](https://kids.frontiersin.org/articles/10.3389/frym.2019.00051), Hunter Myüz, Michael C. Hout. CC BY 4.0, 2019, for children
+- [What Is Epilepsy and How Can You Help Someone With It?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00052), Stephanie L. Rogers, György Buzsáki. CC BY 4.0, 2019, for children
+- [Sports Are Good for Your Mood, But a Concussion Is Not](https://kids.frontiersin.org/articles/10.3389/frym.2019.00055), Amanda Clacy, Daniel F. Hermens, Kathryn M. Broadhouse et al.. CC BY 4.0, 2019, for children
+- [Look Out! How Teams of Brain Cells Help Keep Us Safe From Harm](https://kids.frontiersin.org/articles/10.3389/frym.2019.00063), Lindsay R. Halladay. CC BY 4.0, 2019, for children
+- [Where Are Motor Memories Located in the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00054), Kathleen Y. Haaland, Lee H. Stapp, Robert L. Sainburg. CC BY 4.0, 2019, for children
+- [Teenage Mutant Zebrafish: Scales Transform the Skin as Fish Grow Into Adulthood](https://kids.frontiersin.org/articles/10.3389/frym.2019.00064), Alvaro Sagasti, Jeffrey P. Rasmussen. CC BY 4.0, 2019, for children
+- [Wake Up, Brain!: Using Electricity to Think and Feel Differently](https://kids.frontiersin.org/articles/10.3389/frym.2019.00062), Mary A. Berg, Audrey M. Morrow, Michael C. Hout. CC BY 4.0, 2019, for children
+- [How Surfing Could be a Treatment for Mental Illness](https://kids.frontiersin.org/articles/10.3389/frym.2019.00070), Peck Bryan D., Jim Lagopoulos. CC BY 4.0, 2019, for children
+- [How Do the Brains of Children, Teenagers, and Adults Respond to Others’ Pain?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00082), Jonathan Levy. CC BY 4.0, 2019, for children
+- [How Is Magnetic Resonance Imaging Used to Learn About the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00086), Patricia Maria Hoyos, Na Yeon Kim, Sabine Kastner. CC BY 4.0, 2019, for children
+- [Using Your Brain (Not Just Your Eyes) to Find Lost Objects](https://kids.frontiersin.org/articles/10.3389/frym.2019.00089), Arryn Robbins, Michael C. Hout. CC BY 4.0, 2019, for children
+- [Fooling the Brain, Fooling the Pain: The Role of Mirror Therapy and Modern Uses in Virtual Reality](https://kids.frontiersin.org/articles/10.3389/frym.2019.00091), Charles Faure, Annabelle Limballe, Hugo A. Kerhervé. CC BY 4.0, 2019, for children
+- [How Stress Can (Sometimes) Make Us Eat More](https://kids.frontiersin.org/articles/10.3389/frym.2019.00095), Sarah J. Spencer. CC BY 4.0, 2019, for children
+- [CTE: The Hidden Risk of Playing Contact Sports](https://kids.frontiersin.org/articles/10.3389/frym.2019.00093), Hamad Yadikar, Connor Johnson, Edwin Mouhawasse et al.. CC BY 4.0, 2019, for children
+- [Understanding Other Minds: What Happens in Our Brains When We Interact With People?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00101), Diana Alkire, Elizabeth Redcay. CC BY 4.0, 2019, for children
+- [What Can a Blind Fish Teach Us About Sleep?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00103), Alexandra Paz, Alex C. Keene. CC BY 4.0, 2019, for children
+- [Telling Someone and Telling on Someone—Is There a Difference?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00117), Michelle Kennedy, Larisa McLoughlin, Amanda Clacy. CC BY 4.0, 2019, for children
+- [What Happens When You Hit Your Head?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00127), Janet Y. Le, Sara E. Morgan, Nicole Osier. CC BY 4.0, 2019, for children
+- [How Do Our Values Guide Us in Life?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00115), Anna K. Döring, Ariel Knafo-Noam. CC BY 4.0, 2019, for children
+- [Might Lifestyle Choices Reduce the Risk of Depression?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00137), Cristy Phillips, Aaron Baldridge, Colin Phillips et al.. CC BY 4.0, 2019, for children
+- [The Science of Dreams](https://kids.frontiersin.org/articles/10.3389/frym.2019.00140), Rebecca M. C. Spencer. CC BY 4.0, 2019, for children
+- [Does Everyone Pay Attention to People in the Same Way?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00130), Devon S. Heath, Dana A. Hayward. CC BY 4.0, 2019, for children
+- [How Does the Brain Learn to Link Things Together?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00144), Leila Reddy, Matthew W. Self, Pieter R. Roelfsema. CC BY 4.0, 2020, for children
+- [What Do We Learn From Studying Traumatic Brain Injury?](https://kids.frontiersin.org/articles/10.3389/frym.2019.00158), Kristin Wilmoth, Michael McCrea. CC BY 4.0, 2020, for children
+- [Time Travel in the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2019.00152), Natalie Biderman, Daphna Shohamy. CC BY 4.0, 2020, for children
+- [Binging, Boozing, and the Teenage Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.00001), Briana Lees, Louise Mewton, Lexine Stapinski et al.. CC BY 4.0, 2020, for children
+- [“Feeling” Ourselves Move: A Team Effort by Our Senses](https://kids.frontiersin.org/articles/10.3389/frym.2020.00009), Jennifer L. Campos, Maryam Pandi, John S. Butler. CC BY 4.0, 2020, for children
+- [Axonal Transport: The Delivery System Keeping Nerve Cells Alive](https://kids.frontiersin.org/articles/10.3389/frym.2020.00012), James N. Sleigh. CC BY 4.0, 2020, for children
+- [As We Age, The “Shield” That Protects the Brain Gets Leaky](https://kids.frontiersin.org/articles/10.3389/frym.2020.00010), Jessica M. Lin, Vladimir V. Senatorov, Daniela Kaufer. CC BY 4.0, 2020, for children
+- [Investigating TBI Using Animal Models](https://kids.frontiersin.org/articles/10.3389/frym.2020.00023), Milin Kurup, Guriel Kim, Lindsey Morrow et al.. CC BY 4.0, 2020, for children
+- [When “I” Becomes “We”, Even “Illness” Turns to “Wellness”: Why Group Life Is Important for Our Health](https://kids.frontiersin.org/articles/10.3389/frym.2020.00030), Svenja Frenzel, Nina M. Junker, Jan A. Häusser et al.. CC BY 4.0, 2020, for children
+- [How We Pay Attention](https://kids.frontiersin.org/articles/10.3389/frym.2020.00029), George R. Mangun. CC BY 4.0, 2020, for children
+- [Sometimes We Do Not Hear What People Say, Instead We Hear What We Expect Them to Say](https://kids.frontiersin.org/articles/10.3389/frym.2020.00034), Nikole D. Patson. CC BY 4.0, 2020, for children
+- [Why Neuroscience Needs Girls: Gender Diversity Drives Scientific Discovery](https://kids.frontiersin.org/articles/10.3389/frym.2020.00037), Emily G. Jacobs. CC BY 4.0, 2020, for children
+- [Cannabis and the Learning Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.00052), Lana Vedelago, Jillian Halladay, Catharine Munn et al.. CC BY 4.0, 2020, for children
+- [Neuro-Myths in the Classroom](https://kids.frontiersin.org/articles/10.3389/frym.2020.00049), Victoria C. P. Knowland, Michael S. C. Thomas. CC BY 4.0, 2020, for children
+- [The Effects of Concussion Can Be Long-Lasting](https://kids.frontiersin.org/articles/10.3389/frym.2020.00057), Alexandrea Kilgore-Gomez, Hector Arciniega, Marian E. Berryhill. CC BY 4.0, 2020, for children
+- [From ZZZs to AAAs: Why Sleep Is an Important Part of Your Study Schedule](https://kids.frontiersin.org/articles/10.3389/frym.2020.00051), Emma James, Ann-Kathrin Joechner, Beate E. Muehlroth. CC BY 4.0, 2020, for children
+- [How to Use Your Memories to Help Yourself Learn New Things](https://kids.frontiersin.org/articles/10.3389/frym.2020.00047), Marlieke van Kesteren, Martijn Meeter. CC BY 4.0, 2020, for children
+- [Your Brain on Puberty](https://kids.frontiersin.org/articles/10.3389/frym.2020.00053), Marjolein E. A. Barendse, Theresa W. Cheng, Jennifer H. Pfeifer. CC BY 4.0, 2020, for children
+- [Why Your Mind Is Like a Shark: Testing the Idea of Mutualism](https://kids.frontiersin.org/articles/10.3389/frym.2020.00060), Rogier A. Kievit, Ivan L. Simpson-Kent, Delia Fuhrmann. CC BY 4.0, 2020, for children
+- [The Star Cells of Memory—Astrocytes](https://kids.frontiersin.org/articles/10.3389/frym.2020.00040), Ron Refaeli, Inbal Goshen. CC BY 4.0, 2020, for children
+- [Make Space: The Importance of Spatial Thinking for Learning Mathematics](https://kids.frontiersin.org/articles/10.3389/frym.2020.00050), Katie A. Gilligan. CC BY 4.0, 2020, for children
+- [How Does the Brain Know Where We Are?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00059), Dori Derdikman. CC BY 4.0, 2020, for children
+- [How Much Is 2 × 4? Understanding How the Brain Solves Arithmetic Problems](https://kids.frontiersin.org/articles/10.3389/frym.2020.00048), Nikolaus Koren, Judith Scheucher, Stephan E. Vogel. CC BY 4.0, 2020, for children
+- [Why Do We “Choke” Under Pressure?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00056), Stefania A. Ciurea, Ashleigh M. Maxcey, Phillip M. Newman. CC BY 4.0, 2020, for children
+- [Understanding Your Brain to Help You Learn Better](https://kids.frontiersin.org/articles/10.3389/frym.2020.00054), Jérémie Blanchette Sarrasin, Lorie-Marlène Brault Foisy, Geneviève Allaire-Duquette et al.. CC BY 4.0, 2020, for children
+- [Be Careful What You Feed Your Brain: Cannabis and Mental Health](https://kids.frontiersin.org/articles/10.3389/frym.2020.00041), Srivaishnavi Loganathan, Dorothee Pöhlchen, Elena Brivio et al.. CC BY 4.0, 2020, for children
+- [Is It Worth It? How Your Brain Decides to Make an Effort](https://kids.frontiersin.org/articles/10.3389/frym.2020.00073), Anne-Wil Kramer, Hilde M. Huizenga, Lydia Krabbendam et al.. CC BY 4.0, 2020, for children
+- [Learning From Mistakes: How Does the Brain Handle Errors?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00080), Knut Overbye, Rune Bøen, Rene J. Huster et al.. CC BY 4.0, 2020, for children
+- [A Good Night’s Sleep: Necessary for Young Minds](https://kids.frontiersin.org/articles/10.3389/frym.2020.00077), M. Elisabeth Koopman-Verhoeff, Jared M. Saletin. CC BY 4.0, 2020, for children
+- [Mind Games: Technology and the Developing Teenage Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.00076), Lucía Magis-Weinberg, Estelle L. Berger. CC BY 4.0, 2020, for children
+- [Does Being Born Deaf Affect How We See?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00082), Claire Monroy, Jonaye Freeman, Derek Houston. CC BY 4.0, 2020, for children
+- [The Adolescent Brain Is Literally Awesome](https://kids.frontiersin.org/articles/10.3389/frym.2020.00075), Kathryn L. Mills, Jeya Anandakumar. CC BY 4.0, 2020, for children
+- [Using Light to Understand How the Brain Works in the Classroom](https://kids.frontiersin.org/articles/10.3389/frym.2020.00088), Mojtaba Soltanlou, Christina Artemenko. CC BY 4.0, 2020, for children
+- [Social Learning and the Brain: How Do We Learn From and About Other People?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00095), Bianca Westhoff, Iris J. Koele, Ilse H. van de Groep. CC BY 4.0, 2020, for children
+- [Measuring Brain Waves in the Classroom](https://kids.frontiersin.org/articles/10.3389/frym.2020.00096), Nienke van Atteveldt, Tieme W. P. Janssen, Ido Davidesco. CC BY 4.0, 2020, for children
+- [When Choosing NOT to Listen Helps You Hear and Learn](https://kids.frontiersin.org/articles/10.3389/frym.2020.00104), Angela M. AuBuchon, Ryan W. McCreery. CC BY 4.0, 2020, for children
+- [It Is Complicated: Learning and Teaching Is Not About “Learning Styles”](https://kids.frontiersin.org/articles/10.3389/frym.2020.00110), Breanna C. Lawrence, Burcu Yaman Ntelioglou, Todd Milford. CC BY 4.0, 2020, for children
+- [How Do Police Dogs Learn to Do Their Job?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00109), Sara V. R. Jones, Valerie A. Kuhlmeier. CC BY 4.0, 2020, for children
+- [Why Are Some Kids More Sensitive to Their Environments?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00113), Margarett McBride, Eva H. Telzer. CC BY 4.0, 2020, for children
+- [What Are Endocannabinoids? What Do They Do in the Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2020.00127), Rajamani Selvam, Vinita Bharat. CC BY 4.0, 2020, for children
+- [Tug of War During Traumatic Brain Injury](https://kids.frontiersin.org/articles/10.3389/frym.2020.00119), Hiba Hasan, Maha Tabet, Samar Abdelhady et al.. CC BY 4.0, 2020, for children
+- [Mitochondria in Brain Injury: Antioxidants to the Rescue!](https://kids.frontiersin.org/articles/10.3389/frym.2020.510817), Maha Tabet, Samar Abdelhady, Nour Shaito et al.. CC BY 4.0, 2020, for children
+- [This Will Only Hurt for a Minute: How Our Brains Plan for Pain](https://kids.frontiersin.org/articles/10.3389/frym.2020.539649), Giovanna Del Sordo, Emma Moyer, Dre Goode et al.. CC BY 4.0, 2020, for children
+- [How Does My Brain Communicate With My Body?](https://kids.frontiersin.org/articles/10.3389/frym.2020.540970), Athira Sivadas, Kendal Broadie. CC BY 4.0, 2020, for children
+- [How Does Adolescent Alcohol Use Affect the Developing Brain?](https://kids.frontiersin.org/articles/10.3389/frym.2020.525155), Jennifer Debenham, Cath Chapman, Ruby McIntyre et al.. CC BY 4.0, 2020, for children
+- [Understanding Human Astrocytes: The Neglected Stars of the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.543855), Benjamin Clarke, Helen Devine, Jacob Neeves et al.. CC BY 4.0, 2020, for children
+- [Who Does Your Brain Think You Are? The Science of Thinking About Yourself](https://kids.frontiersin.org/articles/10.3389/frym.2020.529762), Nathan A. Jorgensen, Eva H. Telzer. CC BY 4.0, 2020, for children
+- [A Window Into Your Brain: How fMRI Helps Us Understand What Is Going on Inside Our Heads](https://kids.frontiersin.org/articles/10.3389/frym.2020.484603), Udochukwu Amanamba, Andrew Sojka, Savion Harris et al.. CC BY 4.0, 2020, for children
+- [Do Monkeys Care What Is Fair?](https://kids.frontiersin.org/articles/10.3389/frym.2020.550299), Katherine A. Cronin, Lydia M. Hopper. CC BY 4.0, 2020, for children
+- [How Your Blood Knows Your Brain Is Sick](https://kids.frontiersin.org/articles/10.3389/frym.2020.561561), Sabrina Loudjani, Sridar Narayanan, Arsalan S. Haqqani et al.. CC BY 4.0, 2020, for children
+- [Why Are Some Children More Easily Frustrated Than Others? Irritability and the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2020.558673), Elisabet Blok, Tonya White. CC BY 4.0, 2020, for children
+- [Brain Surgery to Treat Seizures](https://kids.frontiersin.org/articles/10.3389/frym.2020.557949), Fady Girgis. CC BY 4.0, 2020, for children
+- [Williams Syndrome: A Genetic Disorder That Causes People to Be Too Friendly](https://kids.frontiersin.org/articles/10.3389/frym.2020.617303), Ela Bar, Boaz Barak. CC BY 4.0, 2020, for children
+- [What Is Recovery Like After Traumatic Brain Injury?](https://kids.frontiersin.org/articles/10.3389/frym.2020.559017), Emily L. Morrow, Melissa C. Duff. CC BY 4.0, 2020, for children
+- [How Do Teens and Adults Learn About Other People?](https://kids.frontiersin.org/articles/10.3389/frym.2020.563084), Christoph W. Korn, Gabriela Rosenblau. CC BY 4.0, 2020, for children
+- [A Boring Overview](https://kids.frontiersin.org/articles/10.3389/frym.2020.558229), Caitlin Mills, Catherine McGrath. CC BY 4.0, 2020, for children
+- [Puberty: Your Brain on Hormones](https://kids.frontiersin.org/articles/10.3389/frym.2020.554380), Katherine E. Kabotyanski, Leah H. Somerville. CC BY 4.0, 2021, for children
+- [Tissue Engineering in Traumatic Brain Injuries](https://kids.frontiersin.org/articles/10.3389/frym.2020.514428), Judy Tanios, Sarah Al-Halabi, Hiba Hasan et al.. CC BY 4.0, 2021, for children
+- [What Is Anesthesia?](https://kids.frontiersin.org/articles/10.3389/frym.2021.524571), Janna D. Lendner. CC BY 4.0, 2021, for children
+- [Through the Open Window: How Does the Brain Talk to the Body?](https://kids.frontiersin.org/articles/10.3389/frym.2021.534184), Ludmila Gordon, Gil Levkowitz. CC BY 4.0, 2021, for children
+- [Speaking and Hearing With an Accent](https://kids.frontiersin.org/articles/10.3389/frym.2021.581824), John A. Archibald. CC BY 4.0, 2021, for children
+- [How Repetition Affects What Kids and Adults Believe](https://kids.frontiersin.org/articles/10.3389/frym.2021.582203), Raunak M. Pillai, Carrie L. Sherry, Lisa K. Fazio. CC BY 4.0, 2021, for children
+- [Switching Genes On and Off: How It Can Shape Us](https://kids.frontiersin.org/articles/10.3389/frym.2021.548370), Mandy Meijer, Jeanette Mostert, Barbara Franke et al.. CC BY 4.0, 2021, for children
+- [Double Empathy: Why Autistic People Are Often Misunderstood](https://kids.frontiersin.org/articles/10.3389/frym.2021.554875), Catherine J. Crompton, Kilee DeBrabander, Brett Heasman et al.. CC BY 4.0, 2021, for children
+- [What Is “Fair” Is Not the Same Everywhere](https://kids.frontiersin.org/articles/10.3389/frym.2021.580435), Susan Hanisch, Dustin Eirdosh, Marie Schäfer et al.. CC BY 4.0, 2021, for children
+- [Understanding Speech With Our Ears and Eyes](https://kids.frontiersin.org/articles/10.3389/frym.2021.569624), Edin Šabić, Michael C. Hout, Justin A. MacDonald et al.. CC BY 4.0, 2021, for children
+- [What is Interoception and Why is it Important?](https://kids.frontiersin.org/articles/10.3389/frym.2021.558246), Melissa Barker, Rebecca Brewer, Jennifer Murphy. CC BY 4.0, 2021, for children
+- [Distracted? Blame Your Claustrum!](https://kids.frontiersin.org/articles/10.3389/frym.2021.706131), Yonatan Fatal, Ami Citri. CC BY 4.0, 2021, for children
+- [What Is Our Most Important Sense?](https://kids.frontiersin.org/articles/10.3389/frym.2021.548120), Fabian Hutmacher. CC BY 4.0, 2021, for children
+- [The More, The Merrier? What Happens In Your Brain When You Are Multitasking?](https://kids.frontiersin.org/articles/10.3389/frym.2021.584481), Sina Alexandra Schwarze, Caroline Poppa, Sarah Margo Gawronska et al.. CC BY 4.0, 2021, for children
+- [How Stress Affects Us](https://kids.frontiersin.org/articles/10.3389/frym.2021.585831), Stephanie Ellis, Vishnu P. Bhathe, Christina Brennan et al.. CC BY 4.0, 2021, for children
+- [Attention: Your Brain’s Superpower](https://kids.frontiersin.org/articles/10.3389/frym.2021.588455), Taissa Lytchenko, Stanimira Seekins, Stephanie Huntamer et al.. CC BY 4.0, 2021, for children
+- [A Core Set of Brain Regions Helps Kids Achieve Their Goals](https://kids.frontiersin.org/articles/10.3389/frym.2021.618432), AnnaCarolina Garza, Alice Aizza, Janchira K. Charoenworawat et al.. CC BY 4.0, 2021, for children
+- [What Is An Artificial Neural Network And Why Do We Need It?](https://kids.frontiersin.org/articles/10.3389/frym.2021.560631), Agnieszka Pregowska, Magdalena Osial. CC BY 4.0, 2021, for children
+- [Interactive 3D Brain Helps You Learn How the Brain is Organized](https://kids.frontiersin.org/articles/10.3389/frym.2021.575131), Paul S. Scotti, Arman P. Kulkarni, Matan Mazor et al.. CC BY 4.0, 2021, for children
+- [Racism on the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2021.608843), Claire Weichselbaum, Kira Hudson Banks. CC BY 4.0, 2021, for children
+- [Kids on the Autism Spectrum and Their Siblings](https://kids.frontiersin.org/articles/10.3389/frym.2021.721197), Yonat Rum, Esther Dromi. CC BY 4.0, 2021, for children
+- [Shining Light On The Brain to Understand How It Works](https://kids.frontiersin.org/articles/10.3389/frym.2021.576211), Laura Bell, Vanessa Reindl, Jana A. Kruppa et al.. CC BY 4.0, 2021, for children
+- [How Do You Test a Rat’s Memory?](https://kids.frontiersin.org/articles/10.3389/frym.2021.524646), David W. Wright. CC BY 4.0, 2021, for children
+- [How Do We Find Our Way? Grid Cells in the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2021.678725), May-Britt Moser. CC BY 4.0, 2021, for children
+- [How Oligodendrocytes Help The Brain Function](https://kids.frontiersin.org/articles/10.3389/frym.2021.682189), Tracey A. C. S. Suter, Zhigang He. CC BY 4.0, 2021, for children
+- [Learning by Accident: Some Memory Mistakes Are Not Totally Wrong](https://kids.frontiersin.org/articles/10.3389/frym.2021.588337), Juan D. Guevara Pinto, Megan H. Papesh, Michael C. Hout. CC BY 4.0, 2021, for children
+- [How Can We Train The Brain To Help Stroke Patients?](https://kids.frontiersin.org/articles/10.3389/frym.2021.613374), Christoph Guger, Marc Sebastián-Romagosa, Woosang Cho et al.. CC BY 4.0, 2021, for children
+- [Searching for the Unknown: How Your Surroundings Help You Find Things](https://kids.frontiersin.org/articles/10.3389/frym.2021.587865), Arryn Robbins, Michael C. Hout. CC BY 4.0, 2021, for children
+- [Why Are Some People Better at Recognising Faces Than Others?](https://kids.frontiersin.org/articles/10.3389/frym.2021.597541), Karen Lander, Markus Bindemann. CC BY 4.0, 2021, for children
+- [American Football: Watch Your Head!](https://kids.frontiersin.org/articles/10.3389/frym.2021.652519), Kelly Sarmiento, Dana Waltzman. CC BY 4.0, 2021, for children
+- [How Does the Octopus Efficiently Control Its Flexible, Multi-Armed Body?](https://kids.frontiersin.org/articles/10.3389/frym.2021.752728), Nir Nesher, Tal Shomrat. CC BY 4.0, 2021, for children
+- [When We Feel “Like-Minded” Is It Only in Our Minds?](https://kids.frontiersin.org/articles/10.3389/frym.2021.748390), Inbal Ravreby, Yaara Yeshurun. CC BY 4.0, 2021, for children
+- [The “Creatures” in Your Head](https://kids.frontiersin.org/articles/10.3389/frym.2021.682488), Lasse Dissing-Olesen. CC BY 4.0, 2021, for children
+- [Are Humans More Like Wolves or Dogs?](https://kids.frontiersin.org/articles/10.3389/frym.2021.751566), Mati Breski, Daniel Dor. CC BY 4.0, 2021, for children
+- [Boosting Brain Waves Improves Memory](https://kids.frontiersin.org/articles/10.3389/frym.2021.605677), Richard J. Addante, Mairy Yousif, Rosemarie Valencia et al.. CC BY 4.0, 2021, for children
+- [The Octopus: A Unique Animal for Studying the Brain](https://kids.frontiersin.org/articles/10.3389/frym.2021.752743), Tal Shomrat, Nir Nesher. CC BY 4.0, 2021, for children
+- [What Is Happening in Children’s Brains When They Are Playing Pretend?](https://kids.frontiersin.org/articles/10.3389/frym.2021.644083), Emma Aanestad, Marvellous John, Eliza Melkonyan et al.. CC BY 4.0, 2021, for children
+- [Imagine That! Mental Training for Children With Developmental Coordination Disorder](https://kids.frontiersin.org/articles/10.3389/frym.2021.642053), Matthew W. Scott, Greg Wood, Paul S. Holmes et al.. CC BY 4.0, 2021, for children
+- [Listen With Your Wrists](https://kids.frontiersin.org/articles/10.3389/frym.2021.678405), Mark D. Fletcher. CC BY 4.0, 2021, for children
+- [Is It Possible to Identify a Criminal by Voice Alone?](https://kids.frontiersin.org/articles/10.3389/frym.2021.689812), Harriet M. J. Smith, Nikolas Pautz, Katrin Mueller-Johnson. CC BY 4.0, 2021, for children
+- [Hyperfocus: The ADHD Superpower](https://kids.frontiersin.org/articles/10.3389/frym.2021.625433), Kathleen E. Hupfeld, Tessa R. Abagis, Jahla B. Osborne et al.. CC BY 4.0, 2022, for children
+- [Parrots, Cockroaches, Octopuses: Are They Conscious?](https://kids.frontiersin.org/articles/10.3389/frym.2021.744555), Eva Jablonka, Simona Ginsburg, Anat Zeligowski. CC BY 4.0, 2022, for children
+- [How Mind-Body Skills Can Reduce Pain and Improve Comfort](https://kids.frontiersin.org/articles/10.3389/frym.2021.682687), Samantha P. Bento, Amy E. Hale, Rachael Coakley. CC BY 4.0, 2022, for children
+- [Are Our Genes Important for Cooperation?](https://kids.frontiersin.org/articles/10.3389/frym.2021.751592), Avi Avital, Shlomit Aga-Mizrachi. CC BY 4.0, 2022, for children
+- [How Voice Analysis Can Help Solve Crimes](https://kids.frontiersin.org/articles/10.3389/frym.2022.702664), Amelia Gully, Philip Harrison, Vincent Hughes et al.. CC BY 4.0, 2022, for children
+- [Blind Humans Can Develop the Superpower of Bats!](https://kids.frontiersin.org/articles/10.3389/frym.2022.628440), Luana da Silva Chagas, Daniel de Abreu Damasceno Júnior. CC BY 4.0, 2022, for children
+- [Can We Become Better People After Things Go Wrong?](https://kids.frontiersin.org/articles/10.3389/frym.2022.665608), Karen Howells, Natalie Herbert. CC BY 4.0, 2022, for children
+- [Nerves, Pain and Consciousness](https://kids.frontiersin.org/articles/10.3389/frym.2022.744643), Mark Baron, Anne Minert, Shai-lee Yatziv et al.. CC BY 4.0, 2022, for children
+- [Why Are We so Scent-Imental? Studying Odor-Linked Memories](https://kids.frontiersin.org/articles/10.3389/frym.2022.667792), Angela-Faith Thomas, Megan H. Papesh. CC BY 4.0, 2022, for children
+- [Inspired by Imagination: How Imagery Can Help You Be Better at Sport](https://kids.frontiersin.org/articles/10.3389/frym.2022.686258), Krista J. Munroe-Chandler, Irene L. Muir, Frank O. Ely. CC BY 4.0, 2022, for children
+- [What can a Headless Chicken Teach us About Walking?](https://kids.frontiersin.org/articles/10.3389/frym.2022.671370), Evan J. Lockyer, Gregory E. Pearcey, Kevin E. Power. CC BY 4.0, 2022, for children
+- [How to See Pressure in Sport as a Challenge, Not a Threat](https://kids.frontiersin.org/articles/10.3389/frym.2022.681496), Carla Meijen, Martin J. Turner, Marc V. Jones. CC BY 4.0, 2022, for children
+- [Integrating Brain Imaging Results to Better Understand Autism](https://kids.frontiersin.org/articles/10.3389/frym.2022.644822), Kaitlyn E. May, Rajesh K. Kana. CC BY 4.0, 2022, for children
+- [Moving Is Not as Simple as You May Think](https://kids.frontiersin.org/articles/10.3389/frym.2022.626219), François Hug, Kylie Tucker, Taylor J. M. Dick. CC BY 4.0, 2022, for children
+- [Self-Talk: Chats that Athletes Have With Themselves](https://kids.frontiersin.org/articles/10.3389/frym.2022.681923), Alexander T. Latinjak, Antonis Hatzigeorgiadis. CC BY 4.0, 2022, for children
+- [Watch and Learn: Athletes Can Improve by Observing the Actions of Others](https://kids.frontiersin.org/articles/10.3389/frym.2022.702784), Adam M. Bruton, David J. Wright. CC BY 4.0, 2022, for children
+- [How We Learn About Our Networked World](https://kids.frontiersin.org/articles/10.3389/frym.2022.602310), Sophia U. David, Sophie E. Loman, Christopher W. Lynn et al.. CC BY 4.0, 2022, for children
+- [Axons in Trouble Yelp for Help From Schwann Cells](https://kids.frontiersin.org/articles/10.3389/frym.2022.648963), Rakibul Islam, Danielle Hurtado, Zeev Elias et al.. CC BY 4.0, 2022, for children
+- [Teamwork Makes the Dream Work: How to Be a Great Teammate](https://kids.frontiersin.org/articles/10.3389/frym.2022.685055), Kaitlin L. Crawford, Desmond McEwan. CC BY 4.0, 2022, for children
+- [What Is Personality?](https://kids.frontiersin.org/articles/10.3389/frym.2022.719561), Robin S. S. Kramer, Samuel D. Gosling. CC BY 4.0, 2022, for children
+- [Group Cohesion: The Glue That Helps Teams Stick Together](https://kids.frontiersin.org/articles/10.3389/frym.2022.685318), Mark Eys, Taylor Coleman, Travis Crickard. CC BY 4.0, 2022, for children
+- [A Glowing Protein Helps Scientists Visualize Brain Cell Activity](https://kids.frontiersin.org/articles/10.3389/frym.2022.620308), Sophie Bouccara, Ofer Yizhar. CC BY 4.0, 2022, for children
+- [Three Ways That Peers Matter in Youth Sport](https://kids.frontiersin.org/articles/10.3389/frym.2022.685811), Alan L. Smith, Kathleen T. Mellano. CC BY 4.0, 2022, for children
+- [Connecting With Fictional Characters: The Power of Books](https://kids.frontiersin.org/articles/10.3389/frym.2022.658925), Charlotte Webber, Katherine Wilkinson, Lynne G. Duncan et al.. CC BY 4.0, 2022, for children
+- [I Can’t Hear Myself Think! How the Brain Deals With Talking in Noisy Environments](https://kids.frontiersin.org/articles/10.3389/frym.2022.703524), Sophie Meekings. CC BY 4.0, 2022, for children
+- [Fishing for Sociality: How What We See Helps us With Social Interactions](https://kids.frontiersin.org/articles/10.3389/frym.2022.673590), Ana Rita Nunes, Ana S. Félix, Rui F. Oliveira. CC BY 4.0, 2022, for children
+- [What Can Movements Teach Us About Brain Function?](https://kids.frontiersin.org/articles/10.3389/frym.2022.697543), Kaleb T. Kinder, Abigail DiMercurio, Aaron T. Buss. CC BY 4.0, 2022, for children
+- [Neuroscience of Sense of Agency](https://kids.frontiersin.org/articles/10.3389/frym.2022.683749), Mantosh Patnaik, Nivethida Thirugnanasambandam. CC BY 4.0, 2022, for children
+- [Returning To Sports After A Head Injury](https://kids.frontiersin.org/articles/10.3389/frym.2022.684178), Sefia Khan, Addison Xu, Zuena Karim et al.. CC BY 4.0, 2022, for children
+- [How Do We Learn Skilled Movements?](https://kids.frontiersin.org/articles/10.3389/frym.2022.676806), Anisha Chandy, Jonathan Tsay, Rich Ivry. CC BY 4.0, 2022, for children
+- [How Do Our Brains Support Our Friendships?](https://kids.frontiersin.org/articles/10.3389/frym.2022.640262), Elisa C. Baek, Ryan Hyon, Mason A. Porter et al.. CC BY 4.0, 2022, for children
+- [How Does The Brain Connect The World Around Us To The World Inside Us?](https://kids.frontiersin.org/articles/10.3389/frym.2022.867981), Yoav Livneh. CC BY 4.0, 2022, for children
+- [All Athletes Can Lead in Their Own Way](https://kids.frontiersin.org/articles/10.3389/frym.2022.686407), Todd M. Loughead, Mason B. Sheppard, Katherine E. Hirsch. CC BY 4.0, 2022, for children
+- [Sleep-Wake Cycles For Teenage Online Gamers](https://kids.frontiersin.org/articles/10.3389/frym.2022.667856), Joshua Maudsley, Christina Driver, Daniel Jamieson. CC BY 4.0, 2022, for children
+- [Synesthesia—Are All Mondays Blue?](https://kids.frontiersin.org/articles/10.3389/frym.2022.650593), Aurore Zelazny, Thomas Alrik Sørensen. CC BY 4.0, 2022, for children
+- [Talent Development in Sport: How Do You Make It to the Top?](https://kids.frontiersin.org/articles/10.3389/frym.2022.684710), Camilla J. Knight, Victoria M. Gottwald. CC BY 4.0, 2022, for children
+- [“BAA, BAA”: Can Sheep Talk to Each Other?](https://kids.frontiersin.org/articles/10.3389/frym.2022.703514), Marine Siwiaszczyk, Scott A. Love, Elodie Chaillou. CC BY 4.0, 2022, for children
+- [What Makes Human Hearing Special?](https://kids.frontiersin.org/articles/10.3389/frym.2022.708921), Christian J. Sumner, Christopher Bergevin, Andrew J. Oxenham et al.. CC BY 4.0, 2022, for children
+- [Brain Imaging Can Help Patients With Alzheimer’s Disease](https://kids.frontiersin.org/articles/10.3389/frym.2022.647893), ZiYan Britt, Zaenab Sanadiki, Vani Senthil et al.. CC BY 4.0, 2022, for children
+- [How Does the Brain Help us Understand Others?](https://kids.frontiersin.org/articles/10.3389/frym.2022.760058), Joyce Lysanne Van Zwet, Jule Schretzmeir, Sabine Hunnius et al.. CC BY 4.0, 2022, for children
+- [Designing Accessible Walking Routes for People With a Visual Impairment](https://kids.frontiersin.org/articles/10.3389/frym.2022.853975), Sagi Dalyot, Achituv Cohen. CC BY 4.0, 2022, for children
+- [Why Do Some Children Become Very Anxious?](https://kids.frontiersin.org/articles/10.3389/frym.2022.691084), Rachel Bernstein, Jordan Galbraith, Devi Lakhlani et al.. CC BY 4.0, 2022, for children
+- [Bouncing Back: Coping After Being Cut From A Team](https://kids.frontiersin.org/articles/10.3389/frym.2022.702935), Kacey C. Neely. CC BY 4.0, 2022, for children
+- [Developing and Maintaining Sport-Confidence: Learning From Elite Athletes](https://kids.frontiersin.org/articles/10.3389/frym.2022.675054), Owen Thomas, Sam N. Thrower. CC BY 4.0, 2022, for children
+- [What Our Bodies Tell Us About Noise](https://kids.frontiersin.org/articles/10.3389/frym.2022.689100), Duncan A. H. Williams. CC BY 4.0, 2022, for children
+- [How What You See Can Influence What You Hear](https://kids.frontiersin.org/articles/10.3389/frym.2022.705956), Paula C. Stacey, Christian J. Sumner. CC BY 4.0, 2022, for children
+- [Break-Up or Make-Up? Helping People and Groups Reconcile After Disputes](https://kids.frontiersin.org/articles/10.3389/frym.2022.870325), Nurit Shnabel. CC BY 4.0, 2022, for children
+- [The Brain Science of Emotions and How to Control Them](https://kids.frontiersin.org/articles/10.3389/frym.2022.710002), Natalie M. Saragosa-Harris, Jennifer A. Silvers. CC BY 4.0, 2022, for children
+- [How Your Sense of Touch Can Change Your Brain](https://kids.frontiersin.org/articles/10.3389/frym.2022.772919), Hannah M. Stealey, Yi Zhao, Yin-Jui Chang et al.. CC BY 4.0, 2022, for children
+- [When Things Go Awry in Axons](https://kids.frontiersin.org/articles/10.3389/frym.2022.682179), Fabrizio Passalacqua, Kyle Leatt, Nikita Chawla et al.. CC BY 4.0, 2022, for children
+- [Can Electricity Help Our Brains Learn Faster?](https://kids.frontiersin.org/articles/10.3389/frym.2022.767519), Rachel Donaldson, Sicong Liu, Lawrence Gregory Appelbaum. CC BY 4.0, 2022, for children
+- [A “Dual Career”: Combining Sport and Studies](https://kids.frontiersin.org/articles/10.3389/frym.2022.692422), Natalia B. Stambulova, Chris Harwood. CC BY 4.0, 2022, for children
+- [The Magic of Mindfulness in Sport](https://kids.frontiersin.org/articles/10.3389/frym.2022.683827), Kristoffer Henriksen. CC BY 4.0, 2022, for children
+- [How Do Emotions Affect Sport Performance?](https://kids.frontiersin.org/articles/10.3389/frym.2022.691706), Katherine A. Tamminen, Rachel Dunn. CC BY 4.0, 2022, for children
+- [Lou Gehrig’s Disease: Amyotrophic Lateral Sclerosis](https://kids.frontiersin.org/articles/10.3389/frym.2022.812576), Emily E. Joyce, Juan González-Hijón, Charilaos Chourpiliadis et al.. CC BY 4.0, 2022, for children
+- [A Mosquito’s Sense of Smell: What Is the Buzz All About?](https://kids.frontiersin.org/articles/10.3389/frym.2022.760594), Kaledora Kiernan-Linn, Karina Pimenta, Julien Grimaud. CC BY 4.0, 2022, for children
+- [Your Smile Caught My Eye: Why Do Emotional Things Catch and Hold Our Attention?](https://kids.frontiersin.org/articles/10.3389/frym.2022.781748), Andras N. Zsidó, Michael C. Hout. CC BY 4.0, 2022, for children
+- [How Coaches, Parents, and Peers Influence Motivation in Sport](https://kids.frontiersin.org/articles/10.3389/frym.2022.685862), Richard James Keegan. CC BY 4.0, 2022, for children
+- [Counterfactual Thinking: The Science of Wondering “What If?”](https://kids.frontiersin.org/articles/10.3389/frym.2022.769288), Emily Veall, Angela Nyhout. CC BY 4.0, 2022, for children
+- [Parents Want Kids to Succeed in Sports, and Communication is Key](https://kids.frontiersin.org/articles/10.3389/frym.2022.660913), Travis E. Dorsch, Daniel J. M. Fleming, Amand L. Hardiman. CC BY 4.0, 2022, for children
+- [Why Some People See, Hear, Or Feel “Ghosts”](https://kids.frontiersin.org/articles/10.3389/frym.2022.790073), Arianna Thoksakis, Megan H. Papesh. CC BY 4.0, 2022, for children
+- [To Excel in Sport, Take Care of Your 5Cs!](https://kids.frontiersin.org/articles/10.3389/frym.2022.753333), Chris Harwood, Karl Steptoe. CC BY 4.0, 2022, for children
+- [“Together, We Can Do This”: The Best Sport Teams Are Greater Than the Sum of Their Parts](https://kids.frontiersin.org/articles/10.3389/frym.2022.703542), Matt Slater, Jamie Barker. CC BY 4.0, 2022, for children
+- [What the Barn Owl Can Teach Us About Human Visual Attention](https://kids.frontiersin.org/articles/10.3389/frym.2022.1008920), Hadar Beeri, Yoram Gutfreund. CC BY 4.0, 2022, for children
+- [What Motivates Young Athletes to Play Sport?](https://kids.frontiersin.org/articles/10.3389/frym.2022.686291), Christopher M. Spray, Victoria E. Warburton. CC BY 4.0, 2022, for children
+- [Can We Combine Senses to Create New “Super Senses” and Abilities?](https://kids.frontiersin.org/articles/10.3389/frym.2022.1009105), Amber Maimon, Amir Amedi. CC BY 4.0, 2022, for children
+- [It Takes Two: The Importance of the Coach-Athlete Relationship](https://kids.frontiersin.org/articles/10.3389/frym.2022.676115), Vaithehy Shanmuganathan-Felton, Luke Felton, Sophia Jowett. CC BY 4.0, 2022, for children
+- [How Do Our Brains Change as We Age?](https://kids.frontiersin.org/articles/10.3389/frym.2022.887262), Lilach Soreq. CC BY 4.0, 2022, for children
+- [Sparks in the Brain: The Story of Ion Channels and Nerve Cells](https://kids.frontiersin.org/articles/10.3389/frym.2022.858193), Bert Sakmann. CC BY 4.0, 2022, for children
+
+## systems engineering
+
+- [Git novice: Version Control with Git](https://github.com/swcarpentry/git-novice/tree/691ef15e3cd44f42045f6a68924396a52cebad85), swcarpentry contributors. CC BY 4.0
+- [Python intermediate development: Intermediate Research Software Development Skills (Python)](https://github.com/carpentries-incubator/python-intermediate-development/tree/bb238e84f3d1b1a98b856f5bbb0b3f6d98f3fe70), carpentries-incubator contributors. CC BY 4.0
+- [Hpc intro: Using High-Performance Computing Systems](https://github.com/hpc-carpentry/hpc-intro/tree/feb0d9dee2fce9ba8cb664bd614054a3f086c054), hpc-carpentry contributors. CC BY 4.0
+- [System design primer: Learn how to design large-scale systems. Prep for the system design interview.  Includes](https://github.com/donnemartin/system-design-primer/tree/e161b2a5164369a8168df422568552fb0643110f), donnemartin contributors. CC BY 4.0
+- [Website: Kubernetes website and documentation repo:](https://github.com/kubernetes/website/tree/d9cb7a7868f97fd37fa570e02c558c3c23b8765b), kubernetes contributors. CC BY 4.0
+- [Website: etcd.io](https://github.com/etcd-io/website/tree/2d7bc9bc1091fc62823331247a01e97b561effbd), etcd-io contributors. CC BY 4.0
+- [Grpc.io: Repository for the gRPC website and documentation](https://github.com/grpc/grpc.io/tree/7b3f12beeca5072235a1845497b574cb9c3f5e3f), grpc contributors. CC BY 4.0
+- [Docs: Prometheus documentation: content and static site generator](https://github.com/prometheus/docs/tree/82e3e9cbb2b465d7e19968224d78a954ac63b923), prometheus contributors. Apache-2.0
+- [Eng practices: Google's Engineering Practices documentation](https://github.com/google/eng-practices/tree/537567e904000021505816594d4ba66d19224464), google contributors. CC BY 3.0
+- [Django: The Web framework for perfectionists with deadlines.](https://github.com/django/django/tree/0db8bf3d60f7a027391ce89555bdb4a95ad0a227), django contributors. BSD-3-Clause
+- [Nomicon: The Dark Arts of Advanced and Unsafe Rust Programming](https://github.com/rust-lang/nomicon/tree/ae406aa5287a9e025abb72343aaceec98458c117), rust-lang contributors. Apache-2.0
+- [Async book: Asynchronous Programming in Rust](https://github.com/rust-lang/async-book/tree/541196de37f92ef0eb25460c10a37615cb2055f8), rust-lang contributors. MIT
+- [Og aws: Amazon Web Services  a practical guide](https://github.com/open-guides/og-aws/tree/cde02946c221492d46c03777de41894b88b7d1ff), open-guides contributors. CC BY 4.0
+- [A manifesto for reproducible science](https://europepmc.org/article/PMC/PMC7610724), Munafò MR, Nosek BA, Bishop DVM et al.. CC BY, 2017
+- [Requirements of Health Data Management Systems for Biomedical Care and Research: Scoping Review](https://europepmc.org/article/PMC/PMC7380987), Ismail L, Materwala H, Karduck AP et al.. CC BY, 2020
+- [Circuit Investigations With Open-Source Miniaturized Microscopes: Past, Present and Future](https://europepmc.org/article/PMC/PMC6461004), Aharoni D, Hoogland TM. CC BY, 2019
+- [General guidelines for biomedical software development](https://europepmc.org/article/PMC/PMC5383938), Silva LB, Jimenez RC, Blomberg N et al.. CC BY, 2017
+- [Towards reproducible computational drug discovery](https://europepmc.org/article/PMC/PMC6988305), Schaduangrat N, Lampa S, Simeon S et al.. CC BY, 2020
+- [Global open data management in metabolomics](https://europepmc.org/article/PMC/PMC5344029), Haug K, Salek RM, Steinbeck C. CC BY, 2017
+- [NanoJ: a high-performance open-source super-resolution microscopy toolbox](https://europepmc.org/article/PMC/PMC7655149), Laine RF, Tosheva KL, Gustafsson N et al.. CC BY, 2019
+- [A tutorial for software development in quantitative proteomics using PSI standard formats](https://europepmc.org/article/PMC/PMC4008935), Gonzalez-Galarza FF, Qi D, Fan J et al.. CC BY, 2014
+- [Rapid, accurate, precise and reproducible ligand-protein binding free energy prediction](https://europepmc.org/article/PMC/PMC7653346), Wan S, Bhati AP, Zasada SJ et al.. CC BY, 2020
+- [Pre- and in-service training of health care workers on immunization data management in LMICs: a scoping review](https://europepmc.org/article/PMC/PMC6889656), Nicol E, Turawa E, Bonsu G. CC BY, 2019

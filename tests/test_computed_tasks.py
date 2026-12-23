@@ -3,11 +3,11 @@
 import json
 import random
 import re
-import shutil
 
 import pytest
 
 from qwen_rl.generator.jobs import computed as C
+from qwen_rl.generator.jobs.from_problems import EXACT_FORMS, problem_tasks
 from qwen_rl.generator.learners import sample_learner
 from qwen_rl.rewards import computed_checks as K
 from qwen_rl.rewards.code_checks import evaluate_deterministic
@@ -35,7 +35,7 @@ def cheats(task):
     return ["", task["prompt"], "{}", "banana", json.dumps({"python_code": "print('ALL_PASS')", "wrong_line": 99, "found": "maybe", "beats": [], "test": "return null;"})]
 
 
-@pytest.mark.parametrize("make", [C._calculate, C._wrong_line, pytest.param(C._board, marks=board), pytest.param(C._manim, marks=manim),
+@pytest.mark.parametrize("make", [C._wrong_line, pytest.param(C._manim, marks=manim),
                                   pytest.param(lambda r, l: C._widget(r, l, "widget_function"), marks=browser)])
 def test_cheats_fail(make):
     rng = random.Random(3)
@@ -44,14 +44,10 @@ def test_cheats_fail(make):
             assert not any(gate(t, a) for a in cheats(t))
 
 
-def test_calculations_and_wrong_lines():
+def test_wrong_lines():
     rng = random.Random(5)
     clean = 0
     for _ in range(120):
-        t = C._calculate(rng, LEARNER)
-        want = t["hidden"]["expected"]
-        assert gate(t, {k: round(v, 4) for k, v in want.items()}) == 1
-        assert gate(t, {k: v + 1 for k, v in want.items()}) == 0
         t = C._wrong_line(rng, LEARNER)
         if not t:
             continue
@@ -116,7 +112,7 @@ def test_a_test_that_passes_on_a_dead_widget_is_rejected():
 
 
 def _solution(nums):
-    beats = [{"say": "We write the next result on the board.", "draw": [{"write": f"step {i + 1}: {n:.2f}", "id": f"a{i}", "at": "top-left" if i % 3 == 0 else f"below:a{i - 1}"}]}
+    beats = [{"say": "We write the next result on the board.", "draw": [{"write": f"step {i + 1}: {n:.6g}", "id": f"a{i}", "at": "top-left" if i % 3 == 0 else f"below:a{i - 1}"}]}
              for i, n in enumerate(nums)]
     for i in range(3, len(beats), 3):
         beats[i]["board"] = "new"
@@ -129,7 +125,7 @@ def _solution(nums):
 def test_board_needs_every_result():
     rng = random.Random(2)
     for _ in range(12):
-        t = C._board(rng, LEARNER)
+        t = next(iter(problem_tasks({"board_worked": EXACT_FORMS["whiteboard"]["board_worked"]}, rng, limit=1)))
         nums = t["hidden"]["must_write"]
         r = evaluate_deterministic(t, json.dumps(_solution(nums)))
         assert r.gate == 1, r.why

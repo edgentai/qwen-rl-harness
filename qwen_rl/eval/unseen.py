@@ -13,6 +13,7 @@ from qwen_rl.rewards.scorer import compose_reward
 from qwen_rl.rewards.scoring import generate_group
 from qwen_rl.rewards.trust import needs_judge
 from qwen_rl.train.loop import load_tasks_jsonl
+from qwen_rl.train.pool import TaskPool
 
 
 def evaluate_model_on_split(
@@ -24,9 +25,8 @@ def evaluate_model_on_split(
     max_tasks: Optional[int] = None,
     report_path: Optional[str | Path] = None,
 ) -> dict[str, Any]:
-    tasks = load_tasks_jsonl(tasks_path, split=split)
-    if max_tasks is not None:
-        tasks = tasks[:max_tasks]
+    # The same spread sample for the base model and for every adapter.
+    tasks = TaskPool.open(tasks_path, split=split).spread(max_tasks) if max_tasks is not None else load_tasks_jsonl(tasks_path, split=split)
     backend.load(adapter_path=Path(adapter_path) if adapter_path else None)
 
     rewards: list[float] = []

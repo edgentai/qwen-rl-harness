@@ -38,14 +38,26 @@ for estimating how long training takes.
 ## 3. Sources and tasks (no model needed)
 
 ```bash
-.venv/bin/qwen-rl fetch-sources --manifest configs/sources_manifest.yaml --out sources/
-.venv/bin/qwen-rl build-tasks --sources-dir sources/ --out tasks/pilot_open_v1.jsonl \
-  --target-count 2000 --report results/tasks_v1_report.json
-.venv/bin/qwen-rl audit-scorers --tasks tasks/pilot_open_v1.jsonl --output results/scorer_audit.json
+caffeinate -i .venv/bin/qwen-rl fetch-sources --out sources/ 2>&1 | tee fetch.log
 ```
 
-In the report, read `train_rewarded_by_code`, `train_needs_calibrated_judge` and the balance rules. The audit must
-end with `"passed": true`.
+This takes some hours, because each site is asked for one page at a time. It can be stopped and started again: what is
+there is kept. "refused" means the open licence was not found on the text itself, and the text is left out; that is
+right, leave it. To take one group, add for example `--only github,medlineplus` (groups: `manifest`, `github`,
+`gutenberg`, `articles`, `young_minds`, `siyavula`, `medlineplus`). You can build tasks as soon as some are there, and
+build again later.
+
+```bash
+caffeinate -i .venv/bin/qwen-rl build-tasks --sources-dir sources/ --out tasks/open_wide_v1.jsonl \
+  --target-count 300000 --report results/tasks_wide_report.json            # about 10 minutes, 1.5 GB
+.venv/bin/qwen-rl audit-scorers --tasks tasks/open_wide_v1.jsonl --sample 400 --output results/scorer_audit.json
+.venv/bin/qwen-rl show-tasks --tasks tasks/open_wide_v1.jsonl --count 8    # read some; also --job, --subject, --seed
+.venv/bin/qwen-rl build-tasks --sources-dir sources/ --out tasks/pilot_open_v1.jsonl \
+  --target-count 2000 --report results/tasks_v1_report.json                # the small file for the pilots
+```
+
+In the report, read `total_tasks`, `train_rewarded_by_code`, `train_needs_calibrated_judge`, the balance rules, and
+`ran_out` under `parts`. The audit must end with `"passed": true`. Do not build again into a file that a run is using.
 
 ## 4. What the model can do before training
 
@@ -70,6 +82,19 @@ caffeinate -i .venv/bin/qwen-rl train --config configs/pilot_b_tg.yaml          
 The first line printed says how many tasks are used and why others were left out. Read
 `results/<name>/samples_round_*.md` as it goes: rising scores with worse answers mean a check is being gamed.
 
+### The long run
+
+When the pilots have shown which version is better, train on the whole file with `configs/wide_a.yaml` (reward only) or
+`configs/wide_b.yaml` (with guidance). Copy the `rl.piece_size` that passed the memory test into it first.
+
+```bash
+caffeinate -i .venv/bin/qwen-rl train --config configs/wide_b.yaml --max-rounds 3
+caffeinate -i .venv/bin/qwen-rl train --config configs/wide_b.yaml --resume
+```
+
+It needs no baseline sweep: `pass_rates` in its state file says how often each job is passed now, and decides what is
+practised next. Stop it whenever the Mac is needed and go on with `--resume`.
+
 ## 6. The judge, for explanations
 
 ```bash
@@ -87,6 +112,22 @@ model that is not a Qwen (it has to share the Mac, so about 24B at 4-bit):
 
 If it passes, set `rewards.judge_model_id` and `rewards.judge_calibration_path` in the config and train again.
 If it does not pass, try another judge. Do not lower the bar.
+
+The judge compares a new answer with one the untrained model gave, so only judged tasks that have such an answer can
+train. For the long run, write a few thousand of them first, spread over all jobs and subjects, and give the report in
+`data.baseline_answers_path`:
+
+```bash
+caffeinate -i .venv/bin/qwen-rl baseline --tasks tasks/open_wide_v1.jsonl --max-tasks 5000 --rollouts 1 \
+  --out-tasks tasks/open_wide_v1_scored.jsonl --report results/wide_baseline.json
+```
+
+### The simulated student
+
+Many explanation tasks (`teach_problem` and others with a `pre_quiz`) can train without the judge and without anyone
+marking pairs. A small open model that is not a Qwen answers fresh problems of the same kind before and after reading the
+explanation; the reward is what it learned. Set its id in `rewards.student_model_id`. It has to share the Mac with the
+trained model, so run `--max-rounds 3` first and watch the memory in `metrics.jsonl`.
 
 ## 7. Is it better?
 

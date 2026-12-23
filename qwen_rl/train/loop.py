@@ -20,6 +20,7 @@ from qwen_rl.provenance import validate_task_provenance
 from qwen_rl.rewards.code_checks import detect_batch_example_repetition
 from qwen_rl.rewards.scoring import generate_group, score_answers, usable_tasks
 from qwen_rl.rewards.trust import needs_judge
+from qwen_rl.train.pool import TaskPool, update_pass_rates
 from qwen_rl.train.gspo import RolloutRecord, answer_diversity
 from qwen_rl.train.watchdog import StudioWatchdog
 
@@ -68,7 +69,7 @@ class RLTrainingLoop:
         self,
         cfg: TrainConfig,
         backend: Any,
-        train_tasks: list[dict[str, Any]],
+        train_tasks: list[dict[str, Any]] | TaskPool,
         val_tasks: list[dict[str, Any]] | None = None,
         *,
         student_scorer: Optional[Any] = None,
@@ -211,7 +212,9 @@ class RLTrainingLoop:
 
     def run(self, *, resume: bool = False, max_rounds_override: Optional[int] = None) -> dict[str, Any]:
         kw = dict(judge=self.judge_scorer, student=self.student_scorer, baselines=self.baseline_answers)
-        self.train_tasks, left_out = usable_tasks(self.train_tasks, **kw)
+        pool = self.train_tasks if isinstance(self.train_tasks, TaskPool) else None
+        usable, left_out = usable_tasks(self.train_tasks if pool is None else pool.rows, **kw)
+        self.train_tasks = usable if pool is None else pool.only(usable)
         self.val_tasks, _ = usable_tasks(self.val_tasks, **kw)
         print(f"Training on {len(self.train_tasks)} tasks, validating on {len(self.val_tasks)}. Left out: {left_out or 'none'}", flush=True)
         if not self.train_tasks:
@@ -246,7 +249,8 @@ class RLTrainingLoop:
             t_round = time.monotonic()
             # Seeded by the round, so a resumed run does not repeat the tasks of round 1.
             pick = random.Random(f"{self.cfg.seed}:{round_num}:{state['rollbacks']}")
-            batch_tasks = pick.sample(self.train_tasks, n_tasks)
+            rates = state.setdefault("pass_rates", {})
+            batch_tasks = self.train_tasks.sample(n_tasks, pick, rates) if isinstance(self.train_tasks, TaskPool) else pick.sample(self.train_tasks, n_tasks)
 
             # Save pre-step backup adapter if round 1 hasn't saved one yet
             if round_num == 1 and state["last_good_round"] == 0:
@@ -254,6 +258,7 @@ class RLTrainingLoop:
 
             items = [(t, gen) for t in batch_tasks for gen in generate_group(self.backend, t, k_rollouts)]
             flat_rollouts = [self._record(t, g, rb) for (t, g), rb in zip(items, self._score(items, round_num))]
+            update_pass_rates(rates, [(r.job, r.gate) for r in flat_rollouts])
             groups = [flat_rollouts[i:i + k_rollouts] for i in range(0, len(flat_rollouts), k_rollouts)]
             by_fam_r: dict[str, list[float]] = collections.defaultdict(list)
             by_fam_p: dict[str, list[int]] = collections.defaultdict(list)
@@ -285,6 +290,7 @@ class RLTrainingLoop:
                 "answer_diversity": div,
                 "batch_example_repetition": detect_batch_example_repetition([r.text for r in flat_rollouts]),
                 "reward_by_family": {k: round(sum(v) / len(v), 4) for k, v in by_fam_r.items()},
+                "jobs": sorted(r["job"] for r in batch_tasks),
                 "pass_by_family": {k: round(sum(v) / len(v), 4) for k, v in by_fam_p.items()},
                 **train_stats,
                 "round_seconds": round(time.monotonic() - t_round, 2),

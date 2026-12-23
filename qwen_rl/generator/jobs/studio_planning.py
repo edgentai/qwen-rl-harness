@@ -97,7 +97,7 @@ def generate_studio_planning_tasks(
     shuffled = list(passages)
     rng.shuffle(shuffled)
     idx = 0
-    while len(tasks) < limit and shuffled:
+    while len(tasks) < limit and idx < 3 * len(shuffled):  # some passages have too few parts
         p = shuffled[idx % len(shuffled)]
         idx += 1
         learner = rng.choice(learners)

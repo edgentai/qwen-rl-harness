@@ -12,7 +12,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
-from qwen_rl.rewards import computed_checks
+from qwen_rl.rewards import computed_checks, passage_checks, problem_checks
 from qwen_rl.rewards.board_check import lint_board_script
 from qwen_rl.rewards.derivation_check import check_all_equalities_numerically, expressions_equivalent
 from qwen_rl.rewards.fidelity import (
@@ -250,7 +250,6 @@ def _check_rewrite(task: dict[str, Any], text: str) -> DeterministicResult:
 
 def _check_surgical_edit(task: dict[str, Any], text: str) -> DeterministicResult:
     h = task["hidden"]
-    orig = h["original"].strip()
     cand = (text or "").strip()
     if not cand:
         return DeterministicResult(0, 0.0, "empty output", ["empty_output"])
@@ -1353,15 +1352,38 @@ _COMPUTED = {
     "widget_write_test": computed_checks.check_widget_test,
     "board_worked": computed_checks.check_board_worked,
     "quote_or_absent": computed_checks.check_quote_or_absent,
+    "what_if": computed_checks.check_calculate,
+    "solve_backwards": computed_checks.check_calculate,
+    "mark_student_work": problem_checks.check_mark_student_work,
+    "board_mark_step": problem_checks.check_board_mark_step,
+    "board_repair": problem_checks.check_board_repair,
+    "board_point": problem_checks.check_board_point,
+    "board_graph": problem_checks.check_board_graph,
+    "board_continue": problem_checks.check_board_continue,
+    "widget_two_inputs": problem_checks.check_widget_runs,
+    "widget_stepper": problem_checks.check_widget_runs,
+    "widget_compare": problem_checks.check_widget_runs,
+    "speak_line": problem_checks.check_speak_line,
+}
+# These read the plain text of the answer.
+_COMPUTED_TEXT = {
+    "manim_dot": computed_checks.check_manim_dot,
+    "manim_bars": computed_checks.check_manim_bars,
+    "html_structure": computed_checks.check_html_structure,
+    **dict.fromkeys(("teach_problem", "explain_wrong_idea", "why_this_step", "hint_ladder", "voice_reply"), problem_checks.check_problem_prose),
 }
 
 
 def _check_computed(task: dict[str, Any], text: str) -> DeterministicResult:
     job, h = task["job"], task["hidden"]
-    if job == "manim_dot":
-        ok, score, why, tags = computed_checks.check_manim_dot(h, text)
-    elif job == "html_structure":
-        ok, score, why, tags = computed_checks.check_html_structure(h, text)
+    if job in passage_checks.JOBS:
+        ok, score, why, tags = passage_checks.check(task, text, extract_json(text))
+    elif job in _COMPUTED_TEXT:
+        ok, score, why, tags = _COMPUTED_TEXT[job](h, text)
+    elif job == "widget_live" and "runs" in h:
+        ok, score, why, tags = problem_checks.check_widget_runs(h, extract_json(text))
+    elif job == "widget_write_test" and "case" in h:
+        ok, score, why, tags = problem_checks.check_problem_widget_test(h, extract_json(text))
     else:
         ok, score, why, tags = _COMPUTED[job](h, extract_json(text))
     return DeterministicResult(1 if ok else 0, round(1.0 if ok else score, 3), why, tags)
@@ -1377,7 +1399,7 @@ def evaluate_deterministic(
     """Dispatch deterministic Gate (G) + Code Score (C) + failed-turn locator."""
     trace = trace or []
     fam = task["family"]
-    if task["job"] in _COMPUTED or task["job"] in ("manim_dot", "html_structure"):
+    if task["job"] in _COMPUTED or task["job"] in _COMPUTED_TEXT or task["job"] in passage_checks.JOBS:
         res = _check_computed(task, text)
     elif fam == "core_skills":
         res = _check_core_skills(task, text, trace)

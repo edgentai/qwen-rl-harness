@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import json
 import re
+import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from html.parser import HTMLParser
 from pathlib import Path
@@ -18,6 +19,17 @@ except ImportError:  # pragma: no cover - fallback when optional bs4 is absent
     BeautifulSoup = None  # type: ignore[assignment]
 
 from qwen_rl.generator.fetch import strip_gutenberg
+from qwen_rl.generator.formats import (
+    clean_article_xml,
+    clean_factbook,
+    clean_gallery_script,
+    clean_medlineplus,
+    clean_rst,
+    looks_like_rst,
+    tidy_gutenberg_tex,
+    tidy_text,
+    worth_teaching,
+)
 from qwen_rl.provenance import SourceProvenance, is_allowed_source_path, is_green_licence
 
 _TEX_COMMENT = re.compile(r"(?<!\\)%.*$", re.M)
@@ -45,7 +57,7 @@ _HAS_CODE = re.compile(r"(?m)^[ \t]*(?:```|~~~)\w*")
 _HAS_PYTHON = re.compile(r"(?m)^[ \t]*(?:```|~~~)(?:python|py|python3)\b", re.I)
 _HAS_FIGURE_REF = re.compile(r"\b(?:figure|fig\.|diagram|plot|graph|chart)\s*\d*", re.I)
 
-# 20 canonical subjects from RL_TASK_CATALOGUE.md Section 2.1
+# The 20 subjects of RL_TASK_CATALOGUE.md Section 2.1, and six more so that no large field of knowledge is missing
 CANONICAL_SUBJECTS: tuple[str, ...] = (
     "arithmetic_school_maths",
     "calculus_analysis",
@@ -67,6 +79,12 @@ CANONICAL_SUBJECTS: tuple[str, ...] = (
     "psychology_social_science",
     "art_music_design",
     "practical_skills",
+    "astronomy_space",
+    "engineering_physical",
+    "business_accounting",
+    "philosophy_reasoning",
+    "geography_places",
+    "agriculture_food",
 )
 
 # 14 canonical content kinds from RL_TASK_CATALOGUE.md Section 2.3
@@ -88,6 +106,12 @@ CONTENT_KINDS: tuple[str, ...] = (
 )
 
 _SUBJECT_ALIASES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"astronom|cosmolog|space science|planet", re.I), "astronomy_space"),
+    (re.compile(r"mechanical eng|civil eng|electrical eng|physical eng|materials science", re.I), "engineering_physical"),
+    (re.compile(r"accounting|bookkeep|business|management|marketing", re.I), "business_accounting"),
+    (re.compile(r"philosoph|critical thinking|reasoning skills", re.I), "philosophy_reasoning"),
+    (re.compile(r"geograph|\bplaces\b", re.I), "geography_places"),
+    (re.compile(r"agricultur|farming|food science|nutrition", re.I), "agriculture_food"),
     (re.compile(r"school math|arithmetic|algebra\b(?!.*linear)", re.I), "arithmetic_school_maths"),
     (re.compile(r"calc|analysis|differential|integral", re.I), "calculus_analysis"),
     (re.compile(r"linear algebra|matrix|matrices|vector space", re.I), "linear_algebra"),
@@ -112,7 +136,7 @@ _SUBJECT_ALIASES: list[tuple[re.Pattern, str]] = [
 
 
 def normalize_subject(raw_subject: str) -> str:
-    """Map free-form subject strings onto the 20 canonical Catalogue §2.1 subjects."""
+    """Map free-form subject strings onto the 26 canonical Catalogue §2.1 subjects."""
     s = (raw_subject or "").strip()
     if s in CANONICAL_SUBJECTS:
         return s
@@ -194,6 +218,7 @@ def clean_latex(raw: str) -> str:
     # Remove non-content commands
     text = re.sub(r"\\(?:label|index|pageref|vspace|hspace|noindent|centering|maketitle|tableofcontents)\*?(?:\[[^\]]*\])?(?:\{[^{}]*\})?", "", text)
     text = re.sub(r"\\(?:cite|citep|citet|ref|eqref)\{([^{}]+)\}", r"[\1]", text)
+    text = re.sub(r"\\footnote\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}", "", text)
     # Map section headings to Markdown headings
     level_map = {"chapter": "#", "section": "##", "subsection": "###", "subsubsection": "####"}
     text = _TEX_SECTION.sub(lambda m: f"\n\n{level_map[m.group(1)]} {m.group(2).strip()}\n\n", text)
@@ -250,8 +275,17 @@ def clean_notebook(raw: str) -> str:
 
 def clean_markdown(raw: str) -> str:
     """Clean Markdown / MDX: drop frontmatter, JS imports, images, and HTML nav cruft."""
+    front = _MDX_FRONTMATTER.match(raw or "")
+    title = re.search(r"(?m)^title:\s*[\"']?(.+?)[\"']?\s*$", front.group(0)) if front else None
     text = _MDX_FRONTMATTER.sub("", raw or "")
-    text = _MDX_IMPORT.sub("", text)
+    if title and not re.match(r"\s*#\s", text):
+        text = f"# {title.group(1)}\n\n{text}"
+    # import and export lines are JavaScript only outside code
+    text = "".join(part if i % 2 else _MDX_IMPORT.sub("", part) for i, part in enumerate(re.split(r"((?m:^[ \t]*(?:```|~~~)).*?(?m:^[ \t]*(?:```|~~~)[ \t]*$))", text, flags=re.S)))
+    text = re.sub(r"(?m)^\s*:{3,}.*$|^\s*\{:[^}]*\}\s*$|^\(\w[\w-]*\)=\s*$|^>\s*\{:[^}]*\}\s*$", "", text)  # marks of the site builders
+    text = re.sub(r"\{\{[<%].*?[%>]\}\}|\{%.*?%\}|<!--.*?-->", "", text, flags=re.S)
+    text = re.sub(r"(?m)^([ \t]*(?:```|~~~))\s*\{(\w[\w-]*)[^}\n]*\}.*$", r"\1\2", text)  # ```{r, echo=FALSE}
+    text = re.sub(r"(?m)^(#{1,6} .*?)\s*\{#?[^}\n]*\}\s*$", r"\1", text)
     text = re.sub(r"!\[[^\]]*\]\([^)]+\)", "", text)
     text = re.sub(r"<img\b[^>]*>", "", text, flags=re.I)
     text = re.sub(r"<(?:Youtube|Tip|FrameworkSwitchCourse|CourseFloatingBanner)[^>]*/?>", "", text)
@@ -329,8 +363,11 @@ def clean_html(raw: str) -> str:
     soup = BeautifulSoup(raw or "", "html.parser")
     for tag in soup.select(",".join(_HTML_NAV_TAGS)):
         tag.decompose()
-    for img in soup.find_all("img"):
-        img.decompose()
+    for tag in soup.select("img, section.exercises, .practice, .reference-list, .references"):
+        tag.decompose()
+    for node in soup.find_all(string=re.compile(r"^\s*\\\[.*\\\]\s*$", re.S)):  # a formula that stands alone, outside any paragraph
+        if not node.find_parent(["p", "li", "td", "th", "pre", "h1", "h2", "h3", "h4"]):
+            node.wrap(soup.new_tag("p"))
     root = soup.find("main") or soup.find("article") or soup.body or soup
     out: list[str] = []
     for el in root.find_all(["h1", "h2", "h3", "h4", "p", "pre", "ul", "ol", "table", "blockquote"]):
@@ -362,7 +399,12 @@ def clean_html(raw: str) -> str:
             txt = " ".join(el.get_text(" ", strip=True).split())
             if txt:
                 out.append(txt)
-    return "\n\n".join(out).strip()
+    text = "\n\n".join(out)
+    text = re.sub(r"(?m)^(?:- )?Download PDF\s*$", "", text)
+    text = re.sub(r"\n\n(?:\[?1\]?[.\s]*↑|References\n|#+ References).*\Z", "", text, flags=re.S)
+    text = re.sub(r"\\\[(.*?)\\\]", lambda m: "\n$$\n" + m.group(1).strip() + "\n$$\n", text, flags=re.S)
+    text = re.sub(r"\\\((.*?)\\\)", lambda m: "$" + m.group(1).strip() + "$", text, flags=re.S)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
 
 
 def clean_plain_text(raw: str) -> str:
@@ -375,13 +417,25 @@ def clean_plain_text(raw: str) -> str:
 
 
 def clean_file(path: Path) -> str:
+    return tidy_text(_read_format(path))
+
+
+def _read_format(path: Path) -> str:
     ext = path.suffix.lower()
     raw = path.read_text(encoding="utf-8", errors="ignore")
     if ext == ".tex":
-        return clean_latex(raw)
+        return clean_latex(tidy_gutenberg_tex(raw) if "gutenberg" in path.parts else raw)
+    if ext == ".xml":
+        return clean_medlineplus(raw) if "<health-condition-summary" in raw else clean_article_xml(raw)
+    if ext == ".json":
+        return clean_factbook(raw)
+    if ext == ".rst" or (ext == ".txt" and looks_like_rst(raw)):
+        return clean_rst(raw)
+    if ext == ".py" and re.search(r"(?m)^(#{20,}|# %%)", raw):
+        return clean_gallery_script(raw)
     if ext == ".ipynb":
         return clean_notebook(raw)
-    if ext in (".md", ".mdx", ".rst"):
+    if ext in (".md", ".mdx", ".rmd", ".qmd"):
         return clean_markdown(raw)
     if ext in (".html", ".htm"):
         return clean_html(raw)
@@ -499,7 +553,7 @@ def load_passages_from_sources(
     *,
     min_words: int = 80,
     max_words: int = 1800,
-    max_passages_per_book: int = 250,
+    max_passages_per_book: int = 300,
 ) -> list[Passage]:
     """Walk GREEN source folders, enforce licence & path blocks, and yield clean tagged Passages."""
     root = Path(sources_dir)
@@ -527,16 +581,23 @@ def load_passages_from_sources(
                     files.append(f)
 
         book_count = 0
+        # Chapters of one book may sit in several folders, so the folder is part of the passage's name.
+        name = meta["book_id"] if book_dir.name == meta["book_id"] or book_dir.parent == root else f"{meta['book_id']}/{book_dir.name}"
         for f in files:
             if book_count >= max_passages_per_book:
                 break
-            cleaned = clean_file(f)
+            try:
+                cleaned = clean_file(f)
+            except (ValueError, KeyError, ET.ParseError):  # one broken file must not stop the build
+                continue
             if not cleaned:
                 continue
             rel = str(f.relative_to(book_dir))
             for idx, (heading, body) in enumerate(cut_passages(cleaned, min_words=min_words, max_words=max_words)):
                 if book_count >= max_passages_per_book:
                     break
+                if not worth_teaching(heading, body):
+                    continue
                 prov = SourceProvenance(
                     book_id=meta["book_id"],
                     title=meta["title"],
@@ -548,8 +609,9 @@ def load_passages_from_sources(
                     level=meta.get("level", "undergraduate"),
                     passage_ref=f"{rel} :: {heading}",
                     changed=True,
+                    year=str(meta.get("year") or ""),
                 )
-                pid = f"{meta['book_id']}::{book_count:04d}"
+                pid = f"{name}::{book_count:04d}"
                 ptags = tag_passage(body)
                 passages.append(Passage(
                     passage_id=pid,
