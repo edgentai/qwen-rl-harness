@@ -71,7 +71,7 @@ What the builder guarantees, and writes in its report:
 - No subject above 10%, no book above 3%, no rule above 200 tasks in one kind of job.
 - A part that runs out of new tasks says so. Nothing is padded with repeats.
 
-### Whiteboard pictures
+### The whiteboard file
 
 `tasks/whiteboard_v1.jsonl` is a second file, made by `build-whiteboard-tasks`, for the whiteboard alone. It has block
 diagrams, tables, schedules, networks and bar charts from 85 rules (`qwen_rl/generator/pictures`): a RAG system, an
@@ -85,7 +85,22 @@ training memory, and as many from outside computing. Code knows what each pictur
 | `board_fix_layout` | repair a script the board refuses | layout is clean, content unchanged |
 | `board_ask_part` | answer a question about one part without wiping the drawing | the right part is marked, the calculation is there |
 
-The check says nothing about how deep or how clear the spoken explanation is. That still needs a judge.
+**Depth.** These checks say nothing about how good the explanation is. A second group of tasks in the same file asks for
+the reasons, on 86 topics (`qwen_rl/generator/pictures/depth.py`) from LLM training, retrieval, agents, inference, deep
+learning, algebra, calculus, system design, statistics, GPU work and algorithms:
+
+| Job | The model has to | Reward |
+|---|---|---|
+| `board_deep` | give a full lesson, so that the learner can do it alone | judge, or the simulated student with new numbers |
+| `board_why` | answer one "why" with the real reason | judge |
+| `board_breaks` | show what happens when one condition changes | judge |
+| `board_myth` | show with a case where a wrong belief fails | judge |
+| `board_deepen` | add the missing reasons to a correct but shallow board | judge |
+| `board_derive` | show where a bare result comes from | code |
+
+Code first throws out answers with a false calculation, a missing one or a broken layout. The judge then gets the topic's
+own points as a checklist in the task's `rubric` (also in `hidden.points`); they are not in the prompt. A judge that only
+sees "which is better?" tends to reward length, so any judge used here has to read `rubric`.
 
 ## How a run uses so many tasks
 

@@ -12,7 +12,7 @@ import re
 from dataclasses import dataclass, field
 from typing import Any, Optional
 
-from qwen_rl.rewards import computed_checks, passage_checks, picture_checks, problem_checks
+from qwen_rl.rewards import computed_checks, depth_checks, passage_checks, picture_checks, problem_checks
 from qwen_rl.rewards.board_check import lint_board_script
 from qwen_rl.rewards.derivation_check import check_all_equalities_numerically, expressions_equivalent
 from qwen_rl.rewards.fidelity import (
@@ -1378,6 +1378,8 @@ def _check_computed(task: dict[str, Any], text: str) -> DeterministicResult:
     job, h = task["job"], task["hidden"]
     if job in passage_checks.JOBS:
         ok, score, why, tags = passage_checks.check(task, text, extract_json(text))
+    elif job in depth_checks.JOBS:
+        ok, score, why, tags = depth_checks.check(task, extract_json(text))
     elif job in picture_checks.JOBS:
         ok, score, why, tags = picture_checks.check(task, extract_json(text))
     elif job in _COMPUTED_TEXT:
@@ -1401,7 +1403,7 @@ def evaluate_deterministic(
     """Dispatch deterministic Gate (G) + Code Score (C) + failed-turn locator."""
     trace = trace or []
     fam = task["family"]
-    if task["job"] in _COMPUTED or task["job"] in _COMPUTED_TEXT or task["job"] in passage_checks.JOBS or task["job"] in picture_checks.JOBS:
+    if task["job"] in _COMPUTED or task["job"] in _COMPUTED_TEXT or task["job"] in passage_checks.JOBS or task["job"] in picture_checks.JOBS or task["job"] in depth_checks.JOBS:
         res = _check_computed(task, text)
     elif fam == "core_skills":
         res = _check_core_skills(task, text, trace)

@@ -105,7 +105,8 @@ practised next. Stop it whenever the Mac is needed and go on with `--resume`.
 
 ### The whiteboard alone
 
-`tasks/whiteboard_v1.jsonl` needs Node and nothing else, and every reward in it comes from code. Copy the `rl.piece_size`
+`tasks/whiteboard_v1.jsonl` needs Node. Three quarters of it is rewarded by code. The depth tasks (`board_deep`,
+`board_why`, `board_breaks`, `board_myth`, `board_deepen`) are left out until a judge is set, see below. Copy the `rl.piece_size`
 that passed the memory test into the config first.
 
 ```bash
@@ -115,6 +116,18 @@ caffeinate -i .venv/bin/qwen-rl baseline --tasks tasks/whiteboard_v1.jsonl --max
 caffeinate -i .venv/bin/qwen-rl train --config configs/whiteboard_b.yaml --max-rounds 3     # whiteboard_a: reward only
 caffeinate -i .venv/bin/qwen-rl train --config configs/whiteboard_b.yaml --resume
 ```
+
+**With the judge, for depth.** Set `rewards.judge_model_id` and `rewards.judge_calibration_path` as in section 6. The
+judge compares with an answer of the untrained model, so write those first. `--max-tasks` spreads evenly over the jobs, so
+of 2,000 tasks about 700 are depth tasks:
+
+```bash
+caffeinate -i .venv/bin/qwen-rl baseline --tasks tasks/whiteboard_v1.jsonl --max-tasks 2000 --rollouts 1 \
+  --out-tasks tasks/whiteboard_v1_scored.jsonl --report results/whiteboard_baseline.json
+```
+
+The configs already look for them in `results/whiteboard_baseline_rollouts.jsonl`. A judge of your own has to use
+`task["rubric"]`. Without a judge, `rewards.student_model_id` alone is enough for most of `board_deep`.
 
 To practise it together with everything else, join the files and give the joined one in `data.tasks_path`:
 `cat tasks/open_wide_v1.jsonl tasks/whiteboard_v1.jsonl > tasks/all_v1.jsonl`. Whiteboard work keeps its share of 12.5%.

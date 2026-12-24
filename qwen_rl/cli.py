@@ -57,7 +57,7 @@ def main(argv: list[str] | None = None) -> int:
     p_show.add_argument("--count", type=int, default=5)
     p_show.add_argument("--seed", type=int, default=0)
 
-    p_pict = sub.add_parser("build-whiteboard-tasks", help="Whiteboard tasks whose picture is known to code. Needs Node, no sources")
+    p_pict = sub.add_parser("build-whiteboard-tasks", help="Whiteboard tasks: pictures known to code, and deep explanations for a judge. Needs Node, no sources")
     p_pict.add_argument("--out", default="tasks/whiteboard_v1.jsonl")
     p_pict.add_argument("--scale", type=float, default=1.0, help="1 is the full size; 0.05 is enough for a first look")
     p_pict.add_argument("--seed", type=int, default=42)

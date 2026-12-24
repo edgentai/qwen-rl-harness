@@ -1,4 +1,4 @@
-# Only the whiteboard pictures (tasks/whiteboard_v1.jsonl). Code gives every reward: no judge is needed. Same method as wide_a.yaml.
+# Only the whiteboard (tasks/whiteboard_v1.jsonl). Without a judge it trains on the tasks code can check and says how many it left out.
 name: whiteboard_a
 variant: A
 seed: 42
@@ -71,7 +71,7 @@ rewards:
 
 data:
   tasks_path: tasks/whiteboard_v1.jsonl              # written by `qwen-rl build-whiteboard-tasks`
-  baseline_answers_path: results/wide_baseline_rollouts.jsonl
+  baseline_answers_path: results/whiteboard_baseline_rollouts.jsonl
   allowed_families:
     - explanation
     - narration

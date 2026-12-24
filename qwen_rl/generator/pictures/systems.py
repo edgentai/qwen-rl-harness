@@ -24,12 +24,12 @@ def rag_answer(rng):
     path = ["question", "embedder", "vector index", *(["reranker"] if rerank else []), "prompt", "language model", "answer"]
     total = keep * size + q + rules
     facts = (f"A company answers questions about its handbook. The question goes to an embedder, and its vector goes to a vector index, which returns the "
-             + (f"{top} closest passages. A reranker reads those and passes on the best {keep}. " if rerank else f"{keep} closest passages. ")
+             + (f"{top} closest passages. A reranker reads those together with the question and passes on the best {keep}. " if rerank else f"{keep} closest passages. ")
              + f"The passages go into the prompt. The question itself also goes straight into the prompt. The language model reads the prompt and writes the answer. "
              f"A passage has {size} tokens, the question {q}, and the fixed instructions in the prompt {rules}.")
     ask = "every part and every arrow, and in the box of the prompt its total number of tokens. Work that total out on the board."
     tree = {"col": [{"row": path[:3]}, {"row": path[3:]}]}
-    return system(rng, "How the answer is found", facts, ask, tree, [*_chain(path), ("question", "prompt")], notes={"prompt": (total, f"{total} tokens")},
+    return system(rng, "How the answer is found", facts, ask, tree, [*_chain(path), ("question", "prompt"), *([("question", "reranker")] if rerank else [])], notes={"prompt": (total, f"{total} tokens")},
                   lines=[f"{keep} \\times {size} + {q} + {rules} = {total}"], works=[(total, [keep, size, q, rules])])
 
 

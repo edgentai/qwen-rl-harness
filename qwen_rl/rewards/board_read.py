@@ -258,7 +258,7 @@ def _plain(tex: str) -> str:
     t = re.sub(r"\\approx(?![a-z])", "≈", t)
     t = re.sub(r"\\div(?![a-z])", "/", t)
     units = re.findall(r"\\(?:text|mathrm)\s*\{([^{}]*)\}", t)
-    if len(units) == 1:  # one unit says what the result is; with two of them the sides may be in different units
+    if len({u.strip() for u in units}) == 1:  # one unit says what the result is; with different ones the sides may differ by a factor
         t = re.sub(r"\\(?:text|mathrm)\s*\{[^{}]*\}", " ", t)
     return re.sub(r"(?<=\d),(?=\d{3}(?!\d))", "", t)
 
@@ -303,7 +303,8 @@ def worked_out(texts: list[str], want: float, terms: list[float], rel: float = 6
     def near(x: float, y: float) -> bool:
         return abs(x - y) <= max(rel * abs(y), 1e-9 if y == int(y) else 5e-3)
 
-    calcs = [p for p in map(_plain, texts) if re.search(r"[=≈]", p) and re.search(r"[\d)]\s*[-+*/^]|sqrt", p)]
+    texts = [re.sub(r"\\(?:text|mathrm)\s*\{[^{}]*\}", " ", t) for t in texts]  # 27 ms + 18 ms = 45 ms
+    calcs = [p for p in map(_plain, texts) if re.search(r"[=≈]", p) and re.search(r"[\d)]\s*[-+*/^]|sqrt|\\(?:ln|log|exp)(?![a-z])", p)]
     nums = [[float(n) for n in re.findall(r"\d+(?:\.\d+)?", p)] for p in calcs]
     if not any(len(ns) >= 2 and any(near(n, abs(want)) for n in ns) for ns in nums):
         return False

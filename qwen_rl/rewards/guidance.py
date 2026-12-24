@@ -66,6 +66,7 @@ FEEDBACK_TEMPLATES: dict[str, str] = {
     "wrong_bars": "Work out each amount first, start the axis at zero, and give every bar the name used in the text.",
     "work_not_shown": "Write the calculation that was asked for as a line with all its numbers and its result, not only the result.",
     "edit_not_placed": "Copy the old text character for character from the board, long enough to appear only once and no longer than the mistake needs.",
+    "no_drawing": "Choose one drawing that shows the idea itself, a table, a diagram, a schedule or a curve, and explain along it.",
     "wiped_the_drawing": "Leave the drawing on the board. Mark the part the question is about, and write beside it.",
     "wrong_graph": "Calculate the value for each point before you draw it, cover the whole range, and label the axes.",
     "wrong_spoken_number": "Say each number and each operation once, in the order they are written.",

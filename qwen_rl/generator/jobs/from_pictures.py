@@ -17,9 +17,11 @@ from typing import Any, Callable, Iterator
 from qwen_rl.generator.jobs.computed import _task
 from qwen_rl.generator.learners import LearnerProfile, learner_for
 from qwen_rl.generator.pictures import JOB_OF, PICTURES, Scene, scene_from
+from qwen_rl.generator.pictures.depth import DEEP
 from qwen_rl.generator.splits import split_groups
 from qwen_rl.rewards.board_check import lint_board_script
 from qwen_rl.rewards.picture_checks import _right, right_answer, right_board
+from qwen_rl.rewards.trust import needs_judge
 
 SCRIPT_HELP = """## How you draw
 Answer with one JSON object only: {"title": "...", "beats": [{"say": "...", "draw": [...]}]}
@@ -280,8 +282,10 @@ def picture_tasks(*, seed: int = 42, scale: float = 1.0, heldout_subject: str = 
                 yield _normalize_build_sheet(t, split="heldout_learner" if shown and learner.id == heldout_learner else split)
 
 
-def _one_rule(job: tuple[str, dict[str, Any]]) -> list[dict[str, Any]]:
-    return list(picture_tasks(rules=[job[0]], **job[1]))
+def _one_rule(job: tuple[str, str, dict[str, Any]]) -> list[dict[str, Any]]:
+    from qwen_rl.generator.jobs.from_depth import depth_tasks
+
+    return list((depth_tasks if job[0] == "deep" else picture_tasks)(rules=[job[1]], **job[2]))
 
 
 def build_picture_file(out_path: str | Path, *, seed: int = 42, scale: float = 1.0, heldout_subject: str = "biology", heldout_learner: str = "class_8", workers: int = 3, progress: Callable[[str], None] | None = None) -> dict[str, Any]:
@@ -293,24 +297,25 @@ def build_picture_file(out_path: str | Path, *, seed: int = 42, scale: float = 1
     ids: set[str] = set()
     how = {"seed": seed, "scale": scale, "heldout_subject": heldout_subject, "heldout_learner": heldout_learner}
     with part.open("w", encoding="utf-8") as f, multiprocessing.get_context("spawn").Pool(workers) as pool:
-        for t in (t for ts in pool.imap(_one_rule, [(r, how) for r in sorted(PICTURES)]) for t in ts):
+        for t in (t for ts in pool.imap(_one_rule, [*(("pict", r, how) for r in sorted(PICTURES)), *(("deep", r, how) for r in sorted(DEEP))]) for t in ts):
             if t["id"] in ids:
                 raise AssertionError(f"two tasks have the id {t['id']}")
             ids.add(t["id"])
             f.write(json.dumps(t, ensure_ascii=False) + "\n")
             n["by_split"][t["split"]] += 1
+            n["rewarded_by"]["a judge, after code found no fault" if needs_judge(t) else "code alone"] += 1
             n["rule_split"][f"{t['group']} {'train' if t['split'] == 'train' else 'unseen'}"] += 1
             if t["split"] == "train":
                 n["train_by_job"][t["job"]] += 1
                 n["train_by_subject"][t["subject"]] += 1
-                n["train_by_rule"][t["group"][5:]] += 1
+                n["train_by_rule"][t["group"]] += 1
             if progress and len(ids) % 2000 == 0:
                 progress(f"{len(ids)} tasks")
     rules = [k.split(" ")[0] for k in n.pop("rule_split")]
     if len(rules) != len(set(rules)):
         raise AssertionError("a rule is in training and in a test split")
     part.replace(out)
-    return {"total_tasks": len(ids), "rules": len(rules), "rewarded_by_code": len(ids), **{k: dict(v.most_common()) for k, v in n.items()}}
+    return {"total_tasks": len(ids), "rules": len(rules), **{k: dict(v.most_common()) for k, v in n.items()}}
 
 
 __all__ = ["FORMS", "build_picture_file", "picture_tasks", "scene_from"]
