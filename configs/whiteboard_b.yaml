@@ -1,0 +1,102 @@
+# Only the whiteboard pictures (tasks/whiteboard_v1.jsonl). Code gives every reward: no judge is needed. Same method as wide_b.yaml.
+name: whiteboard_b
+variant: B
+seed: 42
+
+model:
+  id: mlx-community/Qwen4-35B-A3B-4bit
+  reasoning_effort: high        # off | low | high | xhigh
+  thinking_budget_tokens: 6000
+  max_new_tokens: 8000
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+
+lora:
+  rank: 16
+  alpha: 32.0
+  dropout: 0.0
+  freeze_ngram_table: true
+  freeze_router: true
+  upper_layers_only: null
+  target_keys:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+    - linear_attn.in_proj_qkv
+    - linear_attn.in_proj_z
+    - linear_attn.out_proj
+    - mlp.shared_expert.gate_proj
+    - mlp.shared_expert.up_proj
+    - mlp.shared_expert.down_proj
+
+rl:
+  rollouts_per_task: 4
+  tasks_per_round: 12           # 48 attempts/round (matches Version A exactly)
+  updates_per_round: 1
+  clip_eps: 0.2
+  guidance_lambda: 0.05         # Sweep 0.02 and 0.10 if stable
+  guidance_top_k: 20            # Top-20 + tail reverse KL (or full vocab if fits)
+  guidance_include_thinking: true
+  use_process_rewards: false
+  piece_size: 1024              # use the largest size that passed `qwen-rl memory-test`
+  grad_checkpointing: true
+  learning_rate: 1.0e-5
+  warmup_rounds: 10
+  grad_clip_norm: 1.0
+  max_rounds: 6000              # weeks of training; stop and `--resume` whenever you like
+
+rewards:
+  efficiency_cap: 0.1
+  process_cap: 0.05
+  student_model_id: null
+  judge_model_id: null          # open, non-Qwen. Without it, tasks that code cannot reward are left out
+  judge_calibration_path: null  # results/judge_calibration.json from `qwen-rl calibrate-judge`
+  family_weights:
+    core_skills:      { code: 1.0, student: 0.0,  judge: 0.0  }
+    surgical_edit:    { code: 0.9, student: 0.0,  judge: 0.1  }
+    chapter_check:    { code: 0.9, student: 0.0,  judge: 0.1  }
+    toc:              { code: 0.6, student: 0.0,  judge: 0.4  }
+    analysis_plan:    { code: 0.6, student: 0.0,  judge: 0.4  }
+    derivation:       { code: 0.6, student: 0.25, judge: 0.15 }
+    explanation:      { code: 0.3, student: 0.4,  judge: 0.3  }
+    rewrite:          { code: 0.3, student: 0.4,  judge: 0.3  }
+    teaching_chat:    { code: 0.3, student: 0.4,  judge: 0.3  }
+    narration:        { code: 0.5, student: 0.2,  judge: 0.3  }
+    widget:           { code: 0.6, student: 0.0,  judge: 0.4  }
+    film_plan:        { code: 0.6, student: 0.0,  judge: 0.4  }
+    film_code:        { code: 0.6, student: 0.0,  judge: 0.4  }
+
+data:
+  tasks_path: tasks/whiteboard_v1.jsonl              # written by `qwen-rl build-whiteboard-tasks`
+  baseline_answers_path: results/whiteboard_baseline_rollouts.jsonl
+  allowed_families:
+    - explanation
+    - narration
+    - widget
+    - film_plan
+    - film_code
+    - teaching_chat
+    - core_skills
+    - rewrite
+    - surgical_edit
+    - analysis_plan
+    - derivation
+    - toc
+    - chapter_check
+  pass_rate_band: null          # the whole file: jobs are chosen by their running pass rate (train/pool.py)
+
+ops:
+  checkpoint_dir: checkpoints/whiteboard_b
+  results_dir: results/whiteboard_b
+  save_every_round: true
+  eval_every_rounds: 25
+  sample_inspect_count: 5
+  max_metal_gb: 68.0
+  max_swap_growth_mb: 1024.0
+  max_kl_from_base: 0.50
+  min_answer_diversity: 0.15
+  tts_health_url: null          # optional health URL of a service that shares this Mac
+  tts_launchd_label: null
+  training_window: null

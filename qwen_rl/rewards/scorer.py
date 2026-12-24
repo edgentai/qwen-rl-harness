@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from typing import Any, Optional
 
 from qwen_rl.config import RewardsConfig
-from qwen_rl.rewards import passage_checks, problem_checks
+from qwen_rl.rewards import passage_checks, picture_checks, problem_checks
 from qwen_rl.rewards.code_checks import (
     DeterministicResult,
     compute_efficiency_bonus,
@@ -127,7 +127,7 @@ def _synthetic_golden_and_3_bad(task: dict[str, Any]) -> tuple[Optional[str], li
     b_bad_json = "{not valid json at all!!!"
     default_3 = [b_empty, b_lazy, b_bad_json]
 
-    module = problem_checks if str(task.get("group", "")).startswith("prob:") else passage_checks if job in passage_checks.JOBS else None
+    module = problem_checks if str(task.get("group", "")).startswith("prob:") else passage_checks if job in passage_checks.JOBS else picture_checks if job in picture_checks.JOBS else None
     if module:  # code can build the right answer
         return module.golden(task), [*(module.cheats(task) or [b_lazy]), b_lazy, b_bad_json]
 

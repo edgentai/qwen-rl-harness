@@ -61,6 +61,8 @@ gap, a typical wrong idea, a language level and a time budget, chosen to fit the
 | whiteboard | 12.5% |
 | calculation, checking, editing, planning | 10% |
 
+(These are the shares of `open_wide_v1.jsonl`.)
+
 What the builder guarantees, and writes in its report:
 
 - No prompt twice, and no case twice with only another learner.
@@ -68,6 +70,22 @@ What the builder guarantees, and writes in its report:
   stage (class 8) are never trained on.
 - No subject above 10%, no book above 3%, no rule above 200 tasks in one kind of job.
 - A part that runs out of new tasks says so. Nothing is padded with repeats.
+
+### Whiteboard pictures
+
+`tasks/whiteboard_v1.jsonl` is a second file, made by `build-whiteboard-tasks`, for the whiteboard alone. It has block
+diagrams, tables, schedules, networks and bar charts from 85 rules (`qwen_rl/generator/pictures`): a RAG system, an
+agent's loop, a decoder block, a U-Net, prefill and decoding, a web service, edit distance, Bellman-Ford, pipelines,
+training memory, and as many from outside computing. Code knows what each picture must show, so no judge is needed.
+
+| Job | The model has to | Checked by code |
+|---|---|---|
+| `board_system`, `board_table`, `board_schedule`, `board_network`, `board_amounts` | draw and explain it, growing over several beats | every part, frame, arrow, cell, bar and route; each calculation; the layout |
+| `board_fix_fact` | find the one mistake in a finished board, or say there is none | the corrected board as a whole |
+| `board_fix_layout` | repair a script the board refuses | layout is clean, content unchanged |
+| `board_ask_part` | answer a question about one part without wiping the drawing | the right part is marked, the calculation is there |
+
+The check says nothing about how deep or how clear the spoken explanation is. That still needs a judge.
 
 ## How a run uses so many tasks
 

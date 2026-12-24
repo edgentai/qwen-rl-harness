@@ -57,6 +57,11 @@ def main(argv: list[str] | None = None) -> int:
     p_show.add_argument("--count", type=int, default=5)
     p_show.add_argument("--seed", type=int, default=0)
 
+    p_pict = sub.add_parser("build-whiteboard-tasks", help="Whiteboard tasks whose picture is known to code. Needs Node, no sources")
+    p_pict.add_argument("--out", default="tasks/whiteboard_v1.jsonl")
+    p_pict.add_argument("--scale", type=float, default=1.0, help="1 is the full size; 0.05 is enough for a first look")
+    p_pict.add_argument("--seed", type=int, default=42)
+
     p_build = sub.add_parser("build-tasks", help="Clean GREEN sources and generate verified RL tasks JSONL")
     p_build.add_argument("--sources-dir", required=True, nargs="+")
     p_build.add_argument("--out", default="tasks/pilot_open_v1.jsonl")
@@ -164,6 +169,14 @@ def main(argv: list[str] | None = None) -> int:
         rows = [r for r in pool.rows if (not args.job or r["job"] == args.job) and (not args.subject or r["subject"] == args.subject)]
         for t in pool.only(rows).spread(args.count, seed=args.seed):
             print(f"{'=' * 90}\n{t['id']} | {t['area']} | {t['job']} | {t['subject']} | {t['split']} | {t['source']['title']} ({t['source']['licence']})\n\n{t['prompt']}\n\nHidden: {json.dumps(t['hidden'], ensure_ascii=False)[:600]}")
+        return 0
+
+    if args.cmd == "build-whiteboard-tasks":
+        from qwen_rl.generator.jobs.from_pictures import build_picture_file
+
+        rep = build_picture_file(args.out, seed=args.seed, scale=args.scale, progress=lambda m: print(m, flush=True))
+        Path(f"{args.out}.report.json").write_text(json.dumps(rep, indent=2), encoding="utf-8")
+        print(json.dumps(rep, indent=2))
         return 0
 
     if args.cmd == "build-tasks":

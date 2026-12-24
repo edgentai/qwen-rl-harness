@@ -12,6 +12,7 @@ build/
 /sources-*/
 tasks/*.jsonl
 !tasks/sample_*.jsonl
+tasks/*.report.json
 checkpoints/
 runs/
 .data/

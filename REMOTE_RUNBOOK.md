@@ -103,6 +103,24 @@ caffeinate -i .venv/bin/qwen-rl train --config configs/wide_b.yaml --resume
 It needs no baseline sweep: `pass_rates` in its state file says how often each job is passed now, and decides what is
 practised next. Stop it whenever the Mac is needed and go on with `--resume`.
 
+### The whiteboard alone
+
+`tasks/whiteboard_v1.jsonl` needs Node and nothing else, and every reward in it comes from code. Copy the `rl.piece_size`
+that passed the memory test into the config first.
+
+```bash
+.venv/bin/qwen-rl audit-scorers --tasks tasks/whiteboard_v1.jsonl --sample 400 --output results/whiteboard_audit.json
+caffeinate -i .venv/bin/qwen-rl baseline --tasks tasks/whiteboard_v1.jsonl --max-tasks 60 --rollouts 1 \
+  --out-tasks tasks/whiteboard_v1_scored.jsonl --report results/whiteboard_baseline.json     # what it can do now
+caffeinate -i .venv/bin/qwen-rl train --config configs/whiteboard_b.yaml --max-rounds 3     # whiteboard_a: reward only
+caffeinate -i .venv/bin/qwen-rl train --config configs/whiteboard_b.yaml --resume
+```
+
+To practise it together with everything else, join the files and give the joined one in `data.tasks_path`:
+`cat tasks/open_wide_v1.jsonl tasks/whiteboard_v1.jsonl > tasks/all_v1.jsonl`. Whiteboard work keeps its share of 12.5%.
+
+To make the file again: `.venv/bin/qwen-rl build-whiteboard-tasks`.
+
 ## 6. The judge, for explanations
 
 ```bash

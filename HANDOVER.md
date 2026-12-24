@@ -8,7 +8,8 @@ run; everything else is below. Commands are in [REMOTE_RUNBOOK.md](REMOTE_RUNBOO
 1. `git pull`. Keep local changes to `rl.piece_size`.
 2. `WITH_MANIM=1 ./setup_studio.sh`; browser, board and manim must be true in `results/doctor.json`.
 3. `./get_tasks.sh` downloads the task files. `fetch-sources` and `build-tasks` are needed only to make new ones.
-4. `audit-scorers --tasks tasks/open_wide_v1.jsonl --sample 400` must end with `"passed": true`.
+4. `audit-scorers --tasks tasks/open_wide_v1.jsonl --sample 400` must end with `"passed": true`. The same for
+   `tasks/whiteboard_v1.jsonl`.
 
 ## 2. First small run (needs the memory)
 

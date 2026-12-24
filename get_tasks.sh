@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 BASE="${TASKS_URL:-https://github.com/edgentai/qwen-rl-harness/releases/download/tasks-v1}"
 mkdir -p tasks
-for name in pilot_open_v1 open_wide_v1; do
+for name in pilot_open_v1 whiteboard_v1 open_wide_v1; do
   want=$(awk -v f="$name.jsonl" '$2 == f {print $1}' tasks.sha256)
   if [ -f "tasks/$name.jsonl" ]; then
     if [ "$(shasum -a 256 "tasks/$name.jsonl" | cut -d' ' -f1)" = "$want" ]; then echo "$name: already here"; continue; fi
